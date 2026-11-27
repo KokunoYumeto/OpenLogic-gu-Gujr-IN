@@ -11,7 +11,7 @@ import re
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = 'full-edition-v1.3.0'
+VERSION = 'full-edition-v1.3.1'
 OUT = ROOT/'releases'/VERSION
 BUILD = ROOT/'build/full-reader-sync-3aacf4af'
 JOB = 'gu-source-sync'
