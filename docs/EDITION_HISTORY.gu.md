@@ -2,6 +2,9 @@
 
 | તારીખ | આવૃત્તિ | વાંચન અને ડાઉનલોડ | ઐતિહાસિક Zenodo DOI |
 | --- | --- | --- | --- |
+| 2026-11-27 | ગુજરાતી સંપૂર્ણ આવૃત્તિ v1.3.0 (Open Logic 3aacf4af) | [GitHub](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/tag/full-edition-v1.3.0) | — |
+| 2026-11-13 | ગુજરાતી સંપૂર્ણ આવૃત્તિ v1.2.0 (Open Logic 1e960bef) | [GitHub](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/tag/full-edition-v1.2.0) | — |
+| 2026-11-12 | ગુજરાતી સંપૂર્ણ આવૃત્તિ v1.1.0 (Open Logic 9620cc73) | [GitHub](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/tag/full-edition-v1.1.0) | — |
 | 2026-09-29 | ગુજરાતી સંપૂર્ણ આવૃત્તિ v1.0.1 | [GitHub](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/tag/full-edition-v1.0.1) | 10.5281/zenodo.23030256 |
 | 2026-09-29 | ગુજરાતી સંપૂર્ણ આવૃત્તિ v1.0.0 | [GitHub](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/tag/full-edition-v1.0.0) | 10.5281/zenodo.23029704 |
 | 2026-09-27 | ગુજરાતી સંચિત આવૃત્તિ, ૨૮૯ એકમો | [GitHub](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/tag/second-order-logic-v0.21.0) | 10.5281/zenodo.22991323 |
