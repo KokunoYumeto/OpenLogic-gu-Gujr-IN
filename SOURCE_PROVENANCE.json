@@ -21,6 +21,25 @@
     "english_mirror": "upstream/ stays at the source revision above; the record lists the English each unit follows",
     "record": "docs/sync-20261130"
   },
+  "english_errata_20261130": {
+    "errata": [
+      "EN-002",
+      "EN-008",
+      "EN-009",
+      "EN-010"
+    ],
+    "already_right": [
+      "EN-003",
+      "EN-007"
+    ],
+    "upstream_fix": [
+      "https://github.com/OpenLogicProject/OpenLogic/pull/456",
+      "https://github.com/OpenLogicProject/OpenLogic/pull/460"
+    ],
+    "record": "docs/sync-20261130/ENGLISH_ERRATA_CARRIED.tsv",
+    "by": "Claude Opus 5.5 (Anthropic), effort max",
+    "date": "2026-11-30"
+  },
   "units": [
     {
       "id": "OLP-0001",
@@ -5221,7 +5240,7 @@
       "id": "OLP-0443",
       "path": "content/normal-modal-logic/completeness/complete-consistent-sets.tex",
       "english_sha256": "6c24c6ba491212fde0feb8364e266434d8585c767747f1e6f031d876d0e99d78",
-      "gujarati_sha256": "f5ba36b55c4b0028ef404aacad2eb6e291f099e3237e15636ba7c4e565057096",
+      "gujarati_sha256": "5af614fb11d687ceb62bca3500179e10ec41f73daffc67e9c3d5e8a727314b82",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -5283,7 +5302,7 @@
       "id": "OLP-0451",
       "path": "content/normal-modal-logic/filtrations/introduction.tex",
       "english_sha256": "820ad3aa62f77568e5c98e874d7b951fc8048754b4a7de08eb4e97f168d87896",
-      "gujarati_sha256": "e75e7d39990c12a039c8576eba551aa14e4bc2fb00b38a3581ff065b8f301c8a",
+      "gujarati_sha256": "d3d100e1e44005159947b0bd14d60ea5353dd26fb225dc3cae1ee638d01919ee",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -7212,7 +7231,7 @@
       "id": "OLP-0678",
       "path": "content/proof-theory/normalization/translations.tex",
       "english_sha256": "070919f142090f49cb60e3e8456cca3b2b34c369c2f22796767795a1bb6bbc67",
-      "gujarati_sha256": "1f93d660a65bb70216db542c31acf1250aac27daa0e57952f96db8b7771a0e0b"
+      "gujarati_sha256": "6361f152c21c1f6e3b8f81088219194d39329d3c95337c35a422d0c7d6cac99c"
     },
     {
       "id": "OLP-0679",
@@ -7398,7 +7417,7 @@
       "id": "OLP-0702",
       "path": "content/proof-theory/sequent-calculus/proof-examples.tex",
       "english_sha256": "c19f22b1b416d0cfbc56182056961ac353bee13b6f662e915c3b2699edc36ce8",
-      "gujarati_sha256": "c2640c3e0a1a96ad3b8d9c8efe26c4abb13cebabd8fc0665e34729cd9772b334"
+      "gujarati_sha256": "ff924bded4d41bf444d352da62b61aa108ad3c5c785bf4c012164acb3af4a50d"
     },
     {
       "id": "OLP-0703",

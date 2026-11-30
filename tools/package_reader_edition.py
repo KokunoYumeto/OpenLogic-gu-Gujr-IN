@@ -11,7 +11,7 @@ import re
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = 'full-edition-v1.4.0'
+VERSION = 'full-edition-v1.4.1'
 OUT = ROOT/'releases'/VERSION
 BUILD = ROOT/'build/full-reader-sync-20261130'
 JOB = 'gu-source-sync'
@@ -107,8 +107,9 @@ def main():
              'original_author':'Open Logic Project','source_url':provenance['source_url'],
              'source_revision':provenance['source_revision'],'photo_source_revision':provenance['photo_source_revision'],
              'language':'gu-Gujr-IN','source_units':722,'edition':'corrected Gujarati AI-translated edition',
-             'ai_production':'OpenAI Codex GPT-5.6 Sol, GPT-6 Sol and GPT-6.1 Sol; Ultra effort. The English changes of 30 Nov 2026 (upstream 2e19d095 and the corrections proposed upstream on 29 Nov 2026) carried into the Gujarati text by GPT-6.0 Astra (OpenAI), ChatGPT Pro mode; integration, build and checks by Claude Opus 5.5 (Anthropic), effort max (docs/sync-20261130)',
+             'ai_production':'OpenAI Codex GPT-5.6 Sol, GPT-6 Sol and GPT-6.1 Sol; Ultra effort. The English changes of 30 Nov 2026 (upstream 2e19d095 and the corrections proposed upstream on 29 Nov 2026) carried into the Gujarati text by GPT-6.0 Astra (OpenAI), ChatGPT Pro mode; integration, build and checks by Claude Opus 5.5 (Anthropic), effort max (docs/sync-20261130). Four older errors of the English that the Gujarati text followed (EN-002, EN-008, EN-009, EN-010) corrected by Claude Opus 5.5 (Anthropic), effort max (docs/sync-20261130/ENGLISH_ERRATA_CARRIED.tsv)',
              'english_sync_20261130':provenance['english_sync_20261130'],
+             'english_errata_20261130':provenance['english_errata_20261130'],
              'text_licence':'CC BY 4.0; separate photograph, image and font terms apply',
              'source_provenance':'SOURCE_PROVENANCE.json','component_notices':'docs/LICENSE_NOTES.md'}
     save(OUT/NAMES[4],edition)
