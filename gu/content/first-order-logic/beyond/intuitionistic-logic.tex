@@ -126,6 +126,8 @@ $\lforall[x][!A(x)]$ની સાબિતી એટલે~$x$ના કોઈ �
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -188,6 +190,8 @@ R, V}$માં ગણ~$W$, લઘુતમ !!{element} ધરાવતો~$W$ �
 ``જ્ઞાનની અવસ્થાઓ''નું પ્રતિનિધિત્વ કરે છે; ઘટક $v \geq u$,
 ~$u$ની ``શક્ય ભાવિ અવસ્થા''નું પ્રતિનિધિત્વ કરે છે; અને~$u$ને નિયુક્ત
 વિધાનાત્મક ચલો એ અવસ્થા~$u$માં સત્ય હોવાનું જાણીતું હોય તે વિધાનો છે.
+નીચેની બાધન-કલમો માટે $\lnot !A$ને $!A\lif\lfalse$, $!A\liff !B$ને
+$(!A\lif !B)\land(!B\lif !A)$ અને $\ltrue$ને $\lfalse\lif\lfalse$ તરીકે વાંચો.
 પછી બાધન-સંબંધ $\mSat{M}{!A}[w]$ આ સંબંધને ભાષાના મનસ્વી
 !!{formula}s સુધી વિસ્તારે છે; $\mSat{M}{!A}[w]$ને ``અવસ્થા~$w$માં
 $!A$ સત્ય છે'' એમ વાંચો. સંબંધ નીચે મુજબ અનુમાનાત્મક રીતે વ્યાખ્યાયિત

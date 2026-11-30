@@ -4,6 +4,23 @@
   "source_url": "https://github.com/OpenLogicProject/OpenLogic/tree/3aacf4afad2ed3827c7cdb46b1b49942574247a6",
   "source_revision": "3aacf4afad2ed3827c7cdb46b1b49942574247a6",
   "photo_source_revision": "81c1990df896568410b452fea68b81cbb6ce46fa",
+  "english_sync_20261130": {
+    "upstream_commit": "2e19d0957dca5effe1e739efb13018573bbc41ce",
+    "proposed_corrections": [
+      "https://github.com/OpenLogicProject/OpenLogic/pull/451",
+      "https://github.com/OpenLogicProject/OpenLogic/pull/452",
+      "https://github.com/OpenLogicProject/OpenLogic/pull/453",
+      "https://github.com/OpenLogicProject/OpenLogic/pull/454",
+      "https://github.com/OpenLogicProject/OpenLogic/pull/455",
+      "https://github.com/OpenLogicProject/OpenLogic/pull/456",
+      "https://github.com/OpenLogicProject/OpenLogic/pull/457",
+      "https://github.com/OpenLogicProject/OpenLogic/pull/458",
+      "https://github.com/OpenLogicProject/OpenLogic/pull/459",
+      "https://github.com/OpenLogicProject/OpenLogic/pull/460"
+    ],
+    "english_mirror": "upstream/ stays at the source revision above; the record lists the English each unit follows",
+    "record": "docs/sync-20261130"
+  },
   "units": [
     {
       "id": "OLP-0001",
@@ -73,7 +90,7 @@
       "id": "OLP-0007",
       "path": "content/sets-functions-relations/sets/important-sets.tex",
       "english_sha256": "ec2115fa48ea6c6684a65bdf2f504102ca0a74b40cf88293dfc12f4ab97ada02",
-      "gujarati_sha256": "189878aa64b74001dde25928d6963940ccf9c71f50a5d90a041f209556ddaebb",
+      "gujarati_sha256": "849b2e0d0256e8001ab18dcf1a04cb8a244123fd36c51bf0a2b6e21a7f4db237",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -147,7 +164,7 @@
       "id": "OLP-0010",
       "path": "content/sets-functions-relations/sets/russells-paradox.tex",
       "english_sha256": "aa8e94675f56112d8952b81d17968545b54c33393bfc466745edcaca30f4453a",
-      "gujarati_sha256": "2af9d1f81a073e5ee634b7191a43e4a24f2f87826b69bee175856dd77a72a4ce",
+      "gujarati_sha256": "cae02b5fc4376f2a816809e16efaad502b07c3ce55c90fd3ce5800fc62901e68",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -193,7 +210,7 @@
       "id": "OLP-0013",
       "path": "content/sets-functions-relations/relations/reflections.tex",
       "english_sha256": "75047e8806a58c0a0c07ae2e55554d9ad2affb9d5297b1d5585ebe0b2f3de651",
-      "gujarati_sha256": "65505e647ccb1492de0bc1d7c60bae8b1cc9d986221117daf91f3ab0d1c703ee"
+      "gujarati_sha256": "adc1e1e007ec2f123a82132498571d340b6015ba0170d8a9b025e0b9e4ad7cd2"
     },
     {
       "id": "OLP-0014",
@@ -420,7 +437,7 @@
       "id": "OLP-0024",
       "path": "content/sets-functions-relations/functions/inverses.tex",
       "english_sha256": "9d406f3004039898ffc8e85e39c8af14f723839c2a77abb44af871d3d7bfa54d",
-      "gujarati_sha256": "fef736b75cb928da836e9a40c7e7458ffd33abff410fab537ffe7a417f4336f7",
+      "gujarati_sha256": "533a5bca5adfb373b8ce673f427ac99c1fc979a009acb29ce85d811cc28e8185",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -487,7 +504,7 @@
       "id": "OLP-0027",
       "path": "content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex",
       "english_sha256": "bce6978871cb87871f8fbae0d51c9e260ba26c6c63ebefaad30d83c89ad1eae0",
-      "gujarati_sha256": "05b9520fd2e94c5f2239d03a13377d5086e494db01bd8e2e9653b65525bb0b5a"
+      "gujarati_sha256": "3d22f886924d14734620621583a392c0127b65214ed1d38d837b2c8b60929c12"
     },
     {
       "id": "OLP-0028",
@@ -513,7 +530,7 @@
       "id": "OLP-0029",
       "path": "content/sets-functions-relations/size-of-sets/enumerability.tex",
       "english_sha256": "bf6be35c0e393cb6e1d227f8e9024df4216792e663f23beb7277045487acfa67",
-      "gujarati_sha256": "f880532b8fc0950dee8d2c86af3f226fa96098c83a4db23a1af1b9668c8dcdaf",
+      "gujarati_sha256": "16d9a5591c4bc624e792718a2852d994b0d82018bbd55e0c40d3aa3f1705d6a5",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -688,7 +705,7 @@
       "id": "OLP-0036",
       "path": "content/sets-functions-relations/size-of-sets/comparing-size.tex",
       "english_sha256": "075810b1cf1c8b54266518523d4665d3deae4a4937f4e19a66a09cc0e1aaebf7",
-      "gujarati_sha256": "717750a84c817d2a741e4bafb88c98375cc99d985b710a509685fa6ebb467d28",
+      "gujarati_sha256": "0f409a6def316fc0b8578cdb153f5d419ea4e449e54b3393337ecdba3b19777f",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -741,13 +758,13 @@
       "id": "OLP-0039",
       "path": "content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex",
       "english_sha256": "da318273e4c07945c8274b71bc911d2181317553283b679b543d416805b64522",
-      "gujarati_sha256": "2ebfa9fdcc941be6ba5998a3b1d4bd41f60a209c577890585808d12bf6800427"
+      "gujarati_sha256": "31d39076fb4e2bfe62651b3b4191c7ce038f5d8f6b2cff4e17ce1cc9ff81af38"
     },
     {
       "id": "OLP-0040",
       "path": "content/sets-functions-relations/size-of-sets/reduction-alt.tex",
       "english_sha256": "f7717d8394048096cf7a65bc87a1a1ed15861cdfb8c7edb23429d5256d954d11",
-      "gujarati_sha256": "10bbd8702fa0a9cf78f41c13e96cc9815709026aaa70db51b9a8cdb56abfaa30"
+      "gujarati_sha256": "939d29e899eee22f86d538bafbf7faa0bb28cfcf6781a7eb264ac2b5e9b3cee9"
     },
     {
       "id": "OLP-0041",
@@ -771,7 +788,7 @@
       "id": "OLP-0044",
       "path": "content/sets-functions-relations/arithmetization/reals.tex",
       "english_sha256": "3df30161417b836178ff701aa3d778b9ec7c1ba8e3a8a54f98b5584a7960f453",
-      "gujarati_sha256": "27b87d539368819e9c75c23fc47e7aaab21f48506970fe3d6bf6873498454e9f"
+      "gujarati_sha256": "7c1ffea142a42f605498dfc8c2185caf74245c9e9d570d34aa90f355214c2e33"
     },
     {
       "id": "OLP-0045",
@@ -783,19 +800,19 @@
       "id": "OLP-0046",
       "path": "content/sets-functions-relations/arithmetization/reflections.tex",
       "english_sha256": "01032be342b6892c970733acf0b553216c39c5e864c0378d25fea8c5eaa11ead",
-      "gujarati_sha256": "ef1c7039bc8d1ad4600447e349864b8fbe435b3c95d6b4dd232c5bf9521dfa8b"
+      "gujarati_sha256": "3a089378e1443611c40094411d73f77876bd0d1b502a36810d9939db44e6384d"
     },
     {
       "id": "OLP-0047",
       "path": "content/sets-functions-relations/arithmetization/checking-details.tex",
       "english_sha256": "d791c146f159c8e43368c12cd1a10e61a53f501baf9f3d2c606c7bd589c0ae01",
-      "gujarati_sha256": "c540920954bbbdaf2efe2e8557ad0deb5ca14e83e8a29db502f4dac200d975f8"
+      "gujarati_sha256": "5c834992c65e73b5a67b484a08e0598b3d9c82ac9cf488cde2fa5434868613ee"
     },
     {
       "id": "OLP-0048",
       "path": "content/sets-functions-relations/arithmetization/cauchy.tex",
       "english_sha256": "35d0a39913340eadcab7fb9d7742b56aef0d0f29868cd65eeca9dc53694e8ac2",
-      "gujarati_sha256": "256be2d5b913d55b1712fff6b511c0196f95280d3d9c9c4fee0ce9be9e65d0f2"
+      "gujarati_sha256": "cb7ef4fa6cde0209697621cf41b80dd925f080180782d68fa5902fc661d5057f"
     },
     {
       "id": "OLP-0049",
@@ -813,7 +830,7 @@
       "id": "OLP-0051",
       "path": "content/sets-functions-relations/infinite/dedekind-algebra.tex",
       "english_sha256": "9cee716bb8cb3bfd507ed5c17bbd4477d05995af6f8f8d411087793bdaa86036",
-      "gujarati_sha256": "bc84fbb3f6a964ef16a679b6faeb5c613baeca359ec5591bc6aef6e0725c72b9"
+      "gujarati_sha256": "64d1a9aeca67b405cf5e4d31c0901dfe711ba1f3da33deb79bd14c5132314c35"
     },
     {
       "id": "OLP-0052",
@@ -849,31 +866,31 @@
       "id": "OLP-0057",
       "path": "content/propositional-logic/syntax-and-semantics/introduction.tex",
       "english_sha256": "3040499782b5cc91adab39a5ba93031d4daf6d05ad084e97937d6f84ebed432c",
-      "gujarati_sha256": "b4c861ac9cc1b4059055122d07714a1e3ce072a08f91c397a7152c1772808927"
+      "gujarati_sha256": "82b3b958b9ac0f161f700800ff45a99add820de717f0987250a39a402d12742b"
     },
     {
       "id": "OLP-0058",
       "path": "content/propositional-logic/syntax-and-semantics/formulas.tex",
       "english_sha256": "f05ab9c5e23b362dbee9f6063f096f52ebc9e7f97b29acc9c07f18788f1f8f48",
-      "gujarati_sha256": "361764e455d65a382a28961329c17f619d2978d43eb38940dcfbfe6cf64e3fd1"
+      "gujarati_sha256": "faf6a4f6323a38a6edebed161c0ef362aad3979a03453bcb3812e6f7f57b61ea"
     },
     {
       "id": "OLP-0059",
       "path": "content/propositional-logic/syntax-and-semantics/preliminaries.tex",
       "english_sha256": "32b55f3fdc69170d1c4856c5abd86e8845d1d4993b8e649a0501475ad0c5a9dc",
-      "gujarati_sha256": "87a0d458f2326f2cd0942b8000a149feac7236e810251d4a996690ed6be373b7"
+      "gujarati_sha256": "6a04752571318dc88e89ce7080e04325a31eeb85da64356aab3d5d61a50a1df6"
     },
     {
       "id": "OLP-0060",
       "path": "content/propositional-logic/syntax-and-semantics/formation-sequences.tex",
       "english_sha256": "fff70555c1ef515d9092e72c91496aa898f74e4dd41e4cadc82f49a30c5850f5",
-      "gujarati_sha256": "ae53ff4f30c53949061cff1b4312dbfa8d5d5a5228ae645aa65117213a11ab08"
+      "gujarati_sha256": "b83b1fdcc5556982a71a65a2ca1e3705bbaf9b7bbfa5e61cf510ef3882b612a1"
     },
     {
       "id": "OLP-0061",
       "path": "content/propositional-logic/syntax-and-semantics/valuations-sat.tex",
       "english_sha256": "9f0b5ecd5a8462ab5d970546602a1a0b0e46e5908c6a0f46369f93543583f882",
-      "gujarati_sha256": "ffa04df88b8cb4fe9eb94a34936e03108fbc49a5375804cd45844d42db56419e"
+      "gujarati_sha256": "92bd8bb91775dbb790bbf92ef0bc0b6229300c20fdd4cafc8cb4dadbd53cac53"
     },
     {
       "id": "OLP-0062",
@@ -938,7 +955,7 @@
       "id": "OLP-0065",
       "path": "content/first-order-logic/proof-systems/sequent-calculus.tex",
       "english_sha256": "5448a91da184ef1d41e40ec2d56b74db63d49412d8b96b3f2a39a101b0191bad",
-      "gujarati_sha256": "29175fc019e029b287e555281649e997f3c57e9c27a1ce743c832683c568223b",
+      "gujarati_sha256": "cba4fa87a016353101eb82a13c95f1f297cd2a67b27e21ebb0289ec967a52f8b",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -965,7 +982,7 @@
       "id": "OLP-0066",
       "path": "content/first-order-logic/proof-systems/natural-deduction.tex",
       "english_sha256": "77b5d31c7b63f657e0d5492d83810bfdc21af0169a9b38ccd5302e0e4cdefdfe",
-      "gujarati_sha256": "2c3b3a609ee532cd106583544a01ae05d87025fd3c1366ac0bad9f4eef70066e",
+      "gujarati_sha256": "b9e9aa37c0e46389a3653c851ba7df583fb93bf14d6df9bdbafca252833ebc3e",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -985,7 +1002,7 @@
       "id": "OLP-0067",
       "path": "content/first-order-logic/proof-systems/tableaux.tex",
       "english_sha256": "8c9db50bcbc7a4aa757b8d57796b2e51df04b1cabb61f46756a79f72a1780b8f",
-      "gujarati_sha256": "ded4a484b4c677a3f574a20a0cf436e4cbe559fa40088d2feb1b1eec5e6c8412",
+      "gujarati_sha256": "ea0eb889a0b666b750bb1da16fe905d278c15d4c52c03f11c29fb8094ca0dfe6",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1012,7 +1029,7 @@
       "id": "OLP-0068",
       "path": "content/first-order-logic/proof-systems/axiomatic-deduction.tex",
       "english_sha256": "b9637a6a1cee29ebba2f8d2cdf238d4567d8ec4b7995607abcb0ee1aef0570b9",
-      "gujarati_sha256": "9b1a6728cace240c0a5dbf3787587b4fe87033d5bb5ab184526ca8e42efc58e6",
+      "gujarati_sha256": "d97e7c35d3c0e7bb46672a8de3726030bb3da04f027f4f4447ac4ce16c01ec19",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1039,7 +1056,7 @@
       "id": "OLP-0069",
       "path": "content/first-order-logic/sequent-calculus/sequent-calculus.tex",
       "english_sha256": "f7e79d7b3f181c61d3defb24c630db20ceaf12a3ec237c9b0a2ab1f7855494fb",
-      "gujarati_sha256": "07a38d0cbf5ceea26963e07ff7c6490cfc687c7cb640a371e590ebbb6e888d7d",
+      "gujarati_sha256": "1740c719a4a8ad53598d090ba6401a9d59c4e9843f220bd6d582a85bb504e816",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1072,7 +1089,7 @@
       "id": "OLP-0070",
       "path": "content/first-order-logic/sequent-calculus/rules-and-proofs.tex",
       "english_sha256": "73a554964d7a3fc35a116f63e658340a8c89f9915c3f27e23f7ebd762df35859",
-      "gujarati_sha256": "76ce1971f51337d452dd9e5f0a54fd463e37d80e077976126a145db7b0e0c5c5",
+      "gujarati_sha256": "0df012d041833d8ccd03f66c6ae3845eb2dca65f9eeb865b2754c89983a80a75",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -1152,7 +1169,7 @@
       "id": "OLP-0074",
       "path": "content/first-order-logic/sequent-calculus/derivations.tex",
       "english_sha256": "25897d850b211443621f31a1166f443c1e00c6bcbf13002bc1b9281ca4300371",
-      "gujarati_sha256": "2e87249e73bbb60ad671c61feb6a817184ebe6a09ccaa99dfb3ae3d4b3a5e3c3",
+      "gujarati_sha256": "f4d1626f04319360ae05ae0007586074b90b29f0ac71f5f2d863cf311d519db8",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -1172,7 +1189,7 @@
       "id": "OLP-0075",
       "path": "content/first-order-logic/sequent-calculus/proving-things.tex",
       "english_sha256": "8c94fddc6d2f4c5faee64e84c1216e1c1ca096719b5528ea4faff753b906d303",
-      "gujarati_sha256": "f4d1c0795bc457921848aed42b9d617b94b81ae491a8bade2226c6ec0c35189c",
+      "gujarati_sha256": "223b199b1ecc18405cf9387d99fa0a9fe135e2006e48feb0135f7f4a20dfa84a",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1199,7 +1216,7 @@
       "id": "OLP-0076",
       "path": "content/first-order-logic/sequent-calculus/proving-things-quant.tex",
       "english_sha256": "d2e7eba11801753dfd9c57c6be6d45df5c11de57843c3f689dbee7636419aa99",
-      "gujarati_sha256": "0e328cb7980859c91af7d769c3577b719b19ace4c3694534d2378a1c236b5981",
+      "gujarati_sha256": "79bbe57b5e4b33b816dab9d1b38233ad8183b1941f596ca9ed74593277db3db5",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -1219,7 +1236,7 @@
       "id": "OLP-0077",
       "path": "content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex",
       "english_sha256": "91c07ed071c2f9c18d3f10665b163b35dcc8636e7e0f27b4586aa9df63177a53",
-      "gujarati_sha256": "e4e6a985adc0871d1278d99c6111a5a11ea755720430884fd9f57d5d811dd843",
+      "gujarati_sha256": "d81cad8fa84f18db28fe09eefd0e1ddb67bff1f2d1484da16a12e9ccd875a8d8",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1246,7 +1263,7 @@
       "id": "OLP-0078",
       "path": "content/first-order-logic/sequent-calculus/provability-consistency.tex",
       "english_sha256": "a44d3cb4dadd224e943e0ea4d3d81529c6e108e7eecbcf9b1cb7d3632e4a150a",
-      "gujarati_sha256": "4156f6c636ad8945b8aa3f41654b456be27da751f8a18745b2352e4cab6785bd",
+      "gujarati_sha256": "f16f40442eb9e9cec69b358185cd63791aa166e0db1e3f985e576d25f47b64cf",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -1266,7 +1283,7 @@
       "id": "OLP-0079",
       "path": "content/first-order-logic/sequent-calculus/provability-propositional.tex",
       "english_sha256": "b9a23c15949d620b4783f3d1629b9e41315defac417dea12dd75118342b9d36c",
-      "gujarati_sha256": "3101ac15e9c6dc6cf55c6e5405a0ef5cc84889a58a69b774d8d5029fde4201df",
+      "gujarati_sha256": "331d896f22a0e09396d59d06bfa692e5286155ea4f18fbebb20057ebea6673fe",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -1353,7 +1370,7 @@
       "id": "OLP-0083",
       "path": "content/first-order-logic/sequent-calculus/soundness-identity.tex",
       "english_sha256": "0cc6d3e92d57d3070076ce2daa13aa85c6da6ac3cfb2b5d56df87bb7fef4fac3",
-      "gujarati_sha256": "8e8f6f735cb2b333c2a9011a382b35f280ebc49086b1ce432f61feb58c14faac",
+      "gujarati_sha256": "13bfbc993d50b95213ace26124e1179b8a4258845a93e2d89ca940bcd9efcc90",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -1406,7 +1423,7 @@
       "id": "OLP-0085",
       "path": "content/first-order-logic/natural-deduction/rules-and-proofs.tex",
       "english_sha256": "e6e8bed6816bd64ac24342fd4d591ca0e7c1ddf82fc056b452aa87c45d810506",
-      "gujarati_sha256": "8b4260410b0c434531b78f98750326830b5ff4762120cf99a513115930ba14d1",
+      "gujarati_sha256": "04ffafa5a850dcd05b0a905a970349aed360adb1d0bb306ba4824102a73cd3a7",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1453,7 +1470,7 @@
       "id": "OLP-0087",
       "path": "content/first-order-logic/natural-deduction/quantifier-rules.tex",
       "english_sha256": "eb6d95a24fce278404457d9169c033645853aab7e1c22dd4ca1fec9595068313",
-      "gujarati_sha256": "0a415dac59b09178d4a4f6b8d4050e2bd89c9ba64e2ebe60ed644f8c92b61e9e",
+      "gujarati_sha256": "1d21b73a10bd18dc06f824162a92c0f41afd39df8f64e026e76e352eff98e93b",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1480,7 +1497,7 @@
       "id": "OLP-0088",
       "path": "content/first-order-logic/natural-deduction/derivations.tex",
       "english_sha256": "f238e4c13bb97940ff82f8016aed565b9388d475721f9b6ff132166bf628aa5e",
-      "gujarati_sha256": "59970854187e9057b8748540482b9189efca1ffbe46a7d2c7c1769cc1ba70091",
+      "gujarati_sha256": "082034e3eadc53b391cda17af18cae9009c28c8857050d39e929317ff2dca476",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -1527,7 +1544,7 @@
       "id": "OLP-0090",
       "path": "content/first-order-logic/natural-deduction/proving-things-quant.tex",
       "english_sha256": "962c30713b222744c165ce87f7cb8ab11d18d0e805d8d386900bfe8e8104f63f",
-      "gujarati_sha256": "6c59179f3380b3202d66022c280658c034dea401c06c95c8007063e3ae1640bb",
+      "gujarati_sha256": "ce7d59683c9d679c70efdefc30370a3378348ca0dd4471e8e81c2429987ac530",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1634,7 +1651,7 @@
       "id": "OLP-0095",
       "path": "content/first-order-logic/natural-deduction/soundness.tex",
       "english_sha256": "8b90318e1a2ed38568fb61cd5529d496cdfd17f322fd9c731a194e2d08e0a4b9",
-      "gujarati_sha256": "7c4a590f4cfa45e2e8beaab8f67b986c0c6e14f9ea12e30cc6f81a6fc9ffcef2",
+      "gujarati_sha256": "8a31f75c2e15def5f76d5083af54d97661b39ae723cad8fe28323902c2050584",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1661,7 +1678,7 @@
       "id": "OLP-0096",
       "path": "content/first-order-logic/natural-deduction/identity.tex",
       "english_sha256": "2f301d8fc8aa78831e17b9d14042c97218795d400a350b0726be3776eed17575",
-      "gujarati_sha256": "0f35012ebda7e509eab4024669c99b2be8ed10c73cd3be4bec043b0098e7e627",
+      "gujarati_sha256": "c702e8e7e9b8e6e3783027053aa2b7acb0173c8bf7dda316ca85ee37f4e2af58",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1688,7 +1705,7 @@
       "id": "OLP-0097",
       "path": "content/first-order-logic/natural-deduction/soundness-identity.tex",
       "english_sha256": "426ee50b639d92c730c70912bfda4fdf34c99e0e33097dc253cb196a01af7e7d",
-      "gujarati_sha256": "99eb6ec8fed379063d0813bf86365a81e271a08353daedb1e59cbda8b867b040",
+      "gujarati_sha256": "a27ce4e7833bc5b94e74d08699286700c414e085f0c8f04e67ebf19ae153121d",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -1714,13 +1731,13 @@
       "id": "OLP-0099",
       "path": "content/first-order-logic/tableaux/rules-and-proofs.tex",
       "english_sha256": "312d16775a4a86acf5772c8d02db03233101014ef0ee9a77e3c39b5ca6815a8c",
-      "gujarati_sha256": "b5c49e05738d43f8e9e827d14734ed2f7dae718839f3381311f63cf423eec971"
+      "gujarati_sha256": "523159fd80ccc21ba69b0f5450216474d4aafd0610a86e973823df9ceff7cc1b"
     },
     {
       "id": "OLP-0100",
       "path": "content/first-order-logic/tableaux/propositional-rules.tex",
       "english_sha256": "dcf0dc5fbdbfd79a7cf8c4b07a3d3d51aedc9ac424416d205ee5a8fd0877a8f4",
-      "gujarati_sha256": "afe086d6335d944e65dec9b850f68cc534314959bdbd5912cf1e155af0f51c9e"
+      "gujarati_sha256": "0883f9a180d7bde38d199a1b74e32737141d8e85fb0e3ef4fc5c321163938c8e"
     },
     {
       "id": "OLP-0101",
@@ -1732,7 +1749,7 @@
       "id": "OLP-0102",
       "path": "content/first-order-logic/tableaux/derivations.tex",
       "english_sha256": "2cb9a2b6c144eb8b53c4a4d9c52daab60bcd3491dbc909cdd5ccf42300fe5452",
-      "gujarati_sha256": "ca689deeab7bda1b3ae98156c77378e503d931886b736b7686fd590ce5adcd11"
+      "gujarati_sha256": "23fc2a2e2c34bdafd1d1156cc48489125e84d3d1f021deb1b6a45a4e65b5814e"
     },
     {
       "id": "OLP-0103",
@@ -1744,19 +1761,19 @@
       "id": "OLP-0104",
       "path": "content/first-order-logic/tableaux/proving-things-quant.tex",
       "english_sha256": "253a81c3ef645fee728f66e385a86459773fa5d6a82e73740cb55497c598c234",
-      "gujarati_sha256": "aca3a2b7cf13eeaa730734d7c52c8df74bff15d58e0c02fdabf4e815420ce735"
+      "gujarati_sha256": "41d8e740224edf1aa96ece9015a43d0e2eb7cabd2e1736e9f2099dc1efb8df11"
     },
     {
       "id": "OLP-0105",
       "path": "content/first-order-logic/tableaux/proof-theoretic-notions.tex",
       "english_sha256": "38a3260d51ba6fc9db22f6b40b1a57f5c46e80d2a008053beffbb7cf5eff7e71",
-      "gujarati_sha256": "61a00597a38f6b79ac0e92da4b89c977efeef92c5aae70f422274c0d41db6c91"
+      "gujarati_sha256": "c817208c443d7dba488a08ef9ee33c149d07750ba6a486e3b0d86c76785e266b"
     },
     {
       "id": "OLP-0106",
       "path": "content/first-order-logic/tableaux/provability-consistency.tex",
       "english_sha256": "5a1bf855b71c7350e6463191dcb112cc42d4b2846ce501290766edc96d1b6499",
-      "gujarati_sha256": "9acac89f0114e3c587d9f37ef1ee339f77c690de9beb2588afc8234193f7932e"
+      "gujarati_sha256": "b2139bed5890840ab0eced9286b50ef168199b6a7dac54572e3677a48bed8488"
     },
     {
       "id": "OLP-0107",
@@ -1774,7 +1791,7 @@
       "id": "OLP-0109",
       "path": "content/first-order-logic/tableaux/soundness.tex",
       "english_sha256": "d08c0332f74466555414fa2463a0d32e8bcf40abdf7cab4016c1c48133166a80",
-      "gujarati_sha256": "291222506a17a5547b8e8b90b0ead8de9b77c8c3b6153839ad28ce3173c3a9a3"
+      "gujarati_sha256": "0448c514463524459c16fbbf8c3dcc694562d90a5a9c5ab7e22feef78dd8e7c5"
     },
     {
       "id": "OLP-0110",
@@ -1786,7 +1803,7 @@
       "id": "OLP-0111",
       "path": "content/first-order-logic/tableaux/soundness-identity.tex",
       "english_sha256": "d86101dc8eb627b831cd3c1f637102f221e755df98c96fe8ba74170f4a60f58b",
-      "gujarati_sha256": "7a0cf8db202a3dbcb17fb8903f28a79a0f28c10900612b44868e7592d7f4a1c3"
+      "gujarati_sha256": "269c45f40aa456a709b1921a20154a68cd0975d7ccae77be34d53b7f2893d572"
     },
     {
       "id": "OLP-0112",
@@ -1798,7 +1815,7 @@
       "id": "OLP-0113",
       "path": "content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex",
       "english_sha256": "8b5cf02fabe434821d3a74db8fa803d25c772e38254c391edf03186b3dc23257",
-      "gujarati_sha256": "ab7348dffd7001a526285e5d6a6d087576a2f90b4a7daf749695cb49a1a32148"
+      "gujarati_sha256": "80938940914936c9dd6c6df64cab774fb88b9a2340d95bed5b469121ef39cef6"
     },
     {
       "id": "OLP-0114",
@@ -1810,37 +1827,37 @@
       "id": "OLP-0115",
       "path": "content/first-order-logic/axiomatic-deduction/axioms-rules-quantifiers.tex",
       "english_sha256": "fa0af48f98b58f2c7b5df8aa80cf2e4981936e237594ddce342e826bbca2ddc8",
-      "gujarati_sha256": "0b5fa709a9679e6e55f44c26ddc6ff4459734cf068b2276254c64ee2338d35c3"
+      "gujarati_sha256": "c5eb12df0183c19ed206f5f7bccac896230157f1ef71e933c25088848274318a"
     },
     {
       "id": "OLP-0116",
       "path": "content/first-order-logic/axiomatic-deduction/proving-things.tex",
       "english_sha256": "23ad39fb3af69f934bb4410a53b692e1e589e5a12ecb757a219ee3e5dc4c6a56",
-      "gujarati_sha256": "38c1c89fcab0e766c5233102878f322918f8225e9850915b3b18ab86d46a8e59"
+      "gujarati_sha256": "230654267254e4a84a6c05dedbebd2dcfa3894f30d3739815fb82fd9fa8354c6"
     },
     {
       "id": "OLP-0117",
       "path": "content/first-order-logic/axiomatic-deduction/proving-things-quant.tex",
       "english_sha256": "f0e9a893cec5f94f8d48ae6e7ca2c46ad04726c98a03fa33487c9a5c263d0c10",
-      "gujarati_sha256": "3103ce75fce8ac4d81d9df726c1b2b31ab67aab8c39d96314fb7cf129199a4a3"
+      "gujarati_sha256": "042fbd10c42da797d0e1d9460d7ff4cb821c56baf2fdd887267436c236986981"
     },
     {
       "id": "OLP-0118",
       "path": "content/first-order-logic/axiomatic-deduction/proof-theoretic-notions.tex",
       "english_sha256": "0afb9df4b5f0f5c1e892cf411d126f45acce94cfbdc9087e4bd37cb851cc370b",
-      "gujarati_sha256": "056d2ab80a03068ed0e2188fc8bf66e5b6c98b0b1c84f1821b47c55d1b5042c9"
+      "gujarati_sha256": "6469ce8627a417fb6979b794aad338df282b7a036fc079c0805e241aa7740b44"
     },
     {
       "id": "OLP-0119",
       "path": "content/first-order-logic/axiomatic-deduction/deduction-theorem.tex",
       "english_sha256": "ef122fcfc1a8c24e89cf5abe30efa11bcd0a1cc3ed9fca2426618e9174481780",
-      "gujarati_sha256": "4ab46430d7ac8b06d79f294036bf29e99a4936423eaedb30afdfa69c5955d79c"
+      "gujarati_sha256": "59a168d33d44c0083c5d20830a3f902a557e8d5a205cfce93c78e168fceb3926"
     },
     {
       "id": "OLP-0120",
       "path": "content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex",
       "english_sha256": "a0b0dbe318bdf6b5cd9ee759c87752a5b8c2280a9331c97a1077b48257016be6",
-      "gujarati_sha256": "161b3919783ad57e965b1c608e8b4b4847a9770ecce817b440b1dc2e3dac8463"
+      "gujarati_sha256": "b4e0cb7d687c70246b8977919548d51188fb6725fa4a1ccc7d59ec30b0c9016e"
     },
     {
       "id": "OLP-0121",
@@ -1858,19 +1875,19 @@
       "id": "OLP-0123",
       "path": "content/first-order-logic/axiomatic-deduction/provability-quantifiers.tex",
       "english_sha256": "07225de499f34bd17eec7586fc9bcc59e98ea3cfa064172091fa66a336bf20b6",
-      "gujarati_sha256": "d1d0b4f73aa8ddb100ec1c6ac6899df7ea1240421525209f20dfa1b3c0e1a7ba"
+      "gujarati_sha256": "dc01252de5ac8c113c0aa049d0d4935a9e7583dfcac0bde09eae37efca3e5af2"
     },
     {
       "id": "OLP-0124",
       "path": "content/first-order-logic/axiomatic-deduction/soundness.tex",
       "english_sha256": "b5a11dd6a46306a767149f694f099bd9f57396013b4dfe67965e68ccae411ecb",
-      "gujarati_sha256": "e0d17cf6a4ee3b5d0ae671c8ed370b82ef3ca29003e94a63271701584e4e4ae2"
+      "gujarati_sha256": "0a5cd33e3fbadea6721d0335e25333301439589d5df85ea17ca16503691b5725"
     },
     {
       "id": "OLP-0125",
       "path": "content/first-order-logic/axiomatic-deduction/identity.tex",
       "english_sha256": "9a4f25fcf00baab5d8d5f05e7fe2315ca9f4ceaa39a67551489a5130b9b8a2d4",
-      "gujarati_sha256": "376bfd806ca894c1b467ce19eee52d2c7eb80e11b7d3bad13d3635e80af34096"
+      "gujarati_sha256": "c598bdebf5680e862bfc4f94d0bc550d2aee96d21afecf06333137f33091e251"
     },
     {
       "id": "OLP-0126",
@@ -1882,7 +1899,7 @@
       "id": "OLP-0127",
       "path": "content/first-order-logic/completeness/introduction.tex",
       "english_sha256": "e263d8a466c6fa7457f247217e75e7d571fe5af13faf97e24472e2273a089498",
-      "gujarati_sha256": "927963f958b222b2458c230df13dbd803c543a5b4302216458a3690499844d84",
+      "gujarati_sha256": "09f6db64edfcfb85ef8421813d0ddca5f2555d2fdd1e5e404c7bfda51d62a497",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -1902,7 +1919,7 @@
       "id": "OLP-0128",
       "path": "content/first-order-logic/completeness/outline.tex",
       "english_sha256": "b3cbb5543255b168edbed2239981fa772d3a954bd5ce3dbf5bb8073e9b0525b1",
-      "gujarati_sha256": "190b46999961e4c9305a939a2c9e17da3a2d98e424949eda2f98c88a35d20134",
+      "gujarati_sha256": "7019512d1c34a03cfbafbf59dd0949ff1c7a0055f935473e405323b116fcdf0c",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -1929,7 +1946,7 @@
       "id": "OLP-0129",
       "path": "content/first-order-logic/completeness/complete-consistent-sets.tex",
       "english_sha256": "6473c646a48e854478ef1388de877eb61bcd8b912179347703f86b655de0ae4f",
-      "gujarati_sha256": "995118f34aed04fbec4c0e0713270425bce7d0dab4d6dbcd05ba0fbf945b1679",
+      "gujarati_sha256": "8427e7854072cb2eeca4ed5b9b1e1fd6c4733e79f8a0835dab3b614ebeeb21b7",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -2003,7 +2020,7 @@
       "id": "OLP-0132",
       "path": "content/first-order-logic/completeness/construction-of-model.tex",
       "english_sha256": "4eefa87745fd3f79045f8f49b82dcd2c0a9c3268148150863870c82401c60702",
-      "gujarati_sha256": "fff894da185a2d22f8e32a67717d47220cc999ec2dde34ca2eabda863f3c5bda",
+      "gujarati_sha256": "3c78fbd125b5cf7458b73fff1db51c946f1107b534911cc891c9f466a33abc6a",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -2084,7 +2101,7 @@
       "id": "OLP-0135",
       "path": "content/first-order-logic/completeness/compactness.tex",
       "english_sha256": "427e195e6bab0024f56954406ec4d9303573e4c2c796e8bf7446c45fcf253407",
-      "gujarati_sha256": "3ecc84d73264e4690bf852d15e5d6e5f551441c8c37756bbf10406ece297e294",
+      "gujarati_sha256": "83152f2d53da0bab30e386cc796661922a0e7272bc0ed887bc08901e116fed94",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -2111,7 +2128,7 @@
       "id": "OLP-0136",
       "path": "content/first-order-logic/completeness/compactness-direct.tex",
       "english_sha256": "7334d3683b1ca6356dea7526b1a53448c6d768353e720c31d766a07c67017122",
-      "gujarati_sha256": "9cfd36fe6163b49100fad8433e672b0a08fc577c04df2fd99fda5e8bd9310972",
+      "gujarati_sha256": "88f283ac3774b0dc88a1433e68a9e242bebfe3cba5d412f1e77a74e8fe97b01a",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -2365,7 +2382,7 @@
       "id": "OLP-0147",
       "path": "content/first-order-logic/introduction/models-theories.tex",
       "english_sha256": "36ee284caf12899709c6527a5e97cc191bb07fa6701d9b457a7191a1e803c59f",
-      "gujarati_sha256": "19bc6774d7eda4f19eb1c6d99e8a5c869dc27b882eec77578f7cec843fd9e924",
+      "gujarati_sha256": "69bd6e30ef803f9ecb739f33b0f31463bf12de497bcec3e79776b6e593aa7bb0",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -2451,7 +2468,7 @@
       "id": "OLP-0152",
       "path": "content/first-order-logic/syntax-and-semantics/terms-formulas.tex",
       "english_sha256": "8a31bcb40fff1de629e4bb540c781a6b49d32c412cb87cb2bc5a29efd32461e3",
-      "gujarati_sha256": "86f4b797ee9d6b7bdce4afddbc5e8fbe3bafecd3ac37145f5a769327fc2e7411",
+      "gujarati_sha256": "8d0aeeac201ec07b2495d2f709c9fc529d8eb8eac7051dd5f5a6d27b481f2932",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -2478,7 +2495,7 @@
       "id": "OLP-0153",
       "path": "content/first-order-logic/syntax-and-semantics/unique-readability.tex",
       "english_sha256": "6965d26327ea625a4697236ead340f76d3d83acdd087dc6cbe2bde3eebe33833",
-      "gujarati_sha256": "ed08e786403fcbd35d0745bf7322e44cd4350d46fdbc2f8a7d61d77ff87904cf",
+      "gujarati_sha256": "fe3b97880dc859259845a8c611711d48b20a7bf038f9ffbf58b2966ab1b7275b",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -2498,7 +2515,7 @@
       "id": "OLP-0154",
       "path": "content/first-order-logic/syntax-and-semantics/main-operator.tex",
       "english_sha256": "788d271215826c823cfcc63c0b54ab7ef65a42a50cde27b27542f2072de2d786",
-      "gujarati_sha256": "4a8b17eb74acf1396f418457184bb32d2119a66630ca773b425259c18a6607fa",
+      "gujarati_sha256": "efbb65491120f24f5d9d3d8d099d6e705bac8eea6af0ad03bac3af578aaa0184",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -2611,7 +2628,7 @@
       "id": "OLP-0160",
       "path": "content/first-order-logic/syntax-and-semantics/intro-semantics.tex",
       "english_sha256": "0c17fd8bd7b0a2218229c8f217581bf09cde11ec08a602019f46b20f174a4722",
-      "gujarati_sha256": "91b97307cc70d7c6b373ce2bbd2750a773b63d6f40b5c76a6e786d25260fa922",
+      "gujarati_sha256": "3b07fafb968a2491c7df4db3483a498bdcf2f56caf845358f7cdaa4230920053",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -2651,7 +2668,7 @@
       "id": "OLP-0162",
       "path": "content/first-order-logic/syntax-and-semantics/covered-structures.tex",
       "english_sha256": "50975f7de07ff4167fcf30249770ab3a4eaac7df0ae1f38d0c8f15ca7f87d530",
-      "gujarati_sha256": "88cf543cb92a93cad23ad61cf170f02c12196c27ac29ae1de3e3e251b1b9da26",
+      "gujarati_sha256": "1a610f321c86300b8a26ccd4d93d6bef4ff4bb9ed373835ccc0bf390c9ccb199",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -2671,7 +2688,7 @@
       "id": "OLP-0163",
       "path": "content/first-order-logic/syntax-and-semantics/satisfaction.tex",
       "english_sha256": "287d3a512bfc99c7b743ca1f5a66e372d0fb7ff54f8e584ebe351c7701dc5072",
-      "gujarati_sha256": "1e9fc3788a80e25e53fbfdb4b65fbb6a85d49f3a38e9935bd86b289be2998bbc",
+      "gujarati_sha256": "e0349f9328b282227adfbfffc193d69f3e3db7e5baced8e9b1cdaacd7083de6d",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -2698,7 +2715,7 @@
       "id": "OLP-0164",
       "path": "content/first-order-logic/syntax-and-semantics/assignments.tex",
       "english_sha256": "761e28eb126777a36e0be833eff8e34c09452a07991be2427ded51d765d919e1",
-      "gujarati_sha256": "e5fefa7f1c0ef18566289bc408317a1bf5b551e35362b5a34363806dd43c2053",
+      "gujarati_sha256": "114b1e1d532a3a1b5928c95593473b46383aaa22418d13dbb8260ba429eeb2aa",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -2725,7 +2742,7 @@
       "id": "OLP-0165",
       "path": "content/first-order-logic/syntax-and-semantics/extensionality.tex",
       "english_sha256": "50a329405f437b78605cafd811dbf3837efa0fde17069d1dee208bff49a20fda",
-      "gujarati_sha256": "ba1417655f8dd9cff637f09df17ca3e4952bb6a3f0b7244c9f7d7cd77f447d3a",
+      "gujarati_sha256": "b529ca2de95552d75c23f289076ffb6bf066aae674b3a715531bf8fd79d079d9",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -2745,7 +2762,7 @@
       "id": "OLP-0166",
       "path": "content/first-order-logic/syntax-and-semantics/semantic-notions.tex",
       "english_sha256": "ac61c5166fa97ab754993ebbf8a126c389f530944132e0b633a75e34c9e08b2e",
-      "gujarati_sha256": "7737a70c9626019b67cab065d84e065b8471ec6036632c6d3e7dd346fd211893",
+      "gujarati_sha256": "f47abd260802c1030b65d68e8d9e6362c6c3bc4af90c6c34bd7524932e9b55f9",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -2791,7 +2808,7 @@
       "id": "OLP-0169",
       "path": "content/first-order-logic/models-theories/expressing-props-of-structures.tex",
       "english_sha256": "feb12b7951795d4ad220ee97941e52fef3469bcfe363ec6a3660992225154f9e",
-      "gujarati_sha256": "46e488a5eaa4b8bd7e9c25632ad386a5763483c3dcf955c227390f9a37b4789d",
+      "gujarati_sha256": "7cc45d3277bfa13c002b72b5b5b4a91394b09a97f700c412f9f090ed30c45ca4",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -2811,7 +2828,7 @@
       "id": "OLP-0170",
       "path": "content/first-order-logic/models-theories/theories.tex",
       "english_sha256": "5ce32448dbe95d0b37477a6c343ae3a976bb299c955f50ae206b0f150f09ccd5",
-      "gujarati_sha256": "cc6ea476034fa9f6aa842bda5247b3e0140b45655f3f67e35e63934bffea4ad9",
+      "gujarati_sha256": "822c6969f1e0efc8f6a6e15b35d59ac19592aaeae6d99d440c8b852bc9c45b5d",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -2865,7 +2882,7 @@
       "id": "OLP-0172",
       "path": "content/first-order-logic/models-theories/set-theory.tex",
       "english_sha256": "e85d5beac63c3e6a5c44bec12aabbfe05e0b2af8f2604d6d79bb5220587eaeaf",
-      "gujarati_sha256": "75fa185a180749f347e73fe80749bc8c7093b69af840126c1fe57ab548b3b173",
+      "gujarati_sha256": "ef36b2071b6c51f5e29e820d918176687172f3c693386159d45cd4eb07277039",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -2972,7 +2989,7 @@
       "id": "OLP-0176",
       "path": "content/first-order-logic/beyond/many-sorted-logic.tex",
       "english_sha256": "5a6abcd66e91868de97e0c1ec44cdf848396655cc6995adc05d6771844ecfac7",
-      "gujarati_sha256": "d62ae24e63bb6d872c7973559592c18aa0a80027041b843d9e6f27a62484e3d7",
+      "gujarati_sha256": "eb681889079ba9ea2695a97140b1390188b579fccf83b7d2f7c9842f958f8b4a",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3006,7 +3023,7 @@
       "id": "OLP-0177",
       "path": "content/first-order-logic/beyond/second-order-logic.tex",
       "english_sha256": "944e224c99309c16e3303d6688fe0bf070e9ad8a68a1207ef6b8d6add08fe16d",
-      "gujarati_sha256": "5cbed5f78e2c856a6f65789b96642398b5b3188d5001aba7a138319a727e8059",
+      "gujarati_sha256": "56781d7ddb15f123246bef3e58df189b427af6dab23d46124c7e150b050febb8",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3033,7 +3050,7 @@
       "id": "OLP-0178",
       "path": "content/first-order-logic/beyond/higher-order-logic.tex",
       "english_sha256": "38ced5d3bad860479a37abcc7745229561d26bbfdbe77a5b2a1c6dece2a455b1",
-      "gujarati_sha256": "0044bcccba20449165b1272e0bc322b0e0f895df55ca69cb60777ea110f26c3b",
+      "gujarati_sha256": "713a5d75109b6cbcd132bbcbe3756d120baad8cd7ce1231c31d85f4e5c8e9465",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3060,7 +3077,7 @@
       "id": "OLP-0179",
       "path": "content/first-order-logic/beyond/intuitionistic-logic.tex",
       "english_sha256": "063ba3b9be092a262c09554ac0377b8f2a74d4042736588b30435c95a4740e98",
-      "gujarati_sha256": "bfd22f0e8c401c566475828c706a3c9e6aa8a3c01e63baf5173f43faef5a7308",
+      "gujarati_sha256": "be94bc46382c00e14b8112d9a43b9366c0e94afa0692bdad185ba64da840e929",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -3080,7 +3097,7 @@
       "id": "OLP-0180",
       "path": "content/first-order-logic/beyond/modal-logics.tex",
       "english_sha256": "8dff5692c79c06aa452bc0e20871109f3334a9232bd18997062196e872539881",
-      "gujarati_sha256": "9af1f497532260bb0dfc41d1162cc53aa8ca111db45e4a77b42cdc4c51db11bb",
+      "gujarati_sha256": "13c1503810da75c1c5c023a2b5f3b1f604f3f8c91325537935fd0a03775da6ea",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -3162,13 +3179,13 @@
       "id": "OLP-0189",
       "path": "content/model-theory/basics/partial-iso.tex",
       "english_sha256": "ff448c61f49d8375e1fcd7835e1ba9e8f2697e23c2e046336c78a02da280965d",
-      "gujarati_sha256": "a7b3a1456994cff41b073267bd8f8555d5f859967b0443f8f4ce76943269cdd2"
+      "gujarati_sha256": "5d2a4f39c9e49768480a027ad6dfcfc26decf8c3963838674e075cbd0e9fa115"
     },
     {
       "id": "OLP-0190",
       "path": "content/model-theory/basics/dlo.tex",
       "english_sha256": "78925883763f738866507a8f3f0303ac20413f8810f6301d1a4de08f6f39015c",
-      "gujarati_sha256": "583f3f6a5e1756370f50b13ae3936cdb267383a104a83be464e3bec473455718",
+      "gujarati_sha256": "ad37ba450371088f15036cc629205240958debebcef997c6b21a5ffabc6183d9",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -3206,25 +3223,25 @@
       "id": "OLP-0194",
       "path": "content/model-theory/models-of-arithmetic/non-standard-models.tex",
       "english_sha256": "2780ea77577e4e5b2430c282fd0cef5f4a017823036dbed116474bccf600cea1",
-      "gujarati_sha256": "a1fff2028c027c591506cd7b1ebcc0870269d8fa226f6f643f57bcbf38cc9bb4"
+      "gujarati_sha256": "526b801f0be81bdc9eaed8cc73448954e5c99d6f1ce88831c77652a2461f4d78"
     },
     {
       "id": "OLP-0195",
       "path": "content/model-theory/models-of-arithmetic/models-of-q.tex",
       "english_sha256": "09bdaf0730f142d22d7f8fcc6c3155cb76d851f550a90bd70b04b2de1a9855fc",
-      "gujarati_sha256": "e2d4f7352a00ab0e5ca287720707b0b403fd9f877d9d7f661a0d8f0fb892e015"
+      "gujarati_sha256": "b531ca261c1419e271233d943739221aeb73e083e37b80bb5eb503ef662ab7e3"
     },
     {
       "id": "OLP-0196",
       "path": "content/model-theory/models-of-arithmetic/models-of-pa.tex",
       "english_sha256": "1aedec586a50a24471318214a8a7d0e8f3a3caa62733e2259c951efe927873a4",
-      "gujarati_sha256": "95762c72363f0ba0097f6bead5c03487793f7d76b01fbe29f1129f6549b5dec7"
+      "gujarati_sha256": "2aa31a70251e0b94d4949c73062766eb958d9399f18ab8e887b54f92ae29ff61"
     },
     {
       "id": "OLP-0197",
       "path": "content/model-theory/models-of-arithmetic/computable-models.tex",
       "english_sha256": "f1c4b345068d3e682305016ad13ac443c498c95d0cae14dca0c07322ca970b89",
-      "gujarati_sha256": "c78f11a60a43b5c4246e8a22c3acd0de1b2a8627a82c3c7d46df84a9c9efb67d"
+      "gujarati_sha256": "7d18623f5d29b941b8acd8b967fd4d01573f9cabb236a12c8d41c3d5405f49d4"
     },
     {
       "id": "OLP-0198",
@@ -3236,25 +3253,25 @@
       "id": "OLP-0199",
       "path": "content/model-theory/interpolation/introduction.tex",
       "english_sha256": "dc7041742d24a32a13406867779feaaf6dd21db030f78d94a3e9621778846882",
-      "gujarati_sha256": "5cdff6e7f1d49484d76f8e74cba3603ea1af6907f745a1b1008756cb814776ae"
+      "gujarati_sha256": "be3a0399d9078cf3dacd333e457dc092671d10a7ef90b402dbe2e79cb876e0e3"
     },
     {
       "id": "OLP-0200",
       "path": "content/model-theory/interpolation/separation.tex",
       "english_sha256": "169acacd363892790848d7a4c51119a3f123f6e997e137f584fe88eea1062a6d",
-      "gujarati_sha256": "acec0b3c97c7f4b8339bf303aac1b53d674301bc2c68eef910813e3afc3146c8"
+      "gujarati_sha256": "841cae1df99294ded2c037578a5e85f3fe908afd4eca9c1d3b2c9d3188906110"
     },
     {
       "id": "OLP-0201",
       "path": "content/model-theory/interpolation/interpolation-proof.tex",
       "english_sha256": "702a67f4ca1d4cc9f9e7de64621e6a73a9fdda40c8976d452493a98e2d87a931",
-      "gujarati_sha256": "947584ea4a28e7db8aed3d6b9b0b7f131f414d9d7b7cbedc2152a28cdc44a242"
+      "gujarati_sha256": "fd0f63196491363b92981f3c96493a8582352945986bc4b42659ba05cd435e76"
     },
     {
       "id": "OLP-0202",
       "path": "content/model-theory/interpolation/definability.tex",
       "english_sha256": "9e62aced717792940ae792b2c6af8ab5a57802f60ebc911276e9065847184c29",
-      "gujarati_sha256": "e500df5c9061310479017a556b83bfdc81cf99ff375fc5208f4daf27739cf4f6"
+      "gujarati_sha256": "635daa0b97e6429d1c19a02a3df9d6abbfe7fafc8e0f837892e47fc41b4cbf62"
     },
     {
       "id": "OLP-0203",
@@ -3266,25 +3283,25 @@
       "id": "OLP-0204",
       "path": "content/model-theory/lindstrom/introduction.tex",
       "english_sha256": "1e014424519199e2ca2760dfe343dbc6756c6972c56e17174587e9aacf913ed0",
-      "gujarati_sha256": "06522fe45c8e3f4a5a97a75413f53714043342468a4ebbd55f58a4cba5856b97"
+      "gujarati_sha256": "d49f721752c11247f453fd42335be4b7474004675ba499ece3df66a54345f5df"
     },
     {
       "id": "OLP-0205",
       "path": "content/model-theory/lindstrom/abstract-logics.tex",
       "english_sha256": "5ab9d1c3b8861e71c3691c3333e5824f9467ecd5747e67edcd3b31ca3790b678",
-      "gujarati_sha256": "916f6b030d621d41efb67830c2264ca532ae2aa774168630b02dfec6f67df13d"
+      "gujarati_sha256": "df6bc223bde8c714ca30fef89d341c131c93e59b014f337de1b29b089a88cf20"
     },
     {
       "id": "OLP-0206",
       "path": "content/model-theory/lindstrom/ls-property.tex",
       "english_sha256": "ea41d7c2886da3b341c6a216f369f5c55f33978d330a0ddaf305fd6c409511b5",
-      "gujarati_sha256": "d11bb69c87f8f2ae72c390ecaedf592f2c2dc58842f7801f2bbc8854fdddf869"
+      "gujarati_sha256": "5141d37d4a46a21bf5c7b9b7fb3f5b6eb24241eb51e07f6dd57f45bad0f059d3"
     },
     {
       "id": "OLP-0207",
       "path": "content/model-theory/lindstrom/lindstrom-proof.tex",
       "english_sha256": "182290a6c2dee00b4d09af01bda9c6a83cedf14e6a2e1d4834c8aa9187fb83f7",
-      "gujarati_sha256": "a61e8f10a606af42d97d2e5ba4e3551d608fcf24cea09b0fb3aac3880d46e68c",
+      "gujarati_sha256": "fb822dc23c9d69526c24f5b734ee5d945281029bb9ba62bc93bd643c2f89cfef",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -3304,7 +3321,7 @@
       "id": "OLP-0208",
       "path": "content/computability/computability.tex",
       "english_sha256": "06bd974e1fdd20c55d488082a40cd9d22f95868f3e1a748300cab90330546932",
-      "gujarati_sha256": "0ae8c5693979c343a1ddea62b9d32962cbd6bff2eeddf287ab220b4b652abe73"
+      "gujarati_sha256": "ecf5a470dd56f02e282e9e4aa909a135a5a84804e5d2d6bf7ca314f5eaa21142"
     },
     {
       "id": "OLP-0209",
@@ -3328,7 +3345,7 @@
       "id": "OLP-0212",
       "path": "content/computability/recursive-functions/composition.tex",
       "english_sha256": "a9cd5dc0f4ae4fa06879d81b829b0ae4b57473bc00b801ba6532a98dbdb1dc4a",
-      "gujarati_sha256": "2afb6f6105efe40844369c7e7aa540f934941a88bd84b876fd20b2d0e1d2bd38"
+      "gujarati_sha256": "aaad020a409d1b1b00f77de30133e2c21419b356474d1f12b734d684aa09106b"
     },
     {
       "id": "OLP-0213",
@@ -3364,19 +3381,19 @@
       "id": "OLP-0218",
       "path": "content/computability/recursive-functions/bounded-minimization.tex",
       "english_sha256": "682737f7312e08999a21f07a0a6859e4e0b4ed81ec5c9094789f774f1596bda6",
-      "gujarati_sha256": "fc520cdceab4189becae4efe6b00dca20ecabe22dd76df86c70496de3752d932"
+      "gujarati_sha256": "a63d5fec80c30e82c2a5d0a87cc2f3810789e043a6e064ef4836672728ca474b"
     },
     {
       "id": "OLP-0219",
       "path": "content/computability/recursive-functions/primes.tex",
       "english_sha256": "76fc5fb7d628c14a52d6a8b0e9fbad24fe15fa49f170e89f8982d79043daa1b4",
-      "gujarati_sha256": "f416733b158b0f9d1e12fc0566e1db792aa76933b6da4ed73b9fc5adc45d8d5a"
+      "gujarati_sha256": "21e9f459f96b1e03c6f3dd3c7d6e4266015f1919b9181c717f7b59321ae567d8"
     },
     {
       "id": "OLP-0220",
       "path": "content/computability/recursive-functions/sequences.tex",
       "english_sha256": "044570a5499177a994d08baaa6109db5db40c6d69dda2d8961909cdce945b8ae",
-      "gujarati_sha256": "2baed9d8089743316e64cf1be070d4aa82f30c309ba64c2cf169a71ed2f28677"
+      "gujarati_sha256": "9303f1270d51e8e5c193b36f83ff1a86379496f4f0ab3ebe9a7c051c70a4c6f1"
     },
     {
       "id": "OLP-0221",
@@ -3394,7 +3411,7 @@
       "id": "OLP-0223",
       "path": "content/computability/recursive-functions/non-pr-functions.tex",
       "english_sha256": "7993ec35fabf2bf885ef199ea208a5d5fc0557ad61ea5a10fd8a90eaaf1e1567",
-      "gujarati_sha256": "29dd03da749c22ed786329438d41b9f5719a7af341080b2266a39b2b45cafaf0"
+      "gujarati_sha256": "d06af680e5bfadb3cb87575204240004d22df624941192126b47a8db2ace7655"
     },
     {
       "id": "OLP-0224",
@@ -3424,7 +3441,7 @@
       "id": "OLP-0228",
       "path": "content/computability/computability-theory/computability-theory.tex",
       "english_sha256": "de85020d2628f48f4e3f76cdcc1e31630f9a1e4a5f6581312c6ee4711ad3bcba",
-      "gujarati_sha256": "2764a3569f94d7086a2d8c71f6003c0fdcf89e72127d55c49ae487ab6c111996"
+      "gujarati_sha256": "b8bf3132702132affbce8366d51da7e818db4a9b7b25b92a4be6521732911113"
     },
     {
       "id": "OLP-0229",
@@ -3436,7 +3453,7 @@
       "id": "OLP-0230",
       "path": "content/computability/computability-theory/coding-computations.tex",
       "english_sha256": "ee3787973d947bd45363fb67b4ad1ab1843c67c6d489d13f66fd5cec592f057e",
-      "gujarati_sha256": "9f99c765fdd4f8997e646f107962c66f39e570635dece1673fde7e04feb0ffea"
+      "gujarati_sha256": "733cd805e9f489c96b95bd0a80da2318e44ba20f24f46695b8092668314126a8"
     },
     {
       "id": "OLP-0231",
@@ -3526,7 +3543,7 @@
       "id": "OLP-0245",
       "path": "content/computability/computability-theory/complete-ce-sets.tex",
       "english_sha256": "8df21b8f708dbf50a1929c42788669af2c7e6b5ab1841eab1c4c328dc9e62030",
-      "gujarati_sha256": "5dc05bc12de2023299a7796b33aa37cb957bf8ebfd2c9570e5ddb0177f4e875c"
+      "gujarati_sha256": "1133667ef8fbb68eb084e4402551642b76658c66a941dcbb7f1f776192d06019"
     },
     {
       "id": "OLP-0246",
@@ -3538,19 +3555,19 @@
       "id": "OLP-0247",
       "path": "content/computability/computability-theory/total.tex",
       "english_sha256": "020737f92a1de1a6ce8664bcf1037021d0dc8454049e5afa6732305015c345ca",
-      "gujarati_sha256": "96daa0bc2eabd65b205153943cb8f3df000de5fd8d1c63400457c605dcc5f418"
+      "gujarati_sha256": "4a31630cc014023625a484c0eae457f00d326ac0faec5efc7b34784be798422e"
     },
     {
       "id": "OLP-0248",
       "path": "content/computability/computability-theory/rice-theorem.tex",
       "english_sha256": "6d6ff6b882375fb44ebb79ee1ef6b2c5e5b6f0d783e8110ce23a681c6afb4b80",
-      "gujarati_sha256": "fa4987bca14ecf8fc3d544af0b53b2a3403a4067b03865e8b59f8d2243f2b83f"
+      "gujarati_sha256": "0cae567898ab5044338ee4ad1f7dbc4cbabe83010700396673735f389336b62c"
     },
     {
       "id": "OLP-0249",
       "path": "content/computability/computability-theory/fixed-point-thm.tex",
       "english_sha256": "53820e9ac9bab541de29bbd3f329cd4b7d42b63c7be76f186ad0a118019e51c6",
-      "gujarati_sha256": "e0ad3004f2f58e0ab765a7fb56e25cb30ed9dd0ef6eb2254a03522abdbd17d85"
+      "gujarati_sha256": "f8c0d2a825680e1666e492d040eee406633cd5171b63d8fb7274cca59cd1a35b"
     },
     {
       "id": "OLP-0250",
@@ -3562,7 +3579,7 @@
       "id": "OLP-0251",
       "path": "content/computability/computability-theory/def-functions-self-reference.tex",
       "english_sha256": "eba836e27cd1df6c051372ce7b15a85236dd9b7e601c2db9a6e1583914481e37",
-      "gujarati_sha256": "00d6ec8af23be4efddbd993eea8c277e94a28d57361cae2c6b376435d241f9b2"
+      "gujarati_sha256": "88fd5d7729ffb570ced6150aa941f0dd178941315920e0c4292bcc826bfa9a3c"
     },
     {
       "id": "OLP-0252",
@@ -3580,7 +3597,7 @@
       "id": "OLP-0254",
       "path": "content/turing-machines/machines-computations/introduction.tex",
       "english_sha256": "659e790a468190fba86918ca1d865510a30e7ab97b629aed7e5491b8cfac75b3",
-      "gujarati_sha256": "44ead86552ddcf9f4ac1f438d2ef551ef2f1da447ea28f7763996624d064370e",
+      "gujarati_sha256": "0d3c2a222ab71d206416af776bb1ad075a98dc4af32cf1ac8b05ef2a5e3e98e6",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3607,7 +3624,7 @@
       "id": "OLP-0255",
       "path": "content/turing-machines/machines-computations/representing-tms.tex",
       "english_sha256": "099ee6e5370880ce3164bdeeb6fe36a06d2387228fa2ce4df943cb88ed6f3afd",
-      "gujarati_sha256": "9c24506a85551880e87abe16a5af73154a74bf322ec4ad6f64c6528bb6c50f7e",
+      "gujarati_sha256": "9234cbc6e0919cd24093e3d1cba481a167bb57d82627f8663032c242ea71cdcc",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3654,7 +3671,7 @@
       "id": "OLP-0257",
       "path": "content/turing-machines/machines-computations/configuration.tex",
       "english_sha256": "8596ba7be3af54cf8eff3993ca931ba11f3664431eb2378f7fda47a2cf446b0b",
-      "gujarati_sha256": "2122dcc80e5e5c1d3e3778e2323691cb97fc74be37e8eeccbda4235105cd8d5e",
+      "gujarati_sha256": "1b777fde1c90d476b87b0f804a5c3546fc3359f3b6d09257a141a520c2118c06",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3681,7 +3698,7 @@
       "id": "OLP-0258",
       "path": "content/turing-machines/machines-computations/unary-numbers.tex",
       "english_sha256": "c1e405708a0c2a3ff77377f136b2d94703174a4a23eefa25a9f6555a13cfcba3",
-      "gujarati_sha256": "9f82e078ed6a629fab9d287d1b01d4a788aa4098a8c76eeb9f723722ef65cddb",
+      "gujarati_sha256": "035dfab5f07d71109c1dfd3969df7041bd8a5714147c72e359a698ebe2103c07",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3728,7 +3745,7 @@
       "id": "OLP-0260",
       "path": "content/turing-machines/machines-computations/disciplined-machines.tex",
       "english_sha256": "b90ae0706db20b57872c40cdbd28e8ecb3d9aa98bbab8f18974ca235e4607aaa",
-      "gujarati_sha256": "8dac805cd5edc5d9994d9e68df3254c310b185585f22c8ee6e1a3b5e71841531",
+      "gujarati_sha256": "1dd47ab4b836f78a6e385ccd0214e52c4a3e5c8cd48e7ee8a1f452d15dbb48e0",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3755,7 +3772,7 @@
       "id": "OLP-0261",
       "path": "content/turing-machines/machines-computations/combining-machines.tex",
       "english_sha256": "02dfa5443489d4035dc4e83de121becb3ebcd8a13564f9531ffb21b8ff5fef48",
-      "gujarati_sha256": "a0b468570773511f3d40fe105bc7e956168d366d78163c992f40c7a01beb82e0",
+      "gujarati_sha256": "6ac901de3bcdf42129888eee05a81db71afdcc06df9703a0de949182ae421782",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3782,7 +3799,7 @@
       "id": "OLP-0262",
       "path": "content/turing-machines/machines-computations/variants.tex",
       "english_sha256": "d751ce8370fa72e3d98762ecf2f928e19b9bf1c94cc17505221da0eec922d35e",
-      "gujarati_sha256": "3fc880bbba6a2d8e0090a76851089f6fa28287bf9f27aba5e323d8bb7016453c",
+      "gujarati_sha256": "87644277c5162c224a74cc73e31708706c0c54a310ab7588392d34a3f03a5f5e",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3809,7 +3826,7 @@
       "id": "OLP-0263",
       "path": "content/turing-machines/machines-computations/church-turing-thesis.tex",
       "english_sha256": "a9073c7499f26e2ae151d434d24aa8e4a9789f84f65a43568a75aab78d49a421",
-      "gujarati_sha256": "533747d3cf22aaeda63735d26040a36daf8bd966bf4be5fac6b7df996da677a8",
+      "gujarati_sha256": "34517147cd4afbf733912eceb6bd8d9a6ea93fa4010bd277714c018b95b27fa3",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -3862,7 +3879,7 @@
       "id": "OLP-0266",
       "path": "content/turing-machines/undecidability/enumerating-tms.tex",
       "english_sha256": "4c8ce821f6a0585dcd5a20f4d7d1082b439c2a21b1450cc967155a5a548f62c1",
-      "gujarati_sha256": "e5644818df3a9c9238df9a50f32339a23482110f0802d3a83716511c96026f36",
+      "gujarati_sha256": "239897bb6acee77841bb15defdb37bbb18e708dd98f8a596c1cce4f21f647967",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3889,7 +3906,7 @@
       "id": "OLP-0267",
       "path": "content/turing-machines/undecidability/universal-tm.tex",
       "english_sha256": "aa4bdd1cf46621152e74cecfe49f34398c6e9f29ac92473bc2835c7acfcf9ed6",
-      "gujarati_sha256": "4a256e27959c51795bc9098f9b3eaea094169e420ba3cb3ce3959cc0e2e64716",
+      "gujarati_sha256": "2643fc96174abf16ff8063aeb40b3ca5b721dee7760bca4cbe652e05837f58fe",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3916,7 +3933,7 @@
       "id": "OLP-0268",
       "path": "content/turing-machines/undecidability/halting-problem.tex",
       "english_sha256": "0ddd299c7af03bdd5bb5b0e8d723caa0d1347ba41977e52429f5d43d7850be71",
-      "gujarati_sha256": "68f1b828e64cc10ac13a83c421ea8e40c025c4d330341b0ca106eba9f960d54d",
+      "gujarati_sha256": "9c68cb9c2432503d22dae00c26d96ea5479aadc1c98f9cb123057c3f64bd1e1c",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -3936,7 +3953,7 @@
       "id": "OLP-0269",
       "path": "content/turing-machines/undecidability/decision-problem.tex",
       "english_sha256": "e55cc5610483e274125f4d5caa00965ecee3b77e819218f7cb6f59e879e9bdd3",
-      "gujarati_sha256": "70342097edc920bbc3f1b226d68ddb38a494bae944a1b814e657eb08fa57956a",
+      "gujarati_sha256": "7b7b10ac740ba529ac88d7635e227cc46c98620ded0695155b07b2a0a18d6f58",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -3956,7 +3973,7 @@
       "id": "OLP-0270",
       "path": "content/turing-machines/undecidability/representing-tms.tex",
       "english_sha256": "9b07ae3b7dc8802daae69390c7c6ca17b1550a0c99b8d38a16732406b28a58c5",
-      "gujarati_sha256": "be9ce5f60d5c9fc3ed751cc4859b53e2b7516bda1d329bc251ee8d7d5645f173",
+      "gujarati_sha256": "f0727dcf51822028c88c80924c770c6ed674dc551b57e613174644379c15e286",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -3983,7 +4000,7 @@
       "id": "OLP-0271",
       "path": "content/turing-machines/undecidability/verification.tex",
       "english_sha256": "4d63cccc4113d567d9f0c874bc0690fa99330705b9a840a344a20ebdcd8a2660",
-      "gujarati_sha256": "0875ec097a61aa1d58006606c792b17002af0b48b5e90f12039891cdf5d400a8",
+      "gujarati_sha256": "711155aa669acc857533c4c1267a5c97eace5df3dde11c17f10007d6d7bb4576",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -4010,7 +4027,7 @@
       "id": "OLP-0272",
       "path": "content/turing-machines/undecidability/unsolvability-decision-problem.tex",
       "english_sha256": "c609e9a9a9dce039d6ef7063d2e604269790462b6c226eec82329128873eab6e",
-      "gujarati_sha256": "2c2a9d5248c7b11b207729effbff3517ed0f8be4c433c4922d5eed832be9e787",
+      "gujarati_sha256": "c776576bae42e5d5627b86066ec0455dc8b5d0eaa8d9e0d32ae7c853cd9d6c83",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -4076,25 +4093,25 @@
       "id": "OLP-0276",
       "path": "content/incompleteness/introduction/historical-background.tex",
       "english_sha256": "24c4a36e9f95064267c6bd001f81091cbc7f963c25e32a6d3c8630483b76d3e6",
-      "gujarati_sha256": "9b58a49c9e2c21cf6116b89d19d86007e857f64d0e0a9c93f4a72b541f5a3fa1"
+      "gujarati_sha256": "8ff30f5a8180d8bf9e0e3a53b4c03c3134bde2ac283577c5f0f6f8fcc64ff4a7"
     },
     {
       "id": "OLP-0277",
       "path": "content/incompleteness/introduction/definitions.tex",
       "english_sha256": "bca709e14f7652027776c1a55e484466d5fe4e2dcc91390f598d374ed70cee71",
-      "gujarati_sha256": "79d49b7ef078bf7b1a44d97230b926db85de984c991a39bac8a051f87797636d"
+      "gujarati_sha256": "4158dec7523572407c314299f0da13b6c99277bb442900ce74dc5dfb940c5519"
     },
     {
       "id": "OLP-0278",
       "path": "content/incompleteness/introduction/overview.tex",
       "english_sha256": "4391b197866deaf9b67d1aa3ab870d0d11eb9d30e73475e56ee757a4c0fef0a0",
-      "gujarati_sha256": "f60cecefeb998efe978c27ad76123c2d2da902fc4fd74881f76d8fddac3a657e"
+      "gujarati_sha256": "cc65e2056a0d2a555f578078e17fb764c8e74ff7be5ecb2b65d0e77fa40b1a86"
     },
     {
       "id": "OLP-0279",
       "path": "content/incompleteness/introduction/undecidability.tex",
       "english_sha256": "ceeb4a161ad8064be0bd024febf2061d9fdfbf8b748293cb28c08c397cfa55f4",
-      "gujarati_sha256": "31b3e2d0c02a60e930af98506443d340a5eeb73a4b1566acea1b88a588a8f160"
+      "gujarati_sha256": "624ca307633df88bdbf8ff9f498968b5c4df3e5b1805c35bf785e8bfcc6819d0"
     },
     {
       "id": "OLP-0280",
@@ -4106,25 +4123,25 @@
       "id": "OLP-0281",
       "path": "content/incompleteness/arithmetization-syntax/introduction.tex",
       "english_sha256": "12b6779f25c86d92821b6f2dbd9acd095d934a7d22438493d5f043b9c5526c96",
-      "gujarati_sha256": "aae2cfa5b5f381268d68e228a37ebc1f3137eeb829409f4943502a2f749bb6ab"
+      "gujarati_sha256": "c044a78a5cbefa51f24704838049c3b63dab2b5357c6f936590963a3388b20d0"
     },
     {
       "id": "OLP-0282",
       "path": "content/incompleteness/arithmetization-syntax/coding-symbols.tex",
       "english_sha256": "bef2c4a725e39661d3534b411cccf9fd5f21bca5e08c401a07a7b32e403fa2d3",
-      "gujarati_sha256": "b4000df2fad6e1d325605376fd71d8c7743eec62bb7d6b01b6ca05db55993126"
+      "gujarati_sha256": "322a224179e677ec8705ff7775796d6559e6f30c005b3c88f271a537a1fc7264"
     },
     {
       "id": "OLP-0283",
       "path": "content/incompleteness/arithmetization-syntax/coding-terms.tex",
       "english_sha256": "8b7fe6f274da5f46458440ad1e2abb4549f983738a7edd9ae90ae994df19200a",
-      "gujarati_sha256": "8a05ec2077a5c004b1e77e244924b2c5874db71b8da58f5a95c2543597de6476"
+      "gujarati_sha256": "53d775c69917651043be898e1619bb5214825d2d0ab100b9804be0fc530ed683"
     },
     {
       "id": "OLP-0284",
       "path": "content/incompleteness/arithmetization-syntax/coding-formulas.tex",
       "english_sha256": "b8658dcae853e6a0e1321e127effe853874900cc16270e1cc25ab03c8f37b8be",
-      "gujarati_sha256": "6bf36c4f12ac904c6eb58f3a4a1236cc1d18f256aa785b29984c1bbab3bbbf72"
+      "gujarati_sha256": "119950faa0d4fa3912f0b642482be209fe0fdd1164c43f686363f87ac355cfb0"
     },
     {
       "id": "OLP-0285",
@@ -4136,19 +4153,19 @@
       "id": "OLP-0286",
       "path": "content/incompleteness/arithmetization-syntax/proofs-in-lk.tex",
       "english_sha256": "841537ac9e922a29d77bcdc56665413533d40831e7b19d9053644ceccdf6b64b",
-      "gujarati_sha256": "e5b9e3a032968c85be7919dd45f094930dc4154538e1ef7d9195b8638d229707"
+      "gujarati_sha256": "cc2362c4e18fe79e60baf3ee6d45989bffd399f72d53cef5ba98d1b332014e5f"
     },
     {
       "id": "OLP-0287",
       "path": "content/incompleteness/arithmetization-syntax/proofs-in-nd.tex",
       "english_sha256": "06044a4b70f61e07629055bfc3cfb7a940ce5ccfc09efe1a5473e9c5e3af3d47",
-      "gujarati_sha256": "50c54e2bfabfe4d198da4f668bdf3db8b6239a0812f01ecd447c893565f6e903"
+      "gujarati_sha256": "b7404d6f2b39c54ca4792794d443bb01f23a31929a4ddac80d1f27c0190a579d"
     },
     {
       "id": "OLP-0288",
       "path": "content/incompleteness/arithmetization-syntax/proofs-in-ax.tex",
       "english_sha256": "6498fe743671727c99bee3ff39efb8e83bf46be470a8c2b613b62a8757c3e4eb",
-      "gujarati_sha256": "ca6a601380f72b7cff106560cd1a7d2c9b9cb9d1958ee8f48621bc272c21d940"
+      "gujarati_sha256": "a0cde9144d56d442921c8c7e0dbcf5800899c7fdcfc62870f94a3c8ad5246b5a"
     },
     {
       "id": "OLP-0289",
@@ -4166,7 +4183,7 @@
       "id": "OLP-0291",
       "path": "content/incompleteness/representability-in-q/representable-comp.tex",
       "english_sha256": "d5b487962fa2cdb7c4aa920366ccd501d5b83c9e9308861906906b802cd856ef",
-      "gujarati_sha256": "9671b5b9ac7dea44dd8be4193d9ef20cf6626f837ee1b774c533f5c0e128a80f"
+      "gujarati_sha256": "2c2c41952dfa72902726e0ec75612f7fccdb618e7478b6b835ad5c829effe573"
     },
     {
       "id": "OLP-0292",
@@ -4184,7 +4201,7 @@
       "id": "OLP-0294",
       "path": "content/incompleteness/representability-in-q/basic-representable.tex",
       "english_sha256": "0bc250900584465d2c4b4db0dc26dbad8b6b23ed808586d9080afe9f91255b32",
-      "gujarati_sha256": "a8633e60e5bf95ac4ca9fc72c3f80c63ef655051f597d7dece422fdfb6163104"
+      "gujarati_sha256": "d9f8b5925c32aa37d98cb9a96871e5b965d1c263c6fce6bcf0a362fc29581a6c"
     },
     {
       "id": "OLP-0295",
@@ -4196,13 +4213,13 @@
       "id": "OLP-0296",
       "path": "content/incompleteness/representability-in-q/minimization-representable.tex",
       "english_sha256": "396bbd36dbb04280e2521c9fb1af6b07ef3084e0205917c22eb308362f035e94",
-      "gujarati_sha256": "745b4a2250622f7c5ab41fb9bb0dd38bb13548c5ce6adc1bdf19e71abcf949ea"
+      "gujarati_sha256": "173c1a91e2089550224b92fe7ff67b0da3807249f266a05c59a0dd08085ef32c"
     },
     {
       "id": "OLP-0297",
       "path": "content/incompleteness/representability-in-q/comp-representable.tex",
       "english_sha256": "48131a3e5cfc021a6d3eda9f9c180ed5ab21e6e31de0237a780c063c02807442",
-      "gujarati_sha256": "04471897eedbf7370a8421e48a5cbb00f65309f2802695298d30b5098317c7aa"
+      "gujarati_sha256": "c928412c5b3332c0a5da52d4d991490b301ab369e071743544e2426cb3231f54"
     },
     {
       "id": "OLP-0298",
@@ -4220,7 +4237,7 @@
       "id": "OLP-0300",
       "path": "content/incompleteness/representability-in-q/sigma1-completeness.tex",
       "english_sha256": "1ea31e10076afcbbd053c9ff69332f486766b1fb7dd1d477379303d0ccc0f4b3",
-      "gujarati_sha256": "9a42f7f95eb7458c3708e6a42c777d1601f575ac05084c5252d9cdc7c7abb5d0",
+      "gujarati_sha256": "03ce3730aa4b9767093dc5677f2521811e82024cf7f53396c61684352bcfc118",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -4252,7 +4269,7 @@
       "id": "OLP-0303",
       "path": "content/incompleteness/theories-computability/q-is-ce.tex",
       "english_sha256": "26919c5d76e83e2084a4b157b7991d7a4f798c61973106e903f93812432122a4",
-      "gujarati_sha256": "1c57c77751f0de30a310ea4f5d29014137f13d195651b3ff505498296b436b4a"
+      "gujarati_sha256": "b93881b993e09b771cb9f35a4b2c4ff7e087fe760345fbb983563b0947df26bc"
     },
     {
       "id": "OLP-0304",
@@ -4282,7 +4299,7 @@
       "id": "OLP-0308",
       "path": "content/incompleteness/theories-computability/first-incompleteness.tex",
       "english_sha256": "36aeeed707ff4825110f032b607a4d8dac82eecebda3453c726d79bfd88ec521",
-      "gujarati_sha256": "f9db0c6511b895b4df2bf2876584236f5cf289c15243983a0e9df2fe723d7788"
+      "gujarati_sha256": "9d25b27ef48ba2b105edf1075511e1496009780eee5b642312c8c7c8562d1dd5"
     },
     {
       "id": "OLP-0309",
@@ -4300,19 +4317,19 @@
       "id": "OLP-0311",
       "path": "content/incompleteness/theories-computability/interpretability.tex",
       "english_sha256": "180003bb40b9c0d66d6e9805dba9989e14b350ad857b45e35479923bb712a966",
-      "gujarati_sha256": "0ea36af89ff21f5a018f88c0ef067d56bb7a06b04975fa5dd4122cc2ab6bef67"
+      "gujarati_sha256": "3f73e1c9c58efc242a2ddf8c8214038c1eff4ba9a0e20678296b398be463c21e"
     },
     {
       "id": "OLP-0312",
       "path": "content/incompleteness/incompleteness-provability/incompleteness-provability.tex",
       "english_sha256": "0f9f91331dc384bcae2953a10d927ce1d39bb922693ea6eec054e48abeffab4c",
-      "gujarati_sha256": "5a38bce55d4c90c2eb82adf314f295573c024ccb0ea30848bc9c8f5e60f98026"
+      "gujarati_sha256": "b9f44bee09cb2b847dad8cfd57f5bdf293ef8be75acedd37829622f3849ed2d9"
     },
     {
       "id": "OLP-0313",
       "path": "content/incompleteness/incompleteness-provability/introduction.tex",
       "english_sha256": "85c5bd1864d412e461a0b7b8c3184db0af1c58940e21facdad02a4c86f56ef6c",
-      "gujarati_sha256": "676e2c89f2a57975c3a935ff15d33ba7f86871cb08a640b16f7367e9a8040fe6"
+      "gujarati_sha256": "d0534883f329a23f5edc26f3e08313883714a0119c1e8a6f2d4384a0541f9551"
     },
     {
       "id": "OLP-0314",
@@ -4348,7 +4365,7 @@
       "id": "OLP-0319",
       "path": "content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex",
       "english_sha256": "8b96ecc610effe58fb1c422015965d42725f9f3832a00558e2b15753861a55fe",
-      "gujarati_sha256": "5f06b83e08bbf2ba404e313dd81a22f8617a1681233991b6647b012a320717da"
+      "gujarati_sha256": "5c870c48f3592b8ba97d84bd8ce2a14198c599d41bbfd640845e5bf86c44874d"
     },
     {
       "id": "OLP-0320",
@@ -4390,7 +4407,7 @@
       "id": "OLP-0326",
       "path": "content/second-order-logic/syntax-and-semantics/satisfaction.tex",
       "english_sha256": "be2351bde2b55b0a7446cfdfd60c62f6939a1061ffa900d9a5939305c403bfc7",
-      "gujarati_sha256": "2c4c873d46e5afbdf2c300c4ac05bd9b7da2e7451a8bd0b368417958e3624a83"
+      "gujarati_sha256": "41cade1b6f4841175ad2301e47fca9b04a5176bbd815406e667bd4b3c8a0d467"
     },
     {
       "id": "OLP-0327",
@@ -4446,7 +4463,7 @@
       "id": "OLP-0333",
       "path": "content/second-order-logic/metatheory/undecidability-and-axiomatizability.tex",
       "english_sha256": "b497aae12d3be8316509937a9919e4b17780d81020c7547561777eb2d9e846ed",
-      "gujarati_sha256": "fb5d54562a084276e3b8c88dce9390a4611d3ab981d9e5cbfe9fa3b928046807",
+      "gujarati_sha256": "7c69fb13362b785fe2f9de369e51d1b5adf133f2022378985c2cbf650f054770",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -4466,7 +4483,7 @@
       "id": "OLP-0334",
       "path": "content/second-order-logic/metatheory/compactness.tex",
       "english_sha256": "6f6e125a26a4b3c0303e675ccae12c1d25ff5aee9b38500e3335a145fb5bb267",
-      "gujarati_sha256": "28c9b09d7f9a9988ba7b5bd7c5279899ce79aac0d75619aae379cb125f94acaf"
+      "gujarati_sha256": "92d340cda79f3bfbd10ea7f1de05f50d4a097a00740c071dcfccee953a65b3c4"
     },
     {
       "id": "OLP-0335",
@@ -4546,7 +4563,7 @@
       "id": "OLP-0345",
       "path": "content/lambda-calculus/introduction/reduction.tex",
       "english_sha256": "974b487078982e551afa7213faf54e35b1dcc37a3f1d38b7a42cc4f34c6322d6",
-      "gujarati_sha256": "50f4baee5ff85909b71c84a87755f4456516187683ae297b1da187e711e28c2c"
+      "gujarati_sha256": "cc61164f4c28373b8634f076e8604ba718d499e3016c645c0d719c50e981e7c9"
     },
     {
       "id": "OLP-0346",
@@ -4576,7 +4593,7 @@
       "id": "OLP-0350",
       "path": "content/lambda-calculus/introduction/computable-lambda.tex",
       "english_sha256": "dc8ed2fba6b292e6a4e46bd081300c14b388a8109cbe617cee7a4e513d73743c",
-      "gujarati_sha256": "5f87da63c4f5a6bc1407f8e8b70570489bb59a9c0b6b0b600521ac6068940dc1"
+      "gujarati_sha256": "253f48b5b428e6328448f720665f5db575193da7ed4c543aee3f5723c1f01770"
     },
     {
       "id": "OLP-0351",
@@ -4588,13 +4605,13 @@
       "id": "OLP-0352",
       "path": "content/lambda-calculus/introduction/composition.tex",
       "english_sha256": "cb8cd3db3bf994933f1de1eeb3a9f99e108b3699ea8d53f7218f9861ea3e2b61",
-      "gujarati_sha256": "5ed6a99db69266324a329a643787ec54e43db7519647427847b66603ba7daf7a"
+      "gujarati_sha256": "fa9585dd0b7161ebd08d16ad8e139b654b1a9513d35feff14148de8b42f502f4"
     },
     {
       "id": "OLP-0353",
       "path": "content/lambda-calculus/introduction/primitive-recursion.tex",
       "english_sha256": "04e8bc4bc52bc324158574551382bba00a369aeeda5fed708541e702746e4350",
-      "gujarati_sha256": "25858626c8ec02003c291f15586d1c785eea1201e8e6e2f9d5cd3b77d79424e4"
+      "gujarati_sha256": "5dce2887143c9a8025e68a9fecd6ae42fd4f49efd99025c9321dbf73e08c7200"
     },
     {
       "id": "OLP-0354",
@@ -4606,7 +4623,7 @@
       "id": "OLP-0355",
       "path": "content/lambda-calculus/introduction/minimization.tex",
       "english_sha256": "e0fbbc26c033f303410498fec8dd8dda3d610e0ced8df38d1de1189a8d590bf1",
-      "gujarati_sha256": "2012851a1d6c52a3ca1cded42124fa2439e32555d0f063b33197d70c4cef68ce"
+      "gujarati_sha256": "0f05f369ecf362e4273956e5b864e990942ef7f0ce2882670c97af095b570cc2"
     },
     {
       "id": "OLP-0356",
@@ -4702,7 +4719,7 @@
       "id": "OLP-0371",
       "path": "content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex",
       "english_sha256": "88130e362effc83767b2fae97dcab4b6ae13f657a7d7a43da2df13883c9d54f2",
-      "gujarati_sha256": "166649cf6d8c25b78a2a2d43a6260eb77b2d1f0ce307281f369df31e5c667d23"
+      "gujarati_sha256": "650c70d8e0e00e02884fa7c5a101d51dfa498e268986b2b1610dcd8c9c29d89d"
     },
     {
       "id": "OLP-0372",
@@ -4726,7 +4743,7 @@
       "id": "OLP-0375",
       "path": "content/lambda-calculus/lambda-definability/arithmetical-functions.tex",
       "english_sha256": "f0364b6753655c14d14d4b0950c2a41edf695ea2593a3f0768b94438defdc6a9",
-      "gujarati_sha256": "48c659b6583755636707b830a4e12e8d01b5be4594f196ab20d8ad45d97f9345",
+      "gujarati_sha256": "78b0fd88d924a1f8b74537476ad272e5fc2fc506c78931a7877f2cce118ae7ae",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -4772,7 +4789,7 @@
       "id": "OLP-0378",
       "path": "content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex",
       "english_sha256": "70719932ac70e3f47f37b6a3dede92793ef4a4f0ebdc18c2478a23d8264879bb",
-      "gujarati_sha256": "7f7d5e6a6c2462004011b69e361e6411244c97bf9a8203af3e490abe36a7a0ab",
+      "gujarati_sha256": "dcbecda32fe382b94a9f6072373b537a2a23a5620f32daa75c3c21d9f06fdeec",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -4792,7 +4809,7 @@
       "id": "OLP-0379",
       "path": "content/lambda-calculus/lambda-definability/fixpoints.tex",
       "english_sha256": "a65ae50d890220d124611e9ec41d38d2c9f2095917fc7f3a5f611f617fbb9634",
-      "gujarati_sha256": "d2f9c4dbb481955558f553321d59609db9c7c064285052aa65339d4d7b48fd11",
+      "gujarati_sha256": "3ffc675e428252b41ab9d2c7e90205956c325cf3072a1d4a86d3fca87e5ea55e",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -4812,7 +4829,7 @@
       "id": "OLP-0380",
       "path": "content/lambda-calculus/lambda-definability/minimization.tex",
       "english_sha256": "c65e9cbd14ffc99101d8abdcf7737fb92e34894062968f6b07d6dcd89e3c4c40",
-      "gujarati_sha256": "e205a90dc2c445d8a73a5665ae6b93722cb9929c44ad1b7f62102b25d249daf4",
+      "gujarati_sha256": "50f97e7103c44ef3d1c2747d43c98f117bba3f21dc556c5ff2d5d671d9a8c28e",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -4862,7 +4879,7 @@
       "id": "OLP-0386",
       "path": "content/many-valued-logic/syntax-and-semantics/connectives.tex",
       "english_sha256": "5eab2399773774dcc0ad724bf710775b247fa781eddca68a814f39537880ff30",
-      "gujarati_sha256": "07e7ff070eee18beffcbe15a37fdf1af6884badfbf016aebca926906df862954"
+      "gujarati_sha256": "fe7286276d957c7ad93e978220517632dcdfe0402a3459c2693d1364fea9a3e5"
     },
     {
       "id": "OLP-0387",
@@ -4910,7 +4927,7 @@
       "id": "OLP-0394",
       "path": "content/many-valued-logic/three-valued-logics/lukasiewicz.tex",
       "english_sha256": "fe499a0fa941ad8d370b2f0346660d76aad7b4aad999a54ea88f79cdacc2641a",
-      "gujarati_sha256": "4691e1f1afbc7f3ea70db0b41a4e96e49cd2da4a4dcb4c2abc3875c7fa33a2c5"
+      "gujarati_sha256": "b107001fdc6326b2b627ca1fa839868deac870cf9834648950552b76cf19da24"
     },
     {
       "id": "OLP-0395",
@@ -5000,7 +5017,7 @@
       "id": "OLP-0409",
       "path": "content/normal-modal-logic/syntax-and-semantics/introduction.tex",
       "english_sha256": "472bb6066a6995031744114d0238d83c60eb6a3d241d8e77571c59a4b912fed6",
-      "gujarati_sha256": "eeb233d520d29699262fb951a7517e2ccb7380ae8ae206b871e981267fd318cb"
+      "gujarati_sha256": "a331da2bf7389ad84f0eee7815b01914949dfd51b081cc69f141d56a577f437b"
     },
     {
       "id": "OLP-0410",
@@ -5012,7 +5029,7 @@
       "id": "OLP-0411",
       "path": "content/normal-modal-logic/syntax-and-semantics/substitution.tex",
       "english_sha256": "c06b8018d76c34c2242503d94f209cc4c6c731542e9eab27a099b2e794fa30ff",
-      "gujarati_sha256": "c8382d456bf9b1378e25756dd36499bfd633feca12157511e595f9679cb8e4e5"
+      "gujarati_sha256": "42499c705d28d3388cb4d84672e39277592d3d7cd3ec15551c0180711b7cde86"
     },
     {
       "id": "OLP-0412",
@@ -5048,7 +5065,7 @@
       "id": "OLP-0417",
       "path": "content/normal-modal-logic/syntax-and-semantics/schemas.tex",
       "english_sha256": "2644661ac31c8a11b18826df77ecd26332c0b3452f584d08260c01ee4fe727dc",
-      "gujarati_sha256": "3e4381402f7189234d1015ecf8dffa1c810c1e40452f332c30988ea5e97025b2"
+      "gujarati_sha256": "7b1e886e16b10536c7747009146fffa5a3911027102b8f90bb1e929033e508ae"
     },
     {
       "id": "OLP-0418",
@@ -5102,7 +5119,7 @@
       "id": "OLP-0426",
       "path": "content/normal-modal-logic/frame-definability/second-order-definability.tex",
       "english_sha256": "1b4691078284c0f45e4ec808398c3952649ec79732167d7b2d6a1ce7ad974490",
-      "gujarati_sha256": "519350a5d48fa66556b4e62af7d7e447236eefd7628bc0a7b430b62dbf4a48d9"
+      "gujarati_sha256": "ad4197d35a25fc21c7f9f6d16618cbbad1b145b696c16908499b052743f190d1"
     },
     {
       "id": "OLP-0427",
@@ -5198,7 +5215,7 @@
       "id": "OLP-0442",
       "path": "content/normal-modal-logic/completeness/introduction.tex",
       "english_sha256": "c9ecf5ad894817a8446043393bd6b5d5e20e9755134d32fe362b503306a51fe7",
-      "gujarati_sha256": "d5c655f6fb42d48db5b3a9c819239833a4dd9c94b643b361bbd581a73a1962d8"
+      "gujarati_sha256": "0b1add50a799e28cdde45b21b9244365106f65ad17b944d792fcc17886edae68"
     },
     {
       "id": "OLP-0443",
@@ -5236,7 +5253,7 @@
       "id": "OLP-0446",
       "path": "content/normal-modal-logic/completeness/canonical-models.tex",
       "english_sha256": "7d21c989f62f34ed387f7cbaef899f8b6d2c37467306110765c7395f70b1e4c3",
-      "gujarati_sha256": "c8e9ee6afffe733541a3dafe42d5a14ccfcce62a17baab852e23b93d9cfb4d03"
+      "gujarati_sha256": "80ea4931e4210e836241af0c9214b99729bd8f20988b8d5fd6421b1a631c50dc"
     },
     {
       "id": "OLP-0447",
@@ -5260,13 +5277,13 @@
       "id": "OLP-0450",
       "path": "content/normal-modal-logic/filtrations/filtrations.tex",
       "english_sha256": "33219caedd7ed764901499b694eb234af0fcf15c1ccea29b9799a1c32d3b71af",
-      "gujarati_sha256": "553df5b633bb2c223d7f63444faad488f8f96696d0e288795daa02f7a4aa87d0"
+      "gujarati_sha256": "8a3c5c3d083b4f49db8a35775e62d5d4dd4855c532793ad1a96fc483b2dd5708"
     },
     {
       "id": "OLP-0451",
       "path": "content/normal-modal-logic/filtrations/introduction.tex",
       "english_sha256": "820ad3aa62f77568e5c98e874d7b951fc8048754b4a7de08eb4e97f168d87896",
-      "gujarati_sha256": "a3f17b13d16778aa4b200b3641db5ed54ab4599a32124be7f9418cf4770d2af4",
+      "gujarati_sha256": "e75e7d39990c12a039c8576eba551aa14e4bc2fb00b38a3581ff065b8f301c8a",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -5312,7 +5329,7 @@
       "id": "OLP-0454",
       "path": "content/normal-modal-logic/filtrations/examples-of-filtrations.tex",
       "english_sha256": "dd1ef75f7d093eac0dea76bc43a05591fdcec6dca8cdceb21ffa1ffdbe9310aa",
-      "gujarati_sha256": "0894d055ff78d4f4779ad240c230c84b21156981163cf1e8ae7fd0dbfcbe5408"
+      "gujarati_sha256": "340ab3445da236ac1a2820685d071e1274b60bc02b70d29e265913cfdf0d2cdf"
     },
     {
       "id": "OLP-0455",
@@ -5330,7 +5347,7 @@
       "id": "OLP-0457",
       "path": "content/normal-modal-logic/filtrations/S5-decidable.tex",
       "english_sha256": "f6f07c518a0df3bdcff427979834a918256085715f1353b5b35cc6dafe75d1b1",
-      "gujarati_sha256": "bfdbe231dda7434aacf30464cb6fbecf872978072bd19c6e981b9e19dc837ba2"
+      "gujarati_sha256": "41b3bd42b764714c4ea1ceaed200198418036c1caedc5be3b38dd5c42e386e79"
     },
     {
       "id": "OLP-0458",
@@ -5342,7 +5359,7 @@
       "id": "OLP-0459",
       "path": "content/normal-modal-logic/filtrations/euclidean-filtrations.tex",
       "english_sha256": "f1daa99cd7f5b423e8cf1e0259b979d89bc329fa7f921e701a5a931cfa81d5ce",
-      "gujarati_sha256": "d9ae3f39c5aef4d82d93a83db618ff49d3a266bdfcaedc17cd8976bd19afb7b9"
+      "gujarati_sha256": "4e64d03496fb4ef983c385319d7ec510a0b33297fbb68f40a941c7376a667850"
     },
     {
       "id": "OLP-0460",
@@ -5360,7 +5377,7 @@
       "id": "OLP-0462",
       "path": "content/normal-modal-logic/tableaux/rules-for-K.tex",
       "english_sha256": "781f917de40a4b8e0c38ade5e7cd1d9eab39a629563df7f6d07e0434ab5dffe3",
-      "gujarati_sha256": "084411e69620beb52c72728b991d858d7d5e95e9c13f43f92200e4e1eef77437"
+      "gujarati_sha256": "7defac757c376e112c69963da36b5a838083ae036c05422cb530630470681fe3"
     },
     {
       "id": "OLP-0463",
@@ -5410,7 +5427,7 @@
       "id": "OLP-0468",
       "path": "content/normal-modal-logic/tableaux/completeness.tex",
       "english_sha256": "ee4e86d1549731cdbe7088d4d682c304f04a9c007a93a525c99b25959a2c2d90",
-      "gujarati_sha256": "ec6399d482de507ba987785818424082b755c0a45f0325dbb8b46f4272eccb79"
+      "gujarati_sha256": "835fbe2f177181e43b801a4f66c01e09c6e22a24d466d9b21254a67ab097627f"
     },
     {
       "id": "OLP-0469",
@@ -5440,13 +5457,13 @@
       "id": "OLP-0473",
       "path": "content/normal-modal-logic/sequent-calculus/proofs-in-K.tex",
       "english_sha256": "62589ae78eea5962800114b6fdfffa1923072dfb10c85746d042c4d5dc7f4c30",
-      "gujarati_sha256": "16ee8d7ce955c559541c9bd470e560ebd30c35c00b534904bb7d7042e3a5d960"
+      "gujarati_sha256": "89bb2c6b38d7a8d875a54fc2bcbd5e182daad507b09c87c79af04c21a6e43045"
     },
     {
       "id": "OLP-0474",
       "path": "content/normal-modal-logic/sequent-calculus/more-rules.tex",
       "english_sha256": "7208b51ded8fec09ae57789b113c42fc47b8e8a4c8e6c290c8f7b25ffb27ef45",
-      "gujarati_sha256": "f532f95a2bba836ae3b6c564a05728b03a74433a61a8512afc5a3cb77cf961f0"
+      "gujarati_sha256": "db47ff2413068c33166e8682efcea3b164367072127e2d26c4873f03b725d65b"
     },
     {
       "id": "OLP-0475",
@@ -5458,49 +5475,49 @@
       "id": "OLP-0476",
       "path": "content/applied-modal-logic/temporal-logic/temporal-logic.tex",
       "english_sha256": "002d60bc4f9fd0b84f7d062f1cf8a325563ce8f343c5d070e124e4f05c4115e4",
-      "gujarati_sha256": "0eb30b472f771b4f332461b4be0485b746979589d492d003efa478fbd1280805"
+      "gujarati_sha256": "263e551574dda30734adb753e8717343ada8f15e7d089cae19e20658f1304695"
     },
     {
       "id": "OLP-0477",
       "path": "content/applied-modal-logic/temporal-logic/introduction.tex",
       "english_sha256": "327c7c72f1b98905b0786413d23b688185ed185226419ff49bcd78aaeb3f76dd",
-      "gujarati_sha256": "a0db6e0656c8c6033b5e244660011c487b2a5c6e286e69c118deb8b877c764a4"
+      "gujarati_sha256": "614e5bc1ab874177b2fe1e907ee998d8dc6fbe92ef32fb9d3d000f09e0c7e413"
     },
     {
       "id": "OLP-0478",
       "path": "content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex",
       "english_sha256": "237c841d5cb359d63f994fd71e13fb6e7101c266c2390e0059ab52e9efb8fd6d",
-      "gujarati_sha256": "65d18f32c19ceb45f4f904cfd6ee74fe244a4a3098c4e88affcbc08089c5c12c"
+      "gujarati_sha256": "a4c4a45cd33eeea2b099d2df5ba0de883a14986cac1af2dae4de9c3290d4d048"
     },
     {
       "id": "OLP-0479",
       "path": "content/applied-modal-logic/temporal-logic/properties-accessibility.tex",
       "english_sha256": "63699c7012da1cd23c29024e0e1ebecedaac878fcb0d6678fd26d69b7400d095",
-      "gujarati_sha256": "3a2f100edd67bd2e15987564354f087fec725082d9b474612731418367d93cbd"
+      "gujarati_sha256": "836b57c3780bb7f49283cd0307ef0d319a3551f814700144a63e1345a268c83f"
     },
     {
       "id": "OLP-0480",
       "path": "content/applied-modal-logic/temporal-logic/extra-temporal-operators.tex",
       "english_sha256": "610e36a049e01fb2ace59164fd64a6482a8109a49e5d859af928922edfe26f97",
-      "gujarati_sha256": "17215ba1a2b2700d2f10c1e2353a8e06c448cf92e591d099dba35971afe6ab7b"
+      "gujarati_sha256": "c1124e2c28d2983f8227e19214d07126120f099039a5f291f6a44748ddf40d95"
     },
     {
       "id": "OLP-0481",
       "path": "content/applied-modal-logic/temporal-logic/possible-histories.tex",
       "english_sha256": "29a288f0012cbdf900f927cb285864444ca0f8d7dea27c1d037cdaaae40e924a",
-      "gujarati_sha256": "1eb3cbdfc99e104fe084c88c7a85f1c75e61f3ff4778a003c58afaa3a25ad6f2"
+      "gujarati_sha256": "65aa6c1a2294d2408aa64af80ec2faf8875a8ba09ebc7297f2b6553f127da48d"
     },
     {
       "id": "OLP-0482",
       "path": "content/applied-modal-logic/epistemic-logic/epistemic-logic.tex",
       "english_sha256": "12674717c3c51628c4a275e5c34b38b66e2ec1eb7bbffea7bf08629d68489834",
-      "gujarati_sha256": "25a86945d9fb3e24c6ae4089cf9e223fc3d665657c8a721aeb46b51f53cfd524"
+      "gujarati_sha256": "439dbcc3da5d3708435ff8a1a383419650168acaaa9ed54a55538897015f17b0"
     },
     {
       "id": "OLP-0483",
       "path": "content/applied-modal-logic/epistemic-logic/introduction.tex",
       "english_sha256": "71bf564e601b3c58991a67a6081363b661bdaf0daa925d023158797a3e189186",
-      "gujarati_sha256": "a6d687c3bd1b6b93c16e71eb7a87bc9dc465d706ca9d91e82c3af4e687ef043e",
+      "gujarati_sha256": "a7c3efc923ed5e05196c23673aa6fad175079cafc0770be9cdeb2912e4030fc7",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -5520,43 +5537,43 @@
       "id": "OLP-0484",
       "path": "content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex",
       "english_sha256": "a3dbe66fb9357878583c30a38b9801609179a229bc1ae39a6fd3e565f243e455",
-      "gujarati_sha256": "27fad7e14d649017fd7bb8c7d2e1f73f84890d0867eda8eb54aed3c6104b6534"
+      "gujarati_sha256": "0da2bd21939e6acbb172843599a32f2bb0df09ca04473f8ea0fb2a2fea3850dc"
     },
     {
       "id": "OLP-0485",
       "path": "content/applied-modal-logic/epistemic-logic/relational-models.tex",
       "english_sha256": "2c35ea27376dd725cd7695eb76a679a8d9187c17a3091dc7db972886374daf21",
-      "gujarati_sha256": "ef21e2f67f61efeddde88084a289f5a20c57e2498b05d010c2d822209dc26c60"
+      "gujarati_sha256": "608c66618078cfdaae06a99d04a55d55b56eff301f39c64420100d3f4a70437f"
     },
     {
       "id": "OLP-0486",
       "path": "content/applied-modal-logic/epistemic-logic/truth-at-w.tex",
       "english_sha256": "d1a57861965ea7a83ae4e6a37a6fcb19f5fce14c1a16336f551f6a0101060abc",
-      "gujarati_sha256": "1305aac6972fe2f38918323990fd6ecd7643f5e75c9ba4915e1c6141109b6a9c"
+      "gujarati_sha256": "7c85382c9f7c74b7d447e37ebab6227c74a522127a9ee16106f81f3288df79fe"
     },
     {
       "id": "OLP-0487",
       "path": "content/applied-modal-logic/epistemic-logic/properties-accessibility.tex",
       "english_sha256": "b16925e353d0ef707658018dfded176d8ac04d486b0835b408349546d079e30d",
-      "gujarati_sha256": "93f70375bfb7161ea8ad41372d9eb4e3e5e713076cc3797a19c9fe1b2d4dc36d"
+      "gujarati_sha256": "a181a361bb6feaea197f9991b1c9f985967f0b9bf7f4ae2f740255cb63b7a486"
     },
     {
       "id": "OLP-0488",
       "path": "content/applied-modal-logic/epistemic-logic/bisimulations.tex",
       "english_sha256": "3be0d4f2009365ab48416c0235ba2a8dfa8a5c04a68c0066d377959a0489c60d",
-      "gujarati_sha256": "c3585c75b98e0d4c279db5a7e1a47006a6762c9f40c0a1581e8693fefa9982a0"
+      "gujarati_sha256": "277e51caf96ad723b040d556361ad6d069806ffe65ec4af64422bb833e1b8c0b"
     },
     {
       "id": "OLP-0489",
       "path": "content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex",
       "english_sha256": "9f39c9626584c27c3ce6509b5f4cb49db0c501e6fb9852598e66892db400beee",
-      "gujarati_sha256": "bd7b888f3135e44c62d059e732237b21b5e3c09b3d1e7df7f6ff4025f85e02e1"
+      "gujarati_sha256": "c3d87c545d9fb799fd457b9f670d7023ce09a213c52ed9bdc77fd5b3013ff566"
     },
     {
       "id": "OLP-0490",
       "path": "content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex",
       "english_sha256": "b5e8c2ba742dc473a01dbc6f3908250b2afc6deb12f338019ac9482cfea361cd",
-      "gujarati_sha256": "c2e2fdf122c147973360a65bf9a01dcfd84959692fda421f6c2f79191089c6c0"
+      "gujarati_sha256": "a9181ebe2eaee30a470f857d098601e5102756fce0427d816c5601e8daaaa5e0"
     },
     {
       "id": "OLP-0491",
@@ -5574,7 +5591,7 @@
       "id": "OLP-0493",
       "path": "content/intuitionistic-logic/introduction/constructive-reasoning.tex",
       "english_sha256": "0e2e1481d7a5d642bbb24f9a77b1521b56c1aa7d17842dd6b8c9e21cdb6d9ad1",
-      "gujarati_sha256": "b0d7fffb3e8ea18caf5939781c31ad30954f6346008dc19635e49d333a6ad4a2"
+      "gujarati_sha256": "d8f77c66ae1cd758e0f70bfc0dde9794a8feeab36fca46863b81657ac57bfca6"
     },
     {
       "id": "OLP-0494",
@@ -5586,7 +5603,7 @@
       "id": "OLP-0495",
       "path": "content/intuitionistic-logic/introduction/bhk-interpretation.tex",
       "english_sha256": "6f8701c34618a8d310aa25f298ee2f9df549364ad6d9c75516964e8d82ae2540",
-      "gujarati_sha256": "b0c613f84360a7c3635c5f5d29ca5aa4a76ab290d01c497b4ed736a2a9f41ca4"
+      "gujarati_sha256": "cdbcd90605b6cd35c64368c535486e283321da0967b27865d2f381c36c8c5264"
     },
     {
       "id": "OLP-0496",
@@ -5610,7 +5627,7 @@
       "id": "OLP-0499",
       "path": "content/intuitionistic-logic/semantics/introduction.tex",
       "english_sha256": "e69a3d0c1eca8eab6b6dd8fb8664ef4290fbd2e929f1c3faaa4dcd217e2d0a00",
-      "gujarati_sha256": "03a137b16af1825264da7223ea6e1789a64b178d9423bd9a07c63482290bfe29"
+      "gujarati_sha256": "7675b6a2fe67e8eace13690551f7be067809922c779fc27062bdbcbbea8cb998"
     },
     {
       "id": "OLP-0500",
@@ -5640,7 +5657,7 @@
       "id": "OLP-0504",
       "path": "content/intuitionistic-logic/soundness-completeness/soundness-axd.tex",
       "english_sha256": "ad6dd34af76e2848ba49f32f2599bdd96137c93ad50c496f553fddc1755a9125",
-      "gujarati_sha256": "4b84688ff1289dfe46c5676f7a211600ee35806167c419a82c337dffac099597"
+      "gujarati_sha256": "393e5abac5a0d792f89b4f7121cd789f79b6844ae472453e1fef589b4fa2dd51"
     },
     {
       "id": "OLP-0505",
@@ -5706,7 +5723,7 @@
       "id": "OLP-0515",
       "path": "content/intuitionistic-logic/tableaux/soundness.tex",
       "english_sha256": "1142fbf2a886a87a2a38f45263e17fb54dc2eeda94664a8663e6dd634ed3d012",
-      "gujarati_sha256": "0175f2d06a3fb5221f9753443d0e52c3891d325a3ef016bc4dc37811178c5bb6",
+      "gujarati_sha256": "e6c0b0bdf071f7217a37206dc7637efa354640001555fb5c6c4551f5b38a23a9",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -5756,7 +5773,7 @@
       "id": "OLP-0521",
       "path": "content/counterfactuals/introduction/counterfactuals.tex",
       "english_sha256": "b99a7ee8d111ff23508238df4fae5208e76f84f1a2cba55c5eecaff5814f7dba",
-      "gujarati_sha256": "944d28d253b7adceb7907770ae37e6ee0f09c4ea6f8bf1897522ea3bad0e1dfe"
+      "gujarati_sha256": "8891a5bd413d2f95fc3aed47046aca3576a0389199e7743f4c6cc4ade6e88639"
     },
     {
       "id": "OLP-0522",
@@ -5768,19 +5785,19 @@
       "id": "OLP-0523",
       "path": "content/counterfactuals/minimal-change-semantics/introduction.tex",
       "english_sha256": "52eadae36895fda99f808b74a27529041a2fa0bccbfddea6c11eec92c016b2e4",
-      "gujarati_sha256": "bc4348ca05402330aff7dccb207c10db9759bc59e8987f663c1f51a356a84db5"
+      "gujarati_sha256": "17a784a8365cd719359f37ef9946f5d9b9ac5fc77729d14aa7284dc58db5826b"
     },
     {
       "id": "OLP-0524",
       "path": "content/counterfactuals/minimal-change-semantics/sphere-models.tex",
       "english_sha256": "8086fe23ef5707ea236526c24de19199690ae25ff49ac7e523d7ca79173fee37",
-      "gujarati_sha256": "9af8620189164fad8f9371afd52d36f322b6c9ae3e3b0f9f0ee2ff22fccc9021"
+      "gujarati_sha256": "4211aaaeda4f836b83937786dda4870d059eaf168fd175ba94b7073764620b0d"
     },
     {
       "id": "OLP-0525",
       "path": "content/counterfactuals/minimal-change-semantics/true-false.tex",
       "english_sha256": "cd1c4ae0d9b97228174e754a0f786211c56f689360a476ba1ec27858f58922e9",
-      "gujarati_sha256": "4735b64328f20d97ea5e853211eac1ab9ff23175ea42e4f91dfaf93b3a022b81"
+      "gujarati_sha256": "97f6bb63dd417e96d7000f8b310e22986fb19c9acd1cda15596b547313280a6a"
     },
     {
       "id": "OLP-0526",
@@ -5798,19 +5815,19 @@
       "id": "OLP-0528",
       "path": "content/counterfactuals/minimal-change-semantics/contraposition.tex",
       "english_sha256": "bf3efbdee2ef7ffb044355a15128b37a9632a2c2a3fe3337d38c42644ab9a2bc",
-      "gujarati_sha256": "91c61ccc7fdabd71563e93074f1a178f64245a0171feb350998a4b019fb6440d"
+      "gujarati_sha256": "2bf95d1f83fefe0017234108b1754a38cdc7efb3a0c8f792648bbacab7a36352"
     },
     {
       "id": "OLP-0529",
       "path": "content/set-theory/set-theory.tex",
       "english_sha256": "2ecb71a25920205cd2d00a9ad69601348ff5fd0db30e5b94d396d0da01007a21",
-      "gujarati_sha256": "eb470a1bc4adbf335d48633421818ddf36a93e0fff497cb8c38974a29593fd25"
+      "gujarati_sha256": "98a790e800e4982aa083d4ce9a53f954e24eafb50802c02c4ff167451adb34a5"
     },
     {
       "id": "OLP-0530",
       "path": "content/set-theory/story/story.tex",
       "english_sha256": "d8a35d662d8ba0ef853832e82502a4c802f13edae6055c14a578fe051aeabd03",
-      "gujarati_sha256": "7f0244288c960f2e95c6f8fbe0c9a6a8febe834494fc4ed72c974fc0280285f9"
+      "gujarati_sha256": "2d18e74ab7bf50f40146642ab3e704adb892bbe0cdeea581d3463f0dd7f8eacd"
     },
     {
       "id": "OLP-0531",
@@ -5828,13 +5845,13 @@
       "id": "OLP-0533",
       "path": "content/set-theory/story/predicativity.tex",
       "english_sha256": "c5cedcd2a3116e12338c7eb16e4704c2b9bb1eb6c93d9754585dbe8ba45912aa",
-      "gujarati_sha256": "d8d9762ccf6c47c3f130f6878979140344c753b911cb3e08046ef3fc21516966"
+      "gujarati_sha256": "fec89fc5bfcfc13968ca9eb0e0f62b7b4e127e1c224ba92e94f2369d67ec1774"
     },
     {
       "id": "OLP-0534",
       "path": "content/set-theory/story/cumulative-approach.tex",
       "english_sha256": "86099ec03bf39142ceb2d76826a796a91731caa5eae0cd35d74b6c1a7fe2f798",
-      "gujarati_sha256": "406d630c98b96fba4eb2edf4ed84703d9e58fa92ec4c71cf643ba90bd11f56ee"
+      "gujarati_sha256": "d0d4126d56215bba8550639ce15c6e169092132ed0270d030067aea1409bfcd2"
     },
     {
       "id": "OLP-0535",
@@ -5864,7 +5881,7 @@
       "id": "OLP-0539",
       "path": "content/set-theory/z/separation.tex",
       "english_sha256": "5e4a9611823aa454b51908d88aa15f3fd4ee41af84f847a98e1c8a003a9b7a0b",
-      "gujarati_sha256": "b69123900add155945875e833da784adb7a6719fce6464f0db893bb2ddd0c1a8"
+      "gujarati_sha256": "1109146df1d47f04fcbf04f77ac1e973db032fc0ba4ba6ef27bea592f922baa3"
     },
     {
       "id": "OLP-0540",
@@ -5876,7 +5893,7 @@
       "id": "OLP-0541",
       "path": "content/set-theory/z/pairs.tex",
       "english_sha256": "6e386f6c7bb1e2a08dd198e5ad421083df93eb4273efa9370d92b5432d11843f",
-      "gujarati_sha256": "66ef1a50a74378def8a422f29ac0251e689627503dc3cac73452372572d42f28"
+      "gujarati_sha256": "fb14b4ff7baeb96cfb520d733b902764c16802743b1bbcf9a0dc3256a4a83322"
     },
     {
       "id": "OLP-0542",
@@ -5894,7 +5911,7 @@
       "id": "OLP-0544",
       "path": "content/set-theory/z/milestone.tex",
       "english_sha256": "15127543e5463e6dc278ab5cb43c4127fe55a54696e9b076d77c053608a5ff40",
-      "gujarati_sha256": "6fedf939f25a1478ca822bc44025b491a1cddadc5bdd88644b817db8e22e4324"
+      "gujarati_sha256": "bd1ebd941f61a033d8b2b395029eaa4ccafb191dcda13c6c6ce83cec00b88876"
     },
     {
       "id": "OLP-0545",
@@ -5906,13 +5923,13 @@
       "id": "OLP-0546",
       "path": "content/set-theory/z/arbintersections.tex",
       "english_sha256": "866857905e11e5f329a248326ba04ba14f293b388bd8e3573caaf05fb2b7d56d",
-      "gujarati_sha256": "4485faf4731e1b69080a4216360a7265d02e1a8781ef53fd5c7f54b3e15ad799"
+      "gujarati_sha256": "1f811c1f62f61039ff332f86fef502fa5d504e2407ce098925a771512a057377"
     },
     {
       "id": "OLP-0547",
       "path": "content/set-theory/ordinals/ordinals.tex",
       "english_sha256": "bacf063dff89b8bdbe263ce56294e66b10e208d4bccc9ce81119aaa9968e0d63",
-      "gujarati_sha256": "3eb012194bc0e67586089d5c9518d8727d3e01369956bef550e910ee6d547afb"
+      "gujarati_sha256": "efadaa9f65b3db75e7fd01bfb5fff2404497663b6f465a64e1df6d6a950351d8"
     },
     {
       "id": "OLP-0548",
@@ -5984,7 +6001,7 @@
       "id": "OLP-0559",
       "path": "content/set-theory/spine/idea.tex",
       "english_sha256": "72e78cfef1d30e6a2e097f398dd5f502654f906c855dc226b9f616947a2b6955",
-      "gujarati_sha256": "155045bf26167697e933ba2cb933e06c07b770a70446319628dffe533bc9ea03"
+      "gujarati_sha256": "3adba5b289b7214f22d9beb22d769cf82206afe3044c9d9d44cba9fc5d81de5c"
     },
     {
       "id": "OLP-0560",
@@ -6008,13 +6025,13 @@
       "id": "OLP-0563",
       "path": "content/set-theory/spine/zf.tex",
       "english_sha256": "94df3fb797ff5d12ce812c586f3dd8211fd7972ebaf25d3363bb135ad7686d73",
-      "gujarati_sha256": "d3c7abdd61c0795743c4c59b6fea83261af721c1e287e7158e90924e819fe9ac"
+      "gujarati_sha256": "27629312a2cf3ea9cbb3d9ef3c6109fc755e4b534411e1fb50a2abea88ce153e"
     },
     {
       "id": "OLP-0564",
       "path": "content/set-theory/spine/rank.tex",
       "english_sha256": "fa9b9faa09478d4d5d6e510c52a2d5752fa72985db8efaff4a432a0e24d81dd0",
-      "gujarati_sha256": "bd2ee76f201019e6b1e60e11dc9063af6bf103ac9c85fba57556f0754cd257b3"
+      "gujarati_sha256": "45d040536dce499c8d0f5ba5fd3382ae1b595078a7291a2ea9bc28ee7376b8d2"
     },
     {
       "id": "OLP-0565",
@@ -6032,7 +6049,7 @@
       "id": "OLP-0567",
       "path": "content/set-theory/replacement/strength.tex",
       "english_sha256": "4f3e4108f3ab822b38f880ddcade17b6e270a0f0272d9b0c40e9a9a389911301",
-      "gujarati_sha256": "ffa503e3cc6e4fc949e5a0eaf3a6a9dd6a04b2d3f323dcbbcd34061f808df7d7"
+      "gujarati_sha256": "eca66dc3f65e8294bf791e7f03532003cca48721fa762e76bbc000bb720d636a"
     },
     {
       "id": "OLP-0568",
@@ -6050,7 +6067,7 @@
       "id": "OLP-0570",
       "path": "content/set-theory/replacement/absinf.tex",
       "english_sha256": "fd6cb8f41f12694c74f9cc52336851f0b04eee98efbcdad5b60300c2de0ebea2",
-      "gujarati_sha256": "5cc5ecf0f6f33c30790b4fb0836cd7ce9bc6c7861615df4354abdb8f536290b0"
+      "gujarati_sha256": "6d449a65bc71bb0ad9803040e0c7b8b657b77cc5680228e5134d739ee65818e2"
     },
     {
       "id": "OLP-0571",
@@ -6062,13 +6079,13 @@
       "id": "OLP-0572",
       "path": "content/set-theory/replacement/refproofs.tex",
       "english_sha256": "c034323f1402beaf3d329ac7d7a0be6e192bd86ea81ff3efffe29229aca9cf43",
-      "gujarati_sha256": "49ff6a40e6ab6dfb755f057bcffa1c60a4a94b9131765180eaa89a1f8e107cfc"
+      "gujarati_sha256": "ac7a8dd706504b03b052752a27d29b4150be0b2c2c4256c1f404082db8161bbd"
     },
     {
       "id": "OLP-0573",
       "path": "content/set-theory/replacement/finiteaxiomatizability.tex",
       "english_sha256": "31413d0ed7d34d8cd7ee45cbf8f137fb28c954de9ed84ef6bed96f502fad4cf4",
-      "gujarati_sha256": "c6b6f6e0e94e77a74f7dd20fd99a33580f43b160fbc29c38d887b4192951f510"
+      "gujarati_sha256": "d4ba8994bcf56237951aaa9991d0b36bf5ecb112c65877e5c58607322bfd75fd"
     },
     {
       "id": "OLP-0574",
@@ -6092,7 +6109,7 @@
       "id": "OLP-0577",
       "path": "content/set-theory/ord-arithmetic/using-addition.tex",
       "english_sha256": "df075118aa83c2a15b36a8a07bb50e385c5c60d3914fce5d895c96b68bb2d774",
-      "gujarati_sha256": "54c52a27923fcfb6fa3e156586066d9efc5232ab4df6ba4f70bca737d92e4210"
+      "gujarati_sha256": "c7933d5827f127ebe17e6be46e81915a02dfe8136e275534d82398dee38eb996"
     },
     {
       "id": "OLP-0578",
@@ -6134,7 +6151,7 @@
       "id": "OLP-0584",
       "path": "content/set-theory/cardinals/classing.tex",
       "english_sha256": "facf3eb5d19661a660d1c6441f09c0acc909f944253f4c7fe129048f8ea35bc6",
-      "gujarati_sha256": "b1f605b86595b54edcfc199d62715bfaa38d514f3bafa72dfdda5e78e0dfca97"
+      "gujarati_sha256": "c1f80bd68ccb7df48fb2c150e29512f28ab3ad945987a9886a88f35847dfcb0e"
     },
     {
       "id": "OLP-0585",
@@ -6152,7 +6169,7 @@
       "id": "OLP-0587",
       "path": "content/set-theory/card-arithmetic/opps.tex",
       "english_sha256": "fe59199062c34a36e296a777ee0da52721751686f202735791a472d0a0906872",
-      "gujarati_sha256": "4b0e43189cf12acc1605dae4ecb762ce9ece726d66dcf602efb6f8bdca033698"
+      "gujarati_sha256": "3b2a60ddac071b0e9db342f26d3bbe9c7a365cc9ec8913717a79d1884d34584e"
     },
     {
       "id": "OLP-0588",
@@ -6164,7 +6181,7 @@
       "id": "OLP-0589",
       "path": "content/set-theory/card-arithmetic/expotough.tex",
       "english_sha256": "3c24595966608c406bd3b8f2eec62edc0476017588fee15ec14ba64798b208ec",
-      "gujarati_sha256": "418d0e606480bf512b4b4a7ec740701b86de83091643f5bdfe5f21f795935ce0"
+      "gujarati_sha256": "017765bab1abedd989bcc26ce0619bda76aafcfcf983be660640c02a9f76e81e"
     },
     {
       "id": "OLP-0590",
@@ -6194,7 +6211,7 @@
       "id": "OLP-0594",
       "path": "content/set-theory/choice/tarskiscott.tex",
       "english_sha256": "2cf102fa76c9cb3c1080901967626539d8da1aa6dda38dddbbc743ae5e883579",
-      "gujarati_sha256": "fde76aa0932d220f64cc1c87bb1431f8b3bb1944342ee261c0bc483a5c326d94"
+      "gujarati_sha256": "e08474ba9e113025bb1119a4bac5ac5c6e8b5d37de6f4e138aeee7cf0794c2a9"
     },
     {
       "id": "OLP-0595",
@@ -6206,7 +6223,7 @@
       "id": "OLP-0596",
       "path": "content/set-theory/choice/wellorderingproblem.tex",
       "english_sha256": "9ca7bb6570d323e7caebb910c975827a9411c1bbe2b4dabd6d41f9ebe2f04fa4",
-      "gujarati_sha256": "bd60e7a93a6b445dff4a28e682d46e22339b7a0729bbd69b0d416bb281982762"
+      "gujarati_sha256": "a736ab85c9c8537e6d728bb18e11670c0ad1590df3069e116f5c7e3a4dda65d4"
     },
     {
       "id": "OLP-0597",
@@ -6224,13 +6241,13 @@
       "id": "OLP-0599",
       "path": "content/set-theory/choice/banach.tex",
       "english_sha256": "51f2d8e142b4bccd21bc0aa06330ecff874360d32005b34c415955eaaa24943a",
-      "gujarati_sha256": "c4ac613cd7e31845c53fa17730a8596181c1aeba23b5e9d2ceca632cf7d90d53"
+      "gujarati_sha256": "607100aa72871030347f515592ce0b0a8504925ecad0a298a69ba2f933341816"
     },
     {
       "id": "OLP-0600",
       "path": "content/set-theory/choice/vitali.tex",
       "english_sha256": "e9ae48138df4af723de80b69d70d43e2a77f3cc9c0ec680eded3a333c0892b32",
-      "gujarati_sha256": "a66f5d95821fa85ca2400692c3fe29e4a1643f804520dbf3ee0b163650203b9c"
+      "gujarati_sha256": "496a77eb4b31f6f2025f22deed0253e20fcea194c6780fd05af8735bb1f69093"
     },
     {
       "id": "OLP-0601",
@@ -6288,7 +6305,7 @@
       "id": "OLP-0605",
       "path": "content/methods/proofs/using-definitions.tex",
       "english_sha256": "0496b9489f10eb402e2eb91b503c7b522c2e73349e1481ceb9781f2e191a3bce",
-      "gujarati_sha256": "d167e62babf7e88dfdfaa814ba6f0eb78184df8dc620383ef4520b75d3e44cb5",
+      "gujarati_sha256": "a8473813e65bba041435fea612695e3eaa127b0513ac86f5472764c965175b26",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -6308,7 +6325,7 @@
       "id": "OLP-0606",
       "path": "content/methods/proofs/inference-patterns.tex",
       "english_sha256": "63bd616d75f232f7789ef8f9c8508327ca86e07fd2a03f80909f8d1ebf95020e",
-      "gujarati_sha256": "818de9955a9928cfc775db18bc74b9e294566ea3d4cce502e7148fcc516ccf97",
+      "gujarati_sha256": "b874c5049b678b9cbfef818390d03cc6258c7231f3400f0169b263940c6d0e07",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -6456,7 +6473,7 @@
       "id": "OLP-0612",
       "path": "content/methods/proofs/resources.tex",
       "english_sha256": "69bf95954428e38a55dfca85aa13d62ba2b9992afa406364da4a0b251d86fa44",
-      "gujarati_sha256": "3f22344a52ba945ba7270bc6d6391b3effddc79c3d0d33ff283791b82dc81cd2",
+      "gujarati_sha256": "dc9a3fe1cc450ea42aca0bc4eb78a61071906fc792c7b5d621908899219e6db5",
       "by": {
         "model": "gpt-6.1-sol",
         "effort": "ultra",
@@ -6635,7 +6652,7 @@
       "id": "OLP-0622",
       "path": "content/history/biographies/georg-cantor.tex",
       "english_sha256": "aadadf813251dfc5337fde2b1a4da6dff17e1de0c4b9629e5f541edb030fe9fe",
-      "gujarati_sha256": "3a176232cd89904be886c91618944e5bc919697f73ff0040a40fc1c608f64e5f",
+      "gujarati_sha256": "c32f29ae1b9d078f81dfc2ce839fad9ddba41829cb7656dc0f2be34a8f4f6227",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -6662,7 +6679,7 @@
       "id": "OLP-0623",
       "path": "content/history/biographies/alonzo-church.tex",
       "english_sha256": "4ddf4dbe8cb1049a23e149abf11a8d1ab46dacfbc3a8351b90bb954c8133119e",
-      "gujarati_sha256": "8fdbf1deba84ef1156cfc548a75339e9b42d85098d99f96243562770847e31a1",
+      "gujarati_sha256": "8e9e0e96d0bd7624a29a91a405435912f047b909245acd959aef60f56d0770e7",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -6689,7 +6706,7 @@
       "id": "OLP-0624",
       "path": "content/history/biographies/gerhard-gentzen.tex",
       "english_sha256": "408dd58408ae82521025e8fcaa688d6025ed3bd84752721b826906bfcde5e6a0",
-      "gujarati_sha256": "0139210c3e8c9b8126fb6c52706619fbb02306df49fa037fdeec64b895785719",
+      "gujarati_sha256": "6a9cbb06e6c6c51e689134dc3bbfff1567bc8c81759b25574b33439318eeca41",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -6716,7 +6733,7 @@
       "id": "OLP-0625",
       "path": "content/history/biographies/kurt-goedel.tex",
       "english_sha256": "b1096c00b2909587e2ac9bae78c9fb1484e4b056e4ebc13c08316cb85afc2664",
-      "gujarati_sha256": "a8b10245b92756632cade6d3a04abf8d579fbc2f938c8f8f6cca09b5fafdd602",
+      "gujarati_sha256": "542b2079b2f1d42caab0b49d751dae670a98fd99b0fccd5003e69b04badac93b",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -6763,7 +6780,7 @@
       "id": "OLP-0627",
       "path": "content/history/biographies/rozsa-peter.tex",
       "english_sha256": "cd1559c7f682712f7257c16abe9afa075178ba9aa6a587b035d7e466d3bf668f",
-      "gujarati_sha256": "2de4000296fadb3ced7f129516563045b56802bfac072188f326a73227557bc2"
+      "gujarati_sha256": "c3a4b4871cb6fca85b57cc7793cb0dc47d87b39451f0a8d2f3b32aa38e403745"
     },
     {
       "id": "OLP-0628",
@@ -6829,7 +6846,7 @@
       "id": "OLP-0631",
       "path": "content/history/biographies/alan-turing.tex",
       "english_sha256": "105de99d822a0dbb375d0d4bd8e3ed3847b7f77d1f1c4760f62cbcd0b7f2671b",
-      "gujarati_sha256": "37ceb44f46776194f7a36eb7ead1763eb7bd44f51c8bbcf6853169fabcd57965",
+      "gujarati_sha256": "3fe80e3e6db99fd8e9efcd73ac853aeb729e1fb84d85c908a7cc3eb4c9633cea",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -6856,7 +6873,7 @@
       "id": "OLP-0632",
       "path": "content/history/biographies/ernst-zermelo.tex",
       "english_sha256": "2bf8bef1ebdfcadf3ae701be0416db71d1a24786269cec3b8e41a767f8499a41",
-      "gujarati_sha256": "d98042630e1e6c75cb67533004231e82d47f14e473402dda3c910d3a63372510",
+      "gujarati_sha256": "1573fdebc9a936f010c33e90bf9b4c979385fdcf49d241d834a1b1e66c0cbee7",
       "by": {
         "model": "gpt-6-astra",
         "effort": "ultra",
@@ -6889,13 +6906,13 @@
       "id": "OLP-0634",
       "path": "content/history/set-theory/infinitesimals.tex",
       "english_sha256": "3786a8e92d38becf74effa7b233c16f9bca37d5f6b0ac90d7049e71e77118436",
-      "gujarati_sha256": "890fcc08ecfeaac52bba496050043f583e78e70fc936b21fb8f4c97c873b0b6f"
+      "gujarati_sha256": "fe0c80ee947dfbc371350964eeae160f9df4b7159137ec389a7043e14d70fed9"
     },
     {
       "id": "OLP-0635",
       "path": "content/history/set-theory/limits.tex",
       "english_sha256": "df5d36d65e7abafe7503527229866dfc618527177e567b16ce33ec01c683783d",
-      "gujarati_sha256": "f0d0f5c6000f941879641acebbb0ee5efb7aa8711b68da37c2545143c09cb0af"
+      "gujarati_sha256": "820668dd80de9b2da8d5624330d8cdb3c1e6f52bcf76b64f02ecc879f4a90ac2"
     },
     {
       "id": "OLP-0636",
@@ -6913,7 +6930,7 @@
       "id": "OLP-0638",
       "path": "content/history/set-theory/cantor-plane.tex",
       "english_sha256": "6abfeede65f95ac668d6e679053e537b0beb2ffcd566c1cdbdc223b0b767c737",
-      "gujarati_sha256": "b4213a69661d43e07d491130588908239f35515789e704b723a25b62d342a3d1"
+      "gujarati_sha256": "24e3f9c36c3d392aa7f5ecc19ddaef7baaedd950f45800daf5b05be7243118c2"
     },
     {
       "id": "OLP-0639",
@@ -6943,7 +6960,7 @@
       "id": "OLP-0643",
       "path": "content/first-order-logic/axiomatic-deduction/provability.tex",
       "english_sha256": "7f7165400dad6c1c62cd90d46e86d5f485ca851e83d3f73ef205ed634b84ea79",
-      "gujarati_sha256": "e8f9e5d1525eb112f62374899300b61a2b4863bae0e78d0fe4b15a0bbcb67d8f",
+      "gujarati_sha256": "6957b759e577312ba23442c320946ef25272b2cbb2f021f2052e2c9654ac68ea",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -6963,7 +6980,7 @@
       "id": "OLP-0644",
       "path": "content/first-order-logic/completeness/maximally-consistent-sets.tex",
       "english_sha256": "f2bc62fc8b385c2c68d58c5a95e5e9a18ff11820b8f63ab17810b281aeae4b51",
-      "gujarati_sha256": "d1228504e40d5c48791312e8b4e7b770e078a33d537cc7e7a3e78068105709ee"
+      "gujarati_sha256": "7ea3e309a1034a064e8a50c0a9d8684e59bd988ec6b5a1d2636c3f5038ea4546"
     },
     {
       "id": "OLP-0645",
@@ -6981,7 +6998,7 @@
       "id": "OLP-0647",
       "path": "content/incompleteness/representability-in-q/c-representable.tex",
       "english_sha256": "95d02f4982ae3ce8a01422b06515b4a37aeaedfac49e2f883dcad351def072d0",
-      "gujarati_sha256": "4094ae9bbe169e86ad5303f634533812a95be19a342620ea78163984b2d562ff"
+      "gujarati_sha256": "cc04b603c44ccc8ab6885684b1b4204cfaee7f21e04bef22d3966ddaf1d0c64d"
     },
     {
       "id": "OLP-0648",
@@ -6999,43 +7016,43 @@
       "id": "OLP-0650",
       "path": "content/lambda-calculus/lambda-definability/lists.tex",
       "english_sha256": "65011d98e9f7484a6da8310227096fe1d72bad74d24db096dda5f0873c1f4c97",
-      "gujarati_sha256": "2708c386e358de20cc26a8d14d7a91d133259e8131d1d0912861ed7da31067bc"
+      "gujarati_sha256": "f74a93253d5e0262934a87c825f1435dee8d53a1a3b064a0b23276d8b59c01a8"
     },
     {
       "id": "OLP-0651",
       "path": "content/lambda-calculus/syntax/conversion.tex",
       "english_sha256": "0179bc8cb297b394faaa6955ed852a1f0300ee3a9b254081ccfc3ef68844052e",
-      "gujarati_sha256": "38746873e763e9d7e6beec345217bcf7e967163892e9c314c05c461bfd2263d3"
+      "gujarati_sha256": "da3a3ff71c2576779680dcf2759f7711bc9b29958291839cb1e135f3ff2e77a0"
     },
     {
       "id": "OLP-0652",
       "path": "content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex",
       "english_sha256": "3c31cced541d949d031c706ea2042db536f047619dfedb6f06257555ea84c061",
-      "gujarati_sha256": "623f6207c67bfbbcd25a57e9e7f4352eff12d5994bb58f284d467af18176b691"
+      "gujarati_sha256": "de6051a529e0f706417feb8b83ebb00300dc9ae31c18ce9752bb2f5130d6d508"
     },
     {
       "id": "OLP-0653",
       "path": "content/model-theory/basics/nonstandard-arithmetic.tex",
       "english_sha256": "12f6c3e97c59d1f37b73695f126c7c03cffc6fcbd659e6a21ab95437bd15ab9d",
-      "gujarati_sha256": "d0c876384b4d52d6f024c71ed837f006c09cd43cf57dc8d4454911704c8e1e0c"
+      "gujarati_sha256": "f1eed3e49aec9637b06645b3a5230edef667f7d59cb66802597a766e0110528e"
     },
     {
       "id": "OLP-0654",
       "path": "content/normal-modal-logic/syntax-and-semantics/normal-modal-logics.tex",
       "english_sha256": "a48f8fbe50c76b8ff8f0dfac091ee98f8e4a9e893637364e66c589945e4a8474",
-      "gujarati_sha256": "d9dd5059418b76df20b3a2dda852bbe69fb5beca5c24f452d17e7b9670805c7f"
+      "gujarati_sha256": "27d2ae4f437d58ca04e5bce80183149d69027768e3cdb88f415e77eb1b95b11d"
     },
     {
       "id": "OLP-0655",
       "path": "content/proof-theory/cut-elimination/ce-largest.tex",
       "english_sha256": "1ea55e9f187e9daf9de01d795d158934d0871b216a0a61f98b062c0ab8b4ec1c",
-      "gujarati_sha256": "c1bae0b2f841b679ed3204b76b3f60c29fa839c79e2075f17799934a62cf39e6"
+      "gujarati_sha256": "5e0da813d48ed7c31991021107cbb774d9b89118e321a893927fa250a7c8b6f2"
     },
     {
       "id": "OLP-0656",
       "path": "content/proof-theory/cut-elimination/ce-topmost.tex",
       "english_sha256": "930858ac1885a22be7f561047de54c702127d914720572042917ed3c8cef3214",
-      "gujarati_sha256": "c31ae922dc53dccd529c23b3c6306642b63c641233b40d947d31909e1bf3f2a9"
+      "gujarati_sha256": "d1c5fcc02c5c74c34c7ee9be0587ef8b077e96b31924ce70fddc42ea80061a0b"
     },
     {
       "id": "OLP-0657",
@@ -7047,7 +7064,7 @@
       "id": "OLP-0658",
       "path": "content/proof-theory/cut-elimination/interpolation.tex",
       "english_sha256": "e2b64e1d701f79c2cb40f57cee8ace532bd2fe6f6f9ec597c0ecbc77fda9104e",
-      "gujarati_sha256": "3c20988915cb744918a3107056514c812826ada5f562f99e3892ef911c41a8c0"
+      "gujarati_sha256": "986aaffe3e7515b83fd6251d0fc03a872b791f8e1231fab47d63843d40c205be"
     },
     {
       "id": "OLP-0659",
@@ -7059,19 +7076,19 @@
       "id": "OLP-0660",
       "path": "content/proof-theory/cut-elimination/intuitionistic.tex",
       "english_sha256": "4fc53ce7b95d519d63b400945ad34012779aee9d48404b74cfbfee829a0c9b26",
-      "gujarati_sha256": "c20b38d4e062d26688bc02c33c0d07fd5b5e0f54a1f8b15113b56d7e03118623"
+      "gujarati_sha256": "cc732f1e66eeced4d4a580c88e0c41132a4e7ab0abd04a9b44834070778feb39"
     },
     {
       "id": "OLP-0661",
       "path": "content/proof-theory/cut-elimination/midsequent.tex",
       "english_sha256": "e070f69fe844339b3b9b3a4e53468aaf331a24b2596eb36a28f909fa3387aa99",
-      "gujarati_sha256": "52eb727d0d35df0b60f27ddcb3ed26c1f04b36374cf9016f6f20ab79652c7a33"
+      "gujarati_sha256": "1351f4d2522ad4d09b31c6e37764e09be3b7f4047e498a62f1f8f789966d95db"
     },
     {
       "id": "OLP-0662",
       "path": "content/proof-theory/natural-deduction/grafting.tex",
       "english_sha256": "a7157a4cffa4a4a862c3ccca068d1b57b190ac830bbc7ce53a2df999663fe519",
-      "gujarati_sha256": "aa5273efd44ca19a59b3f78607bffbce923aed7ba251cff9fc74e342a5f01e93"
+      "gujarati_sha256": "d43ab3ecc3f25dea84de6643c3ddc179b3875e31e64076ed8fa636d6cd5433b0"
     },
     {
       "id": "OLP-0663",
@@ -7103,7 +7120,7 @@
       "id": "OLP-0665",
       "path": "content/proof-theory/natural-deduction/quantifiers.tex",
       "english_sha256": "74ed2f5f4d196ef50218dedbe90f165de108033a322f3e92dbc969d87f3bd957",
-      "gujarati_sha256": "86446e470bbe374fd99d381a2702cb1b14aa364b9e9f1682d02e00c338ae5fbd",
+      "gujarati_sha256": "e9964366efc5edef187c56d3a43a2d6291728b65372e7c4bbf3d730a02552e5a",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -7135,37 +7152,37 @@
       "id": "OLP-0668",
       "path": "content/proof-theory/natural-deduction/rules-proofs.tex",
       "english_sha256": "0bcf0b2ee130188295f81cabb47e058a856ed3e6eeec2e5df8e552e3e4e8df56",
-      "gujarati_sha256": "b580583622726157233c1a66e793d24079a12b52610f3a0c36464134239edaa8"
+      "gujarati_sha256": "0ff5f2f2aa41852c5290e2d82469ee1c58e289ac476484f3a2c725878b1b5761"
     },
     {
       "id": "OLP-0669",
       "path": "content/proof-theory/natural-deduction/sequents.tex",
       "english_sha256": "838a883ad78be2c58a1c21cd84ac9dca8469872ad5ec0ed8ad01e3e8e82b2d54",
-      "gujarati_sha256": "7590bc2bbec0f8d8afb8583fc279d5ae38c32ea51557969e6aa8d445c4112b8b"
+      "gujarati_sha256": "e29c5c88cb8859bafb48e0cb4bcf135bd2a570b9fd2f7e76427cc571afabdd71"
     },
     {
       "id": "OLP-0670",
       "path": "content/proof-theory/natural-deduction/translation-G2i.tex",
       "english_sha256": "c47d1aa05da27e96ff4459611148ca86943441176ce46a67427c3aa59bf38276",
-      "gujarati_sha256": "a40f38d55d7a021663cc38d5f09db7db569f11b782f388cd0e48c3108a448871"
+      "gujarati_sha256": "e36d4062e62dc557fc6d3643465e251b42dda315db0b6ee98ad8226b892728fc"
     },
     {
       "id": "OLP-0671",
       "path": "content/proof-theory/natural-deduction/translation-N2i.tex",
       "english_sha256": "bcdc9e912c815aca8702cfe0346eba3a308dd2569e4dcca2950cfa0c590a0be4",
-      "gujarati_sha256": "73a8814a9311145da7141636e73819f3fbb5a38268c5db09bf724483511d2d4a"
+      "gujarati_sha256": "57abcfc24deaea8da7b8dc6776a757c30c6f89313d2b90c64c7fa3a6647b3689"
     },
     {
       "id": "OLP-0672",
       "path": "content/proof-theory/normalization/introduction.tex",
       "english_sha256": "0fa27f608c760663b6380ea308e56269a9d6659e37cfad14a5e3ec7ca6940dd5",
-      "gujarati_sha256": "ca3d2082f96fca3f6267f52b0215cc9ba794e7f60875aa809cf537401579dc50"
+      "gujarati_sha256": "138c11982408ed8eb1bd96523b8321ff59f6a287f5a7edc576559017135269ac"
     },
     {
       "id": "OLP-0673",
       "path": "content/proof-theory/normalization/normalization-thm.tex",
       "english_sha256": "ec1fd2839474750e88e272f8e90be4d8001f328b03f666b39e7a36518d2d12e6",
-      "gujarati_sha256": "4869769c4ac793f5add335d701b70858113e74ca73a31efd791147a474b9a272"
+      "gujarati_sha256": "645b2cfccdfc7bc64992ec335e3c5933f5667106bf2eb4b9535d5ec302543abb"
     },
     {
       "id": "OLP-0674",
@@ -7177,37 +7194,37 @@
       "id": "OLP-0675",
       "path": "content/proof-theory/normalization/permutations.tex",
       "english_sha256": "7e7ecafb16908e749788e898e1651da247561dfe79c9a2539bf79e73099348ed",
-      "gujarati_sha256": "d88ca6eeb4c9765567f726423963d9c43ed6185d0a3baa678edc0c958a1f6914"
+      "gujarati_sha256": "25da014e94cf6b23323786070a8fa51e71a88558a58933accfbf3a01ba58abbc"
     },
     {
       "id": "OLP-0676",
       "path": "content/proof-theory/normalization/reductions.tex",
       "english_sha256": "2785b7f36d7c9deb83028e80f89d1143f05e56ea6ca37ffeda8a66af4f4ce731",
-      "gujarati_sha256": "49ef63df2b1d8cba714a539c2154e25aacbf16deb328786d87e5bcf541ecf4f7"
+      "gujarati_sha256": "61b7e5938b8f27a81be5ad40f64d6871a30e61e211a611b582375233d4148b7f"
     },
     {
       "id": "OLP-0677",
       "path": "content/proof-theory/normalization/segments.tex",
       "english_sha256": "083d9544d8870daa58030ddf36209e1447fa7bcbbb2a1cc08f3d1eaf8c3cc9db",
-      "gujarati_sha256": "77e26da245c9c42137454ffa16e330e114f26e79cd6e706cd7e9ed3f20b1b6bf"
+      "gujarati_sha256": "3ab767fa458e08924cc7d2ee0d41a9f1bc24f41ae1ccbf68ec34e07479a6739f"
     },
     {
       "id": "OLP-0678",
       "path": "content/proof-theory/normalization/translations.tex",
       "english_sha256": "070919f142090f49cb60e3e8456cca3b2b34c369c2f22796767795a1bb6bbc67",
-      "gujarati_sha256": "6f7ea39b8a361eb16a96d4624b3c3dabb4f5de568a29182ea02d1146e9b9a9fe"
+      "gujarati_sha256": "1f93d660a65bb70216db542c31acf1250aac27daa0e57952f96db8b7771a0e0b"
     },
     {
       "id": "OLP-0679",
       "path": "content/proof-theory/proof-search/completeness.tex",
       "english_sha256": "4ae649a8588a1ae4f82c22b142fa67690bfd8615cada1499b02d1d62db87a665",
-      "gujarati_sha256": "4db4a8a6480c626f5a8256307f04139d258d57525aa73c359b1ca6769add6f17"
+      "gujarati_sha256": "c5cd52393aceb1560f04361984e48883b26486fbc254e75704988a8ff73811c2"
     },
     {
       "id": "OLP-0680",
       "path": "content/proof-theory/proof-search/introduction.tex",
       "english_sha256": "c85fedf2ffa728c646c91417c475aa796de5d2d32b09c487475a721b2290ae7f",
-      "gujarati_sha256": "d3f6d7f73e57217626095e5edc289b44bdf8724683938b593b51c73661b29911"
+      "gujarati_sha256": "c72cafcce739ffeed60564cd59d7ae777cd9d06f7ee38f2fe115bc18c619c212"
     },
     {
       "id": "OLP-0681",
@@ -7225,7 +7242,7 @@
       "id": "OLP-0683",
       "path": "content/proof-theory/proof-search/search-algorithm.tex",
       "english_sha256": "681c94baba43fdb7b9f212487ee932b2df65020b792a739f6531d94defd87060",
-      "gujarati_sha256": "a6a66dc590ddd085164fb98a08c25983ff7f5d56eff6efe67f90f34058ed5007",
+      "gujarati_sha256": "35d7c27c7ed133d4679afcf135a0a5586118fdbc7d899569a30c30a3afc4fbb5",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -7245,7 +7262,7 @@
       "id": "OLP-0684",
       "path": "content/proof-theory/proof-search/tableaux.tex",
       "english_sha256": "ef89ed960280ad83e330b6d86aeeb4812c03857eabd505723184f835c91ef10b",
-      "gujarati_sha256": "b95c62bc0234932506b80523f82ad2d5f83d32a6d5dd72a855601e24962be2c1",
+      "gujarati_sha256": "a6454e85ba108964ac4c714b2971f2fd1cfa1bf535f8c636c9b3be8c32234fe0",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -7265,61 +7282,61 @@
       "id": "OLP-0685",
       "path": "content/proof-theory/proof-theory.tex",
       "english_sha256": "6f46b6346fc37b3a75a4f98c56351c46458c2f54f8cdca151da015261c0fd92f",
-      "gujarati_sha256": "a0792eaa38deb631863ec39569927ff3708f175d758a7fbe318f407fdb74a6bd"
+      "gujarati_sha256": "762600d34df2d855ffc55c83c9d24bac1d5ab223a92b4cdff3d5c83051337a37"
     },
     {
       "id": "OLP-0686",
       "path": "content/proof-theory/propositions-as-types/introduction.tex",
       "english_sha256": "d1e4e979af0f251cc4e7d93d8f32e4e0b9e2e8b71e349b0deecfa78649f460c9",
-      "gujarati_sha256": "2d030c3664021b181354227ab225e55b87999e8aea69ab049b7aa8f90ecbb8a4"
+      "gujarati_sha256": "9e0bb76dad56b870b0129c4c3f874c23c74b448389e5b8b47f79fca50eea541d"
     },
     {
       "id": "OLP-0687",
       "path": "content/proof-theory/propositions-as-types/normalization.tex",
       "english_sha256": "56c9430670f6e37d7ceb3781c63f2ffd1258f7533dbf4bf9e4c99278b43e67be",
-      "gujarati_sha256": "e0b885477252f0fecd9b5333175ac8ac601f939a87209f1f2d7956b3677acf26"
+      "gujarati_sha256": "14ec8272f2770f33fe878bf7af5783ddd3c4029be34f39bb24778b035c906316"
     },
     {
       "id": "OLP-0688",
       "path": "content/proof-theory/propositions-as-types/proof-terms.tex",
       "english_sha256": "efeb3a9e0573794a31ef1cc56221cfb9f52c166ed73b4408118d0e9a2357aa66",
-      "gujarati_sha256": "c0be606582b35d80667982813af25d7fa20be6061df972c66938b481d7cf0882"
+      "gujarati_sha256": "8b58df09f5982eac809778803cafd7d4cfa447508cdcd9c85000d45c51ab11ae"
     },
     {
       "id": "OLP-0689",
       "path": "content/proof-theory/propositions-as-types/proofs-to-terms.tex",
       "english_sha256": "659493297b55668bb3c57b1999a8fac3c45b6db7564a83b6147e12628b5f217d",
-      "gujarati_sha256": "4f473cc1b874659e4b7cf428d4fb20e0d4eb56657b3ae9165ff62a234244047a"
+      "gujarati_sha256": "bd168a9ee42f3c1e048afa8ca70cc3167ab925c7ae35976bbad198a947a14b30"
     },
     {
       "id": "OLP-0690",
       "path": "content/proof-theory/propositions-as-types/propositions-as-types.tex",
       "english_sha256": "fe9ab2d869edafb1ddd1f3c2c9d29985cfbe1d561d6bfab42d68d1ef68444001",
-      "gujarati_sha256": "ed3cff8fe6ce88cdad42667e55964477766f6c14ad7fe52df54c4ed3c265a1b4"
+      "gujarati_sha256": "a6a35498eb9f03ac8f0cc979906efb9ed8a832660249f8e01985664a48bbaf97"
     },
     {
       "id": "OLP-0691",
       "path": "content/proof-theory/propositions-as-types/reduction.tex",
       "english_sha256": "2235ecd6b10d70a165d30bcf4a2251fed13f8f75e896726caf210cbc97406215",
-      "gujarati_sha256": "210a243518dab851abeaaed1fb9023952f5d84100e65e1f109ae34a71a8f73ce"
+      "gujarati_sha256": "2c4a7eede1242a5d2bdb532f37eb6a9e2832f7b8147a76620f348de8ef1aaf13"
     },
     {
       "id": "OLP-0692",
       "path": "content/proof-theory/propositions-as-types/rules-tN2.tex",
       "english_sha256": "028e19b146423187a4a0057fee449ac084cdfc3c987f0a366787784aa64a2ee2",
-      "gujarati_sha256": "c4f7e9aa8548e5eeb90616dac5f7e3cd685bc5c98a9081d841712791f0886394"
+      "gujarati_sha256": "0f61829eefa9bcf1a76e813471e61230d1d5521ff151272083addd13b57ceabb"
     },
     {
       "id": "OLP-0693",
       "path": "content/proof-theory/propositions-as-types/rules-tN3.tex",
       "english_sha256": "eb80bf3d8a410691a1c86bd6cced090427f8c42c547a74f24ac07a3618fa2379",
-      "gujarati_sha256": "c0c418f527dbfa76205846dacc1b832560e27e25fc9fa9bde9b32e277b6f8e91"
+      "gujarati_sha256": "4a4aaa6a5eb77a6ae70b9b812ae2d79701baec8e4b1c2673d7e176eb9cf67475"
     },
     {
       "id": "OLP-0694",
       "path": "content/proof-theory/propositions-as-types/sequent-natural-deduction.tex",
       "english_sha256": "44525323721b70654bc19c745388c1ea8196fa4a2fe82c355799018bdeb6d705",
-      "gujarati_sha256": "1a803dac993b579538639242240522ef6c24654acdad8bb2aa72c1f692fd451b"
+      "gujarati_sha256": "030a8c7763bb73fc4f734bf33f035dac18cffc558688f9f81c93d05a500573ee"
     },
     {
       "id": "OLP-0695",
@@ -7331,7 +7348,7 @@
       "id": "OLP-0696",
       "path": "content/proof-theory/propositions-as-types/type-preservation.tex",
       "english_sha256": "45707be51e3f9c94199c7d8ac0656d402a50f99b12504c33b217bfe86f040d8f",
-      "gujarati_sha256": "b4769dfcae2419f0ab4c6ec1ec5044f3f9aed8e43eb6e18e25e251d0b1964666"
+      "gujarati_sha256": "a15f4a15f069c05644fa701aa8539ad69dd5ff517c15518b0d11a864d6d2795b"
     },
     {
       "id": "OLP-0697",
@@ -7343,25 +7360,25 @@
       "id": "OLP-0698",
       "path": "content/proof-theory/sequent-calculus/admissible-derivable.tex",
       "english_sha256": "b23007a09bbf7b4b8390943539aab59ee00277b3af8450b5d07142eaf9d1af10",
-      "gujarati_sha256": "0ca3a80b88416b69a83942901685c131a5dd47644835110afb0c4456ac845088"
+      "gujarati_sha256": "7f29b36ee56925c51cf936424bae5cfa255b6869c48efcb0e0a381a1854850d3"
     },
     {
       "id": "OLP-0699",
       "path": "content/proof-theory/sequent-calculus/interpretation-rules.tex",
       "english_sha256": "06351df029abf713514f6712c8fc445960660379d4bfde1008c68a40610ec033",
-      "gujarati_sha256": "dbaeb14ce3f9609a94e464576b4c08ed3df3369710e0387ce0fefe5e465138a8"
+      "gujarati_sha256": "78427acc04806a2e20881b3268fffc4fa2c6a19ea678a7256a473cd9d5315baf"
     },
     {
       "id": "OLP-0700",
       "path": "content/proof-theory/sequent-calculus/introduction.tex",
       "english_sha256": "e924a772dc7189fa1354d7d0ae3b78120cf8fac7f9ab6d0534a39afb85efa161",
-      "gujarati_sha256": "61ed51ebe4b8d925b4fe2bc7df5ee71f3920790c68d4f3bea5627a279a3a04c6"
+      "gujarati_sha256": "7d17f3569e5c69931425c6516059e15e32b7e30a821b165cbadff76e2de2d873"
     },
     {
       "id": "OLP-0701",
       "path": "content/proof-theory/sequent-calculus/invertibility.tex",
       "english_sha256": "f571c2da829ff6fe99d463db679388e735d76718208ba57094ad2550fed382fc",
-      "gujarati_sha256": "1e8aff912c76f144babb370b2117425044d5b42097d47678826f4991e2177b56",
+      "gujarati_sha256": "52aac4f2f49e86dd7d4de00bb3f85597b0e289608dbeec41224c48a661a7c552",
       "inherited_translation_attribution": {
         "model": null,
         "effort": null,
@@ -7381,13 +7398,13 @@
       "id": "OLP-0702",
       "path": "content/proof-theory/sequent-calculus/proof-examples.tex",
       "english_sha256": "c19f22b1b416d0cfbc56182056961ac353bee13b6f662e915c3b2699edc36ce8",
-      "gujarati_sha256": "716ff0b0207fb316ccbc621e11cd8909c836b3cc9b00c4f7d0162708c9caef50"
+      "gujarati_sha256": "c2640c3e0a1a96ad3b8d9c8efe26c4abb13cebabd8fc0665e34729cd9772b334"
     },
     {
       "id": "OLP-0703",
       "path": "content/proof-theory/sequent-calculus/quantifiers.tex",
       "english_sha256": "a27d60734d10b75dad7ff081448ddad7036694cdb489b2a0cfa8c97d002bc480",
-      "gujarati_sha256": "847a150f80d42d7ea7df692f82fe4ec8bd3bc2af87ae1248c47dd59158d3374a"
+      "gujarati_sha256": "0420e73ab9af0db91c0a520adc978ba63015b10065533c89961d43cf830be25f"
     },
     {
       "id": "OLP-0704",
@@ -7399,13 +7416,13 @@
       "id": "OLP-0705",
       "path": "content/proof-theory/sequent-calculus/rules-G1i.tex",
       "english_sha256": "e7238a933e674ec837be17e12c1b52c21bdd2ee86b787425b051ffb5cc31565c",
-      "gujarati_sha256": "04d23667ad8f7d33c4fc490ed9ac2d920b4d22ed2926ab7d703c739523835704"
+      "gujarati_sha256": "a12759cf693e25931c309875d47465366356361d12ba7982571ec3302c4cb368"
     },
     {
       "id": "OLP-0706",
       "path": "content/proof-theory/sequent-calculus/rules-G2c.tex",
       "english_sha256": "893ca1fbed732661a22f9c3f1bb68c3d39e38174af37fb1a316fc20a62facb75",
-      "gujarati_sha256": "2f960c1f8c7d895fd507188c12bbb55f408dc98478ca974aa0014f87d73b9af4"
+      "gujarati_sha256": "4dab2abb0f419b648e501646b2ca94976d0c4418fb8d3397352a5a17f8d9f748"
     },
     {
       "id": "OLP-0707",
@@ -7417,19 +7434,19 @@
       "id": "OLP-0708",
       "path": "content/proof-theory/sequent-calculus/rules-G3i.tex",
       "english_sha256": "5f0e90b89f32fc32abbaec69c7107cee02e2ddc297d4c1837b40beb121b9c790",
-      "gujarati_sha256": "ec21e0c4e74c79d90e343ce8855d0a96e4b432e2faf7a5c39cfa2c2dc27fe8fb"
+      "gujarati_sha256": "93cb8965211e46b5b1ad91ca40c30d28ea480669b9f8e5a45b5756f6c52c8784"
     },
     {
       "id": "OLP-0709",
       "path": "content/proof-theory/sequent-calculus/rules-LK.tex",
       "english_sha256": "04fc54bec445b78a7c47a7c9db8a8fbb38feb33fc693a90bd530238d118cd485",
-      "gujarati_sha256": "7ab962f49d74763d4dea3c01bbceef1dbfc1d7f227acfd2b9e612156fcb1c002"
+      "gujarati_sha256": "369a730cc773372aae95a2fefaa16456d38359375d8b0cec9d4045bba42712d8"
     },
     {
       "id": "OLP-0710",
       "path": "content/proof-theory/sequent-calculus/rules-mG3i.tex",
       "english_sha256": "47a378e14f141af32aa2dd70a066166b587f0c649d4bfaed5921e96789af73d4",
-      "gujarati_sha256": "8336c0d5292b034324ff8db39dbb940d636baaae1770d1d1fb64f832ee07384c"
+      "gujarati_sha256": "f755cdd2234d73cb815847a36109db4c6b8101737f1a1a3eafe8d478cd686682"
     },
     {
       "id": "OLP-0711",
@@ -7459,7 +7476,7 @@
       "id": "OLP-0715",
       "path": "content/propositional-logic/syntax-and-semantics/soundness.tex",
       "english_sha256": "fb8b9efb660ea25cfabb54808815759be9ec6f51b79a2a9a5ad4267bc0b02994",
-      "gujarati_sha256": "a0465e7ab83dfadb80908b3394c846842ed878e8969882c8b05896d573316e03"
+      "gujarati_sha256": "9af71555d1b45946c3791a995549ac4f3d960e21ceaa74a38f8c8f1187399720"
     },
     {
       "id": "OLP-0716",
@@ -7477,7 +7494,7 @@
       "id": "OLP-0718",
       "path": "content/sets-functions-relations/inductive-defs-proofs/introduction.tex",
       "english_sha256": "fdfbf3efe6aa648adad1e98d6567ecd7941dc41aeb1917b41548ad9568bb41a2",
-      "gujarati_sha256": "f8a5011fd78bc942585b9976022d7413c0096843a2b90cff517b6e4d98305ccc"
+      "gujarati_sha256": "7e12fb4e4ecb5e1991a808011d54442e532c14f81960ef083a938900e1bf1a09"
     },
     {
       "id": "OLP-0719",

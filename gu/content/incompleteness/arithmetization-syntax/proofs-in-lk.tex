@@ -86,7 +86,7 @@ $\pi$ એ $\Log{LK}$માં !!a{derivation} હોય,
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\fCenter (!A \land !B) \lif !A$
   \end{prooftree}
-  આરંભિક સિક્વન્ટની ગડેલ-સંખ્યા
+  એક ગાંઠવાળી !!{derivation}ની ગડેલ-સંખ્યા
   $p_0 = \tuple{0,
     \Gn{!A \Sequent !A}}$ થાય.
   $\LeftR{\land}$ના ફલિત-સિક્વન્ટમાં
@@ -167,6 +167,17 @@ $\pi$ અને~$!A$ની ગડેલ-સંખ્યાઓનો
 આદિમ પુનરાવર્તી સંબંધ છે.
 \end{explain}
 
+અહીં $\fn{SentSeq}(u)$ એ $\fn{Seq}(u)\land\bforall{i<\len{u}}{\fn{Sent}((u)_i)}$
+નો સંક્ષેપ છે. આદિમ પુનરાવર્તી વિધેય $\fn{Node}(p)$ પણ વાપરીશું:
+\begin{multline*}
+\fn{Seq}(p)\land\fn{Sequent}(\fn{EndSequent}(p))\land{}\\
+[((p)_0=0\land\len{p}=2)\lor
+ ((p)_0=1\land\len{p}=4)\lor{}\\
+ ((p)_0=2\land\len{p}=5)].
+\end{multline*}
+તે નિર્ધારિત ટપલ-આકાર અને અંતિમ સિક્વન્ટ તપાસે છે; અનુમાન અને તેના
+ઉપનિગમનોની યોગ્યતા અલગથી તપાસાય છે.
+
 \begin{prop}\ollabel{prop:followsby}
   ગડેલ-સંખ્યા~$p$ ધરાવતી
   !!{derivation}~$\pi$નું છેલ્લું અનુમાન
@@ -191,8 +202,15 @@ $\pi$ અને~$!A$ની ગડેલ-સંખ્યાઓનો
   s = \tuple{\tuple{x},\tuple{x}})
   \lor {}\\
   \bexists{t<s}{} (\fn{ClTerm}(t) & \land
-  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}}).
+  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}})
+  \iftag{prvTrue}{\\
+  {}\lor s &= \tuple{0,\tuple{\Gn{\ltrue}}}}{}
+  \iftag{prvFalse}{\\
+  {}\lor s &= \tuple{\tuple{\Gn{\lfalse}},0}}{}.
   \end{align*}
+
+  \iftag{prvTrue}{સત્યનો આરંભિક સિક્વન્ટ પણ સામેલ છે.}{}
+  \iftag{prvFalse}{અસત્યનો આરંભિક સિક્વન્ટ પણ સામેલ છે.}{}
 
   દરેક અનુમાન-નિયમ~$R$ માટે
   $\fn{FollowsBy}_R(p)$ સંબંધ આદિમ
@@ -239,7 +257,10 @@ $\pi$ અને~$!A$ની ગડેલ-સંખ્યાઓનો
   તેથી $\fn{FollowsBy}_{\RightR{\land}}(p)$
   ત્યારે અને માત્ર ત્યારે સત્ય છે જ્યારે
 \begin{align*}
+& \fn{Node}(p)\land\fn{Node}((p)_1)\land\fn{Node}((p)_2)\land{}\\
 & \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
+& \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
+  \fn{Sent}(a)\land\fn{Sent}(b)\land{}\\
 & \qquad \fn{EndSequent}(p) = 
   \tuple{g, d \concat 
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
@@ -279,8 +300,10 @@ $\Gamma \Sequent \Delta,
 $\fn{FollowsBy}_{\RightR\lexists}(p)$
 ત્યારે અને માત્ર ત્યારે સત્ય છે જ્યારે
 \begin{align*}
+  & \fn{Node}(p)\land\fn{Node}((p)_1)\land{}\\
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
-  & \qquad \fn{Frm}(a) \land \fn{Var}(x) \land \fn{ClTerm}(t) \land {}\\
+  & \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
+  \fn{Frm}(a)\land\fn{Var}(x)\land\fn{ClTerm}(t)\land{}\\
   & \qquad \fn{EndSequent}(p) = 
   \tuple{
     g,
@@ -366,7 +389,7 @@ $p$ માત્ર આરંભિક સિક્વન્ટ હોય તે
 \begin{prop}
   \ollabel{prop:deriv}
   યોગ્ય !!{derivation}~$\pi$ની
-  ગડેલ-સંખ્યા~$p$ હોય ત્યારે સત્ય
+  ગડેલ-સંખ્યા~$p$ હોય ત્યારે અને માત્ર ત્યારે સત્ય
   થતો સંબંધ~$\fn{Deriv}(p)$ આદિમ
   પુનરાવર્તી છે.
 \end{prop}

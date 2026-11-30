@@ -41,7 +41,7 @@
   \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
       \lif \ST_x(!C))$.}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
-      \liff \ST_x(!C))}$.}{}
+      \liff \ST_x(!C))$.}}{}
   \tagitem{prvBox}{\indcase{!A}{\Box !B}{$\ST_x(\indfrm) =
       \lforall[y][(\Atom{Q}{x,y} \lif \ST_y(!B))]$.}}{}
   \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{$\ST_x(\indfrm) =
@@ -116,7 +116,7 @@ $\lforall[y][(\Atom{Q}{x,y}
 \begin{proof}
   $\Sat{F'}{!A'}$ ત્યારે અને માત્ર ત્યારે જ જ્યારે
   $\Domain{M'}=W$ અને $\Assign{Q}{M'}=R$ ધરાવતાં
-  દરેક !!{structure}~$\mModel{M'}$માં
+  દરેક !!{structure}~$\Struct{M'}$માં
   $i = 1$, \dots,~$n$ માટે
   $\Assign{P_i}{M'} \subseteq W$ હોય, અને
   $s(x) \in W$ ધરાવતી દરેક $s$ માટે
@@ -181,7 +181,7 @@ $\lforall[y][(\Atom{Q}{x,y}
 \Assign{Q}{M}$ હોય ત્યારે ગણ
 $\Setabs{z}{Rxz}$ લો. તો $s(x) \in W$ અને
 $s(X) =
-\Setabs{z}{Rxz}$ ધરાવતી કોઈપણ~$s$ માટે
+\Setabs{z}{R s(x) z}$ ધરાવતી કોઈપણ~$s$ માટે
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{X}{y})] \lif \Atom{X}{x}}[s]$ હોય.
 પરંતુ $s(X)$ની પસંદગીથી આનો અર્થ

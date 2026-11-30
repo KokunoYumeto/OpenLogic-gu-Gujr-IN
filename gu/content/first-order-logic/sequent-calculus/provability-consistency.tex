@@ -50,23 +50,26 @@ $\Gamma \cup \{\lnot !A\}$ અસુસંગત હોય.
 \end{prop}
 
 \begin{proof}
-પહેલાં માનો કે $\Gamma \Proves !A$, એટલે કે
-$\Gamma \Sequent !A$ની !!a{derivation}~$\pi_0$ છે. તેમાં
-$\LeftR{\lnot}$ નિયમ ઉમેરીએ તો $\lnot !A, \Gamma \Sequent \quad$ની
-!!a{derivation} મળે છે; એટલે કે $\Gamma \cup \{\lnot !A\}$ અસુસંગત છે.
+પહેલાં માનો કે $\Gamma \Proves !A$. સાન્ત ઉપગણ
+$\Gamma_0 \subseteq \Gamma$ અને $\Gamma_0 \Sequent !A$ની
+!!a{derivation}~$\pi_0$ પસંદ કરો. તેમાં $\LeftR{\lnot}$ નિયમ ઉમેરીએ તો
+$\lnot !A, \Gamma_0 \Sequent \quad$ની !!a{derivation} મળે છે;
+તેથી $\Gamma \cup \{\lnot !A\}$ અસુસંગત છે.
 
-જો $\Gamma \cup \{\lnot !A\}$ અસુસંગત હોય, તો
-$\lnot !A, \Gamma \Sequent \quad$ની કોઈ !!a{derivation}~$\pi_1$ છે.
-નીચે આપેલું $\Gamma \Sequent !A$નું !!a{derivation} છે:
+જો $\Gamma \cup \{\lnot !A\}$ અસુસંગત હોય, તો તેની સાન્ત સાક્ષી પસંદ કરો.
+જરૂર પડે તો શિથિલીકરણ અને વિનિમય વાપરવાથી કોઈ સાન્ત
+$\Gamma_0 \subseteq \Gamma$ માટે $\lnot !A, \Gamma_0 \Sequent \quad$ની
+!!a{derivation}~$\pi_1$ મળે છે. નીચે આપેલું $\Gamma_0 \Sequent !A$નું
+!!a{derivation} છે અને તેથી તે $\Gamma \Proves !A$ની સાક્ષી આપે છે:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
 \end{proof}
 

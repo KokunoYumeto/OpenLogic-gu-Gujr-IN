@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: abstract-logics
 
@@ -60,10 +60,14 @@ $L(\Lang{L})$નાં ``!!{sentence}s'' પ્રથમ-ક્રમ તર્�
   $L(\Lang{L}) \subseteq L(\Lang{L'})$.
 \item (\emph{વિસ્તાર ગુણધર્મ}) દરેક $!E \in L(\Lang{L})$ માટે
   $\Lang{L}$નો એવો \emph{સાન્ત} ઉપગણ $\Lang{L'}$ છે કે
-  $\Struct{M} \models_L !E$ સંબંધ $\Struct{M}$ના $\Lang{L'}$ પરના
+  $!E \in L(\Lang{L'})$ અને $\Struct{M} \models_L !E$ સંબંધ $\Struct{M}$ના $\Lang{L'}$ પરના
   ન્યૂનરૂપ પર જ આધાર રાખે; એટલે કે, $\Struct{M}$ અને $\Struct{N}$નાં
   $\Lang{L'}$ પરનાં ન્યૂનરૂપો સરખાં હોય, તો $\Struct{M} \models_L !E$
   ત્યારે અને માત્ર ત્યારે જ્યારે $\Struct{N} \models_L !E$.
+  વધુ સામાન્ય રીતે, જો $!E \in L(\Lang{L'})$ અને
+  $\Lang{L'} \subseteq \Lang{L}$, તો કોઈ $\Lang{L}$-!!{structure}
+  $!E$ને ત્યારે અને માત્ર ત્યારે સંતોષે જ્યારે તેનું $\Lang{L'}$
+  પરનું ન્યૂનરૂપ $!E$ને સંતોષે.
 \item (\emph{એકરૂપતા ગુણધર્મ}) જો $\Struct{M} \models_L !E$ અને
   $\Struct{M} \simeq \Struct{N}$, તો $\Struct{N} \models_L !E$ પણ.
 \item (\emph{પુનઃનામકરણ ગુણધર્મ}) $\models_L$ સંબંધ પુનઃનામકરણ હેઠળ
@@ -148,7 +152,8 @@ $\tuple{L_2, \models_{L_2}}$ \emph{સમકક્ષ} છે.
   નોંધીએ કે વિસ્તાર ગુણધર્મ વાક્યમાં આવતા સાન્ત સંખ્યામાં બિનતાર્કિક
   સંકેતો દ્વારા નિર્ધારણ સુધી આવે છે,
   અને !!a{sentence} $!E$નું $\Atom{R}{x, c_1, \dots, c_n}$ને
-  સાપેક્ષીકરણ દરેક !!{subformula} $\lforall[x][!F]$ને
+  સાપેક્ષીકરણ પહેલાં અસ્તિત્વવાચક પરિમાણકોને નિષેધ અને સાર્વત્રિક
+  પરિમાણકો વડે ફરી લખીને, પછી આવર્ત રીતે દરેક !!{subformula} $\lforall[x][!F]$ને
   $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$થી બદલીને
   મળે છે. વધુમાં, જો $\tuple{L, \models_L}$ સામાન્ય હોય, તો
   $\tuple{F, \models} \leq \tuple{L, \models_{L}}$; આ પ્રથમ-ક્રમ

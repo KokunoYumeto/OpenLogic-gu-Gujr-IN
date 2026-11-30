@@ -30,6 +30,9 @@ $\Th{PA}$ પોતાની સુસંગતતા સાબિત કરત�
 પરંતુ આપણે જાણીએ છીએ કે $\Th{PA}$ સુસંગત હોય તો તે $!G_\Th{PA}$ને !!{derive} કરતું નથી!{} તેથી $\Th{PA}$ સુસંગત હોય તો તે $\OCon[\Th{PA}]$ને !!{derive} કરી શકતું નથી.
 
 દલીલને વધુ ચોક્કસ બનાવવા $!G_\Th{PA}$ને $\Th{PA}$ માટેનું ગડેલ વાક્ય લઈએ અને !!{derivability} શરતો (P1)--(P3) વડે બતાવીએ કે $\Th{PA}$ એ $\OCon[\Th{PA}] \lif !G_\Th{PA}$ને !!{derive} કરે છે. તેથી $\Th{PA}$ એ $\OCon[\Th{PA}]$ને !!{derive} કરતું નથી એવું નીકળશે. હવે $\Th{PA}$ની \emph{અંદર} સાબિતીની રૂપરેખા જોઈએ. સરળતા માટે $\Th{PA}$ના નીચલા સૂચક છોડીએ છીએ.
+$\Th{PA}$ એ $\eq[0][1]\liff\lfalse$ સાબિત કરતું હોવાથી, શરતો P1 અને P2
+તેમનાં સાબિતીક્ષમતા-વિધાનોની અનુરૂપ સમકક્ષતા આપે છે. તેથી $\Th{PA}$
+એ $\OCon\liff\lnot\OProv(\gn{\lfalse})$ સાબિત કરે છે.
 \begin{align}
 & !G \liff \lnot \OProv(\gn{!G}) \ollabel{G2-1}\\
 & \qquad\text{$!G$ ગડેલનું વાક્ય છે}\notag \\
@@ -56,7 +59,8 @@ $\Th{PA}$ પોતાની સુસંગતતા સાબિત કરત�
 & \OProv(\gn{!G}) \lif \OProv(\gn{\lfalse}) \ollabel{G2-8}\\
   & \qquad \text{\olref{G2-6}, \olref{G2-7} અને તર્ક પરથી}\notag\\
 & \OCon \lif \lnot \OProv(\gn{!G}) \ollabel{G2-9}\\
-  & \qquad\text{\olref{G2-8}નું પ્રતિધનાત્મક રૂપ અને $\OCon \ident \lnot \OProv(\gn{\lfalse})$ પરથી}\notag \\
+  & \qquad\text{\olref{G2-8}નું પ્રતિધનાત્મક રૂપ અને સાબિતીક્ષમ સમકક્ષતા}\notag \\
+  & \qquad\text{$\OCon \liff \lnot \OProv(\gn{\lfalse})$ પરથી}\notag \\
 & \OCon \lif !G \notag\\
   & \qquad\text{\olref{G2-1}, \olref{G2-9} અને તર્ક પરથી}\notag
 \end{align}

@@ -93,7 +93,7 @@ $\lforall[x][\Atom{\Obj P}{a,x}]$નું યોગ્ય અનુમાન �
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 પરંતુ $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.

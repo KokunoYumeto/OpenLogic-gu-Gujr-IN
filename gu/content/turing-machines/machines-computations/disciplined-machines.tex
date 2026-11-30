@@ -1,6 +1,6 @@
 % Part: turing-machines
 % Chapter: machines-computations
-% Section: well-behaved-machines
+% Section: disciplined-machines
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -47,8 +47,8 @@
 $\delta(q, \sigma) = \tuple{h, \sigma, N}$ ઉમેરવી પડે.
 સાબિતી કંટાળાજનક હોવા છતાં એ સાચું છે કે કોઈ પણ
 ટ્યુરિંગ મશીન~$M$ને એવા શિસ્તબદ્ધ ટ્યુરિંગ મશીન~$M'$
-માં ફેરવી શકાય છે જે એ જ ઇનપુટ પર થંભે છે અને એ જ
-આઉટપુટ આપે છે. નીચેની રચના બધી શરતોને એકસાથે પૂરી કરે છે.
+માં ફેરવી શકાય છે જે જ્યારે $M$નું આઉટપુટ હોય ત્યારે એ જ
+આઉટપુટ આપે છે, અને $M$ ન થંભે તો થંભતું નથી. નીચેની રચના બધી શરતોને એકસાથે પૂરી કરે છે.
 દરેક $\sigma\in\Sigma$ માટે નવું પ્રતીક $\widehat\sigma$
 ઉમેરીએ અને ખાનું~$1$ના પ્રતીકને શરૂઆતમાં તેના આ ચિહ્નિત
 રૂપથી બદલીએ. માત્ર આ ખાનામાં ચિહ્નિત પ્રતીક રહે છે:
@@ -81,8 +81,8 @@ $Q$ અને $\Sigma$ સાન્ત હોવાથી યાદ રાખવ
 
 \begin{ex}
     \olref{fig:adder-disc}માં આપણે
-    \olref[una]{ex:adder}ના સરવાળાના મશીનને શિસ્તબદ્ધ
-    મશીનમાં ફેરવીએ છીએ.
+    \olref[una]{ex:adder}ના સરવાળાના મશીનને નિર્દિષ્ટ સંખ્યાત્મક ઇનપુટ પર શિસ્તબદ્ધ
+    હોય તેવા મશીનમાં ફેરવીએ છીએ.
     \begin{figure}\[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
                     semithick]
@@ -102,7 +102,7 @@ $Q$ અને $\Sigma$ સાન્ત હોવાથી યાદ રાખવ
         (D) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (D)
         edge node {\TMtrans{\TMendtape}{\TMendtape}{\TMright}} (H);
 \end{tikzpicture}
-\]\caption{શિસ્તબદ્ધ સરવાળાનું મશીન}
+\]\caption{સંખ્યાત્મક ઇનપુટ પર શિસ્તબદ્ધ સરવાળાનું મશીન}
 \ollabel{fig:adder-disc}
 \end{figure}
 સરવાળાના મશીનની જેમ અહીં પણ $q_0$માં સ્ટ્રોક વાંચતું
@@ -124,9 +124,9 @@ $f(x) = x+1$ ગણતું શિસ્તબદ્ધ મશીન આપો.
 
 
 \begin{prob}\label{tur:mac:dis:prob:copier}
-ઇનપુટ $\TMstroke^n$ પર શરૂ કરતાં આઉટપુટ
+ઇનપુટ $\TMstroke^n$ પર શરૂ કરતાં $n>0$ માટે આઉટપુટ
 $\TMstroke^n \concat \TMblank \concat \TMstroke^n$
-આપે એવું શિસ્તબદ્ધ મશીન શોધો.
+અને $n=0$ માટે ખાલી આઉટપુટ આપે એવું શિસ્તબદ્ધ મશીન શોધો.
 \end{prob}
 
 \end{document}

@@ -11,9 +11,9 @@ import re
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = 'full-edition-v1.3.0'
+VERSION = 'full-edition-v1.4.0'
 OUT = ROOT/'releases'/VERSION
-BUILD = ROOT/'build/full-reader-sync-3aacf4af'
+BUILD = ROOT/'build/full-reader-sync-20261130'
 JOB = 'gu-source-sync'
 NAMES = ['01-OpenLogic-gu-Gujr-IN-Full.pdf',
          '02-OpenLogic-gu-Gujr-IN-Full-Text.tex',
@@ -40,7 +40,7 @@ FILES = ['LICENSE.md','README.md','CITATION.cff','SOURCE_PROVENANCE.json',
 DIRECTORIES = ['gu/content','upstream/content','upstream/sty','upstream/include','upstream/bib',
                'upstream/assets/diagrams','upstream/assets/photos','fonts',
                'reader/assets','reader/figures/native','reader/fonts/exact-operators',
-               'provenance/canon']
+               'provenance/canon','docs/sync-20261130']
 GENERATED_SUFFIXES = {'.aux','.fls','.fdb_latexmk','.log','.out','.pcr','.pyc','.pyo','.synctex','.toc'}
 
 
@@ -107,7 +107,8 @@ def main():
              'original_author':'Open Logic Project','source_url':provenance['source_url'],
              'source_revision':provenance['source_revision'],'photo_source_revision':provenance['photo_source_revision'],
              'language':'gu-Gujr-IN','source_units':722,'edition':'corrected Gujarati AI-translated edition',
-             'ai_production':'OpenAI Codex GPT-5.6 Sol, GPT-6 Sol and GPT-6.1 Sol; Ultra effort',
+             'ai_production':'OpenAI Codex GPT-5.6 Sol, GPT-6 Sol and GPT-6.1 Sol; Ultra effort. The English changes of 30 Nov 2026 (upstream 2e19d095 and the corrections proposed upstream on 29 Nov 2026) carried into the Gujarati text by GPT-6.0 Astra (OpenAI), ChatGPT Pro mode; integration, build and checks by Claude Opus 5.5 (Anthropic), effort max (docs/sync-20261130)',
+             'english_sync_20261130':provenance['english_sync_20261130'],
              'text_licence':'CC BY 4.0; separate photograph, image and font terms apply',
              'source_provenance':'SOURCE_PROVENANCE.json','component_notices':'docs/LICENSE_NOTES.md'}
     save(OUT/NAMES[4],edition)
@@ -145,9 +146,9 @@ def main():
     manifest=(json.dumps(inventory,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
     with ZipFile(OUT/NAMES[2],'w') as archive:
         for name,path in sorted(selected.items()):
-            info=ZipInfo(name,(2026,11,17,0,0,0));info.external_attr=0o100644<<16
+            info=ZipInfo(name,(2026,11,30,0,0,0));info.external_attr=0o100644<<16
             archive.writestr(info,path.read_bytes(),compress_type=ZIP_DEFLATED,compresslevel=9)
-        info=ZipInfo('SOURCE_INVENTORY.json',(2026,11,17,0,0,0));info.external_attr=0o100644<<16
+        info=ZipInfo('SOURCE_INVENTORY.json',(2026,11,30,0,0,0));info.external_attr=0o100644<<16
         archive.writestr(info,manifest,compress_type=ZIP_DEFLATED,compresslevel=9)
     with ZipFile(OUT/NAMES[2]) as archive:
         assert set(archive.namelist())==set(selected)|{'SOURCE_INVENTORY.json'}

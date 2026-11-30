@@ -1,0 +1,178 @@
+{
+ "OLP-0132:263-264": {
+  "action": "nochange",
+  "reason": "tag list of a problem gains probIff; the prob* tags are all off in this reader (upstream's default config; measured on the released body, gu_tags.py), so the problem is not printed, before or after"
+ },
+ "OLP-0132:271-272": {
+  "action": "nochange",
+  "reason": "as above, for the notFOL problem"
+ },
+ "OLP-0060:27-27": {
+  "action": "nochange",
+  "reason": "the sync wraps the example in \\iftag{notprvNot,notprvAnd,notprvIf}{}{...} (this opening line and the closing brace are two separate insertions); prvNot, prvAnd and prvIf are on in this reader, so the not-tags are false and the else-branch, the example, prints as before; the resolved body carries no tag constructs"
+ },
+ "OLP-0060:51-51": {
+  "action": "covered",
+  "reason": "OLP-0060:27-27 (the closing brace of the same \\iftag)"
+ },
+ "OLP-0386:20-21": {
+  "action": "nochange",
+  "reason": "tag list loses defEx, defAll; the def* tags are off in this reader, before and after"
+ },
+ "OLP-0474:272-273": {
+  "action": "nochange",
+  "reason": "a comment's spelling (prmitive -> primitive)"
+ },
+ "OLP-0474:342-343": {
+  "action": "nochange",
+  "reason": "the corrected proof tree is in a branch this reader does not print (its old text is not in the body)"
+ },
+ "OLP-0462:218-219": {
+  "action": "nochange",
+  "reason": "the corrected tableau line is in a branch this reader does not print (its old text is not in the body)"
+ },
+ "OLP-0058:9-10": {
+  "action": "nochange",
+  "reason": "only the else-branch changes; the then-branch prints in this reader and is unchanged"
+ },
+ "OLP-0058:29-30": {
+  "action": "nochange",
+  "reason": "tag list loses defEx, defAll; def* off before and after"
+ },
+ "OLP-0058:41-42": {
+  "action": "nochange",
+  "reason": "tagblock list loses defEx, defAll; def* off before and after"
+ },
+ "OLP-0058:122-123": {
+  "action": "nochange",
+  "reason": "tagblock list loses defEx, defAll; def* off before and after"
+ },
+ "OLP-0058:126-127": {
+  "action": "nochange",
+  "reason": "tagenumerate list loses defEx, defAll; def* off before and after"
+ },
+ "OLP-0058:147-148": {
+  "action": "nochange",
+  "reason": "inside a def* tagblock this reader does not print"
+ },
+ "OLP-0058:39-40": {
+  "action": "replace",
+  "old": "\n.\n",
+  "new": "\n\n",
+  "reason": "the corrected braces put the full stop inside the def* construct (off here): the released body printed it as a lone full stop after the paragraph"
+ },
+ "OLP-0085:36-37": {
+  "action": "replace",
+  "old": "$\\land$, $\\lor$, $\\lif$, $\\lnot$ અને $\\lfalse$માંથી કેટલાક\nકારકો વ્યાખ્યાયિત હોય તોપણ, તે બધા માટે નિયમો ધ્યાનમાં લેવાનો\nરિવાજ છે.\n",
+  "new": "",
+  "reason": "the condition is corrected from 'not all of prvNot..prvIf' (else branch, printed) to 'some of defNot..defIf defined' (then branch); no connective is defined in this reader, so the sentence no longer prints"
+ },
+ "OLP-0085:39-40": {
+  "action": "covered",
+  "reason": "OLP-0085:36-37"
+ },
+ "OLP-0061:130-132": {
+  "action": "replace",
+  "old": "ચલો પર સંમત થાય છે; એટલે કે, કોઈ\nસૂત્ર~$!A$માં $\\Obj p_n$ આવે ત્યારે",
+  "new": "ચલો પર સંમત થાય છે; એટલે કે,\n$!A$માં $\\Obj p_n$ આવે ત્યારે",
+  "reason": "the unit drops 'કોઈ' and the placeholder for 'formula' (its line also holds the end of a placeholder broken across lines)"
+ },
+ "OLP-0039:42-44": {
+  "action": "replace",
+  "old": "સ્પષ્ટ થશે.}\nજોકે હાલ આ સહેજ ઢીલી રજૂઆતથી કોઈ ગૂંચવણ થવી જોઈએ નહીં.\n",
+  "new": "સ્પષ્ટ થશે. જોકે હાલ આ સહેજ ઢીલી રજૂઆતથી કોઈ ગૂંચવણ થવી જોઈએ નહીં.}\n",
+  "reason": "the corrected English closes the footnote after the second sentence; the unit follows (and its note OLSIZ-011 says so)"
+ },
+ "OLP-0013:42-44": {
+  "action": "replace",
+  "old": "ખરેખર, ગણસિદ્ધાંતને\nસ્વયંસિદ્ધિઓ પર આધારિત સિદ્ધાંત તરીકે ચોકસાઈપૂર્વક વિકસાવી\nશકાય છે, અને તે સિદ્ધાંત ખરેખર આ ગણના અસ્તિત્વનો નિષેધ કરશે.",
+  "new": "ખરેખર, આપણે\n\\olref[sth][][]{part}માં વિકસાવવાનો ગણસિદ્ધાંત આ ગણના\nઅસ્તિત્વનો \\emph{નિષેધ} કરશે.\\footnote{આગળની વાત અહીં\nકરીએ તો, કારણ આ છે. પરસ્પરવિરોધ મેળવવા માટે ધારો કે\n$I = \\Setabs{\\tuple{x,y}}{x \\in y}$ અસ્તિત્વ ધરાવે છે.\nતો $\\bigcup \\bigcup I$ સાર્વત્રિક ગણ છે, જે\n\\olref[sth][z][sep]{thm:NoUniversalSet}નો વિરોધ કરે છે.}",
+  "reason": "\\oliflabeldef{cumul:::part} (no such label: else-branch) is corrected to {sth:::part}, which \\olpart{sth} defines here: the then-branch prints"
+ },
+ "OLP-0013:48-49": {
+  "action": "covered",
+  "reason": "OLP-0013:42-44 (the reference inside the then-branch)"
+ },
+ "OLP-0010:79-80": {
+  "action": "replace",
+  "old": "વિકસાવવો શક્ય છે.\n\n\\end{digress}",
+  "new": "વિકસાવવો શક્ય છે.\nઆ ચોકસાઈ આપણે ભાગ \\olref[sth][][]{part}\nમાટે રાખીશું. હાલ આપણે સહજ ખ્યાલોના આધારે આગળ વધીશું\nઅને કાળજીપૂર્વક વિરોધો ટાળવાનો પ્રયાસ કરીશું.\n\\end{digress}",
+  "reason": "\\oliflabeldef{cumul:::part} corrected to {sth:::part}, defined here: the then-branch prints"
+ },
+ "OLP-0007:27-29": {
+  "action": "replace",
+  "old": "તે એટલું સ્પષ્ટ નથી.\n",
+  "new": "તે એટલું સ્પષ્ટ નથી, પરંતુ\n\\olref[arith][real]{sec}માં આપણે આ મુદ્દા પર પાછા આવીશું.\n",
+  "reason": "\\oliflabeldef{sfr:arith:real:realline} (no such label) corrected to {sfr:arith:real:sec}, which the reals section defines here: the then-branch prints"
+ },
+ "OLP-0109:27-28": {
+  "action": "nochange",
+  "reason": "the corrected sentence chooses 'structure' or 'valuation' by FOL; this unit prints in the first-order part, where it renders 'રચના' as before"
+ },
+ "OLP-0153:39-41": {
+  "action": "replace",
+  "old": "મુખ્ય કારક, સૂત્રનું \\emph{વિધેય}\nહોય; એટલે કે, દરેક સૂત્રમાં",
+  "new": "મુખ્ય કારક, બિન-આણ્વિક સૂત્રનું \\emph{વિધેય}\nહોય; એટલે કે, દરેક બિન-આણ્વિક સૂત્રમાં",
+  "reason": "'non-atomic' added twice (the hunk ends inside a placeholder broken across lines)"
+ },
+ "OLP-0426:36-37": {
+  "action": "replace",
+  "old": "\\liff \\ST_x(!C))}$.",
+  "new": "\\liff \\ST_x(!C))$.}",
+  "reason": "the brace closing the case is moved after the formula's closing $ (as in the other cases)"
+ },
+ "OLP-0529:13-13": {
+  "action": "replace",
+  "old": "%%CHILD OLP-0592%%\n\\endgroup\n",
+  "new": "%%CHILD OLP-0592%%\n\\OLEndPartHook\n\\endgroup\n",
+  "reason": "the part driver gains the end-of-part hook the other parts already have (defined by the edition's upstream style)"
+ },
+ "OLP-0605:1-2": {
+  "action": "replace",
+  "old": "\\olfileid{mod}{prf}{def}",
+  "new": "\\olfileid{mth}{prf}{def}",
+  "reason": "file id of the Methods part corrected (mod -> mth); the body writes \\olfileid without the [gu] option"
+ },
+ "OLP-0643:152-154": {
+  "action": "replace",
+  "old": "\\item   માનો કે\n$\\Gamma_0 \\Proves !A$ અને $\\Gamma_0 \\Proves !A \\lif !B $ બંને છે.",
+  "new": "\\item   એવો સામાન્ય સાન્ત\n$\\Gamma_0 \\subseteq \\Gamma$ પસંદ કરો કે $\\Gamma_0 \\Proves !A$ અને\n$\\Gamma_0 \\Proves !A \\lif !B $ બંને હોય.",
+  "reason": "the reworded proof step (choose a finite Gamma_0 contained in Gamma); defIf is off and probIf is off in this reader, so the else-branches print, as before"
+ },
+ "OLP-0643:198-199": {
+  "action": "replace",
+  "old": "\\olref[fol][axd][prvalt0643]{prop:provability}. ",
+  "new": "\\olref[fol][axd][prvalt0643]{prop:provability-properties}. ",
+  "reason": "reference corrected to prop:provability-properties, written in the namespace the body gives this unit (prvalt0643), as it does for the old reference"
+ },
+ "OLP-0644:154-155": {
+  "action": "nochange",
+  "reason": "the body already has the migrated ppr labels the correction now uses"
+ },
+ "OLP-0644:168-169": {
+  "action": "nochange",
+  "reason": "the body already has the migrated ppr labels the correction now uses"
+ },
+ "OLP-0644:201-202": {
+  "action": "nochange",
+  "reason": "the body already has the migrated ppr labels the correction now uses"
+ },
+ "OLP-0644:221-222": {
+  "action": "nochange",
+  "reason": "the body already has the migrated ppr labels the correction now uses"
+ },
+ "OLP-0644:237-238": {
+  "action": "nochange",
+  "reason": "the body already has the migrated ppr labels the correction now uses"
+ },
+ "OLP-0644:247-248": {
+  "action": "nochange",
+  "reason": "the body already has the migrated ppr labels the correction now uses"
+ },
+ "OLP-0644:188-190": {
+  "action": "replace",
+  "old": "અને $\\Gamma \\cup \\{!B\\} \\Proves \\lfalse$.\nહવે\n\\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor}",
+  "new": "અને $\\Gamma \\cup \\{!B\\} \\Proves \\lfalse$.\nવળી, \\olref{prop:mcs-either-or} મુજબ $\\lnot !A,\\lnot !B\\in\\Gamma$. પરંપરિતતા અને\n\\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor}",
+  "reason": "the proof step gains the clause citing mcs-either-or; its tag references are the migrated ppr ones the body has"
+ }
+}

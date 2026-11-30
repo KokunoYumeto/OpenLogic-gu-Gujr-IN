@@ -1,6 +1,6 @@
 % Part: first-order-logic
 % Chapter: syntax-and-semantics
-% Section: substitution
+% Section: extensionality
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -14,7 +14,7 @@
 પ્રસ્તુત ઘટકો દ્વારા નિર્ધારણને ક્યારેક સંબંધિતતા કહે છે અને તેને
 અનૌપચારિક રીતે આમ વ્યક્ત કરી શકાય: !!a{structure}~$\Struct M$માં
 !!a{variable} નિયુક્તિ~$s$ સાપેક્ષ !!{formula}~$!A$ના સંતોષને અસર કરતાં
-એકમાત્ર પરિબળો !!{domain}નું કદ અને~$!A$માં ખરેખર આવતા ભાષાના ઘટકોને
+એકમાત્ર પરિબળો !!{domain} અને~$!A$માં ખરેખર આવતા ભાષાના ઘટકોને
 ~$\Struct M$ તથા~$s$ કરેલી નિયુક્તિઓ છે.
 
 આનું એક તાત્કાલિક પરિણામ એ છે કે જ્યાં બે !!{structure}s~$\Struct M$
@@ -86,7 +86,7 @@ $\Struct M$ !!a{structure},~$t$ અને~$t'$ પદો અને~$s$ ચલ-�
 
 \item જો $t\ident\Atom{f}{t_1,\dots,t_n}$ હોય, તો:
 \begin{multline*}
-  \Value{\Subst{t}{t'}{x}}{M}[s]  = \\
+  \Value{\Subst{t}{t'}{x}}{M}[s]  \\
   \begin{aligned}[b]
 & = \Value{\Atom{f}{\Subst{t_1}{t'}{x}, \dots, \Subst{t_n}{t'}{x}}}{M}[s]\\
 & \qquad    \text{$\Subst{t}{t'}{x}$ની વ્યાખ્યાથી}\\

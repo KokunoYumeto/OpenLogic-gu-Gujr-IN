@@ -13,6 +13,8 @@
 \begin{ex}
 $(\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif
 \lforall[x][(!A(x) \land !B(x))]$ની !!a{derivation} આપીએ.
+માનો કે $!A(x)$ અને $!B(y)$માં સંભવિત મુક્ત ચલો અનુક્રમે માત્ર $x$ અને
+$y$ છે, અને બંને સૂત્રોમાં ન આવતો $a$ પસંદ કરો.
 
 પહેલાં ધ્યાન આપો કે
 \begin{align*}
@@ -26,7 +28,7 @@ $(\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif
     \lforall[y][!B(y)] & \lif !B(a)\\
     \intertext{અનુક્રમે \olref[prp]{ax:land2} અને \olref[qua]{ax:q1}ના દૃષ્ટાંતો છે,}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !B(a)\\
-    \intertext{એ \olref[pro]{prop:chain} વડે નિષ્પન્ન કરી શકાય છે. \olref[prp]{ax:land3}નો યોગ્ય દૃષ્ટાંત અને~\MP{}ના બે ઉપયોગ લઈને દેખાય છે કે}
+    \intertext{એ \olref[pro]{prop:chain} વડે નિષ્પન્ન કરી શકાય છે. \olref[prp]{ax:land3} અને \olref[pro]{prop:chain} વડે ઉપરનું પહેલું પ્રેરણ એ જ પૂર્વવર્તીમાંથી $!B(a) \lif (!A(a) \land !B(a))$નું પ્રેરણ આપે છે. \olref[prp]{ax:lif2}નો અનુરૂપ દૃષ્ટાંત અને ત્યાર પછી~\MP{}ના બે ઉપયોગ તેને બીજા પ્રેરણ સાથે જોડીને દર્શાવે છે કે}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif (!A(a) \land !B(a))\\
     \intertext{નિષ્પન્ન કરી શકાય છે. હવે \QR{} લાગુ કરતાં મળે છે}
 (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][(!A(x) \land !B(x))].

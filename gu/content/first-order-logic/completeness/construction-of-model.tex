@@ -129,7 +129,7 @@ $\Value{t}{M(\Gamma^*)}=t$.
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ જો અને માત્ર જો ઓછામાં ઓછી
     એક ચલ-નિયુક્તિ~$s$ માટે $\Sat{M(\Gamma^*)}{!A(x)}[s]$.
     $\Domain{M(\Gamma^*)}$ એ~$\Lang{L}$નાં બંધ પદોનો ગણ હોવાથી આ સાચું
-    હોય જો અને માત્ર જો એવું ઓછામાં ઓછું એક બંધ પદ~$t$ હોય કે
+    હોય જો અને માત્ર જો એવી ચલ-નિયુક્તિ~$s$ અને એવું બંધ પદ~$t$ હોય કે
     $s(x)=t$ અને $\Sat{M(\Gamma^*)}{!A(x)}[s]$. હવે
     \olref[fol][syn][ext]{prop:ext-formulas} મુજબ, $s(x)=t$ હોય ત્યારે
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ જો અને માત્ર જો
@@ -239,6 +239,19 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને મા
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} મુજબ આ સાચું હોય જો
     અને માત્ર જો $(!B\lif !C)\in\Gamma^*$.}}}{}
 
+\tagitem{prvIff}{%
+\iftag{probIff}{%
+  \indcase!{!A}{!B \liff !C}{}}{%
+  \indcase{!A}{!B \liff !C}
+    {વિધાનાત્મક નિયમો અને
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in} મુજબ, બંને સૂચિતાર્થો માટે
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} વાપરતાં,
+    $(!B\liff !C)\in\Gamma^*$ જો અને માત્ર જો $!B$ અને $!C$ બંને
+    $\Gamma^*$માં હોય અથવા બંને તેમાં ન હોય. અનુમાનની પૂર્વધારણાઓ મુજબ આ
+    ત્યારે અને માત્ર ત્યારે સાચું છે જ્યારે
+    \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$}માં $!B$ અને
+    $!C$નાં સત્યમૂલ્યો સમાન હોય. આ બરાબર $!B\liff !C$ના સંતોષની શરત છે.}}}{}
+
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
@@ -268,7 +281,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને મા
 
 
 
-\tagprob[FOL]{probOr,probAnd,probIf,probEx,probAll}
+\tagprob[FOL]{probOr,probAnd,probIf,probIff,probEx,probAll}
 
 \begin{prob}
 \olref[fol][com][mod]{lem:truth}ની સાબિતી પૂરી કરો.
@@ -276,7 +289,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને મા
 
 \tagendprob
 
-\tagprob[notFOL]{probOr,probAnd,probIf}
+\tagprob[notFOL]{probOr,probAnd,probIf,probIff}
 
 \begin{prob}
 \olref[pl][com][mod]{lem:truth}ની સાબિતી પૂરી કરો.

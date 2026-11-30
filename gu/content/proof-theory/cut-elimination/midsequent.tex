@@ -81,11 +81,13 @@ $\lexists[x][!B(x)]$નો
 ખરેખર હર્બ્રાન્ડ વિકલ્પમાંથી
 $\lexists[x][!B(x)]$ ફલિત થાય છે.
 દાખલા તરીકે~$n=2$ માટે
-~$\Log{G3c}$માં આ
-!!a{proof} છે:
+~$\Log{G3c}$માં આ !!a{proof} છે, જેમાં ઉપરની બે ઉપ-!!{proof}s માટે
+\olref[seq][ex]{prop:G3c-axioms} વાપર્યું છે:
 \[
-\Axiom$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
-\Axiom$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\AxiomC{}
+\Deduce$!B(t_1) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
+\AxiomC{}
+\Deduce$!B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$!B(t_1) \lor !B(t_2) \fCenter \lexists[x][!B(x)], !B(t_1), !B(t_2)$
 \RightLabel{\RightR{\lexists}}
@@ -114,7 +116,7 @@ $\Sequent \lexists[x][!B(x)]$ની
 \]
 જો~$\pi$માં
 $\lexists[x][!B(x)]$
-સક્રિય હોય એવાં
+મુખ્ય હોય એવાં
 $\RightR{\lexists}$
 અનુમાનો આ બધાં જ હોય,
 તો~$\pi_1$માં બીજું કોઈ
@@ -253,7 +255,7 @@ $\pi_3$ની બહાર આવતો નથી.
 \RightLabel{$\pi_2'$}
 \Deduce$\Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c), !B$
 \AxiomC{}
-\RightLabel{$\pi_3$}
+\RightLabel{$\pi_3'$}
 \Deduce$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$
 \RightLabel{\LeftR{\lif}}
 \BinaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$
@@ -263,7 +265,8 @@ $\pi_3$ની બહાર આવતો નથી.
 \]
 અહીં~$\pi_2$ના જમણા ભાગમાં
 $!A(c)$ ઉમેરી શિથિલીકરણ
-કરવાથી~$\pi_2'$ મળે છે.
+કરવાથી~$\pi_2'$ મળે છે; તેમજ~$\pi_3$ની જમણે
+$\lforall[x][!A(x)]$થી શિથિલીકરણ કરતાં $\pi_3'$ મળે છે.
 (આથી કોઈ અનુમાન, ખાસ કરીને
 ક્રમને અસર કરે એવું પરિમાણક-અનુમાન,
 ઉમેરાતું નથી. વળી~$\pi_2$ની
@@ -288,7 +291,7 @@ $\RightR{\Contraction}$નું
 $\RightR{\lforall}$ની
 ઉલટાવી શકાય તેવી હોવાની
 સાબિતી કોઈ અનુમાનનો ક્રમ
-બદલતી નથી: વધુમાં વધુ
+વધારતી નથી: વધુમાં વધુ
 અનુમાનો દૂર કરે છે.
 આથી~$\pi_1''$માં
 $\pi_1$ કરતાં વધુ

@@ -29,10 +29,10 @@ $\ZF$ને સાબિત કરી શકતો નથી તે બતાવ
 	નક્કી કરો. તેથી $\Th{T}$ પ્રતિબિંબન, એટલે કે
 	\olref[sth][replacement][ref]{reflectionschema}, સાબિત
 	કરે છે. $\Th{T}$ સીમિત હોવાથી તેને એક જ સંયોજન
-	$\theta$ તરીકે ફરી લખી શકીએ. આ સૂત્રને પ્રતિબિંબિત
-	કરીને $\Th{T} \Proves \exists \beta(\theta \liff \theta^{V_\beta})$
+	$\theta$ તરીકે ફરી લખી શકીએ. આ સૂત્રને તબક્કા $0$થી ઉપર પ્રતિબિંબિત
+	કરીને $\Th{T} \Proves \exists \beta(\beta>0\land(\theta \liff \theta^{V_\beta}))$
 	મળે છે. સ્પષ્ટપણે $\Th{T} \Proves \theta$ હોવાથી,
-	$\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$ મળે છે.
+	$\Th{T} \Proves \exists \beta(\beta>0\land\theta^{V_\beta})$ મળે છે.
 	
 	હવે $\psi(X)$ નીચેનું ટૂંકું લખાણ હોય:
 	\[
@@ -43,13 +43,13 @@ $\ZF$ને સાબિત કરી શકતો નથી તે બતાવ
 	\]
 	આશરે તેનો અર્થ એ છે કે $X$ એ $\theta$નો અખાલી પરંપરિત
 	નિદર્શ છે અને આ બાબતમાં $\in$-લઘુતમ છે. હવે
-	$\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$
+	$\Th{T} \Proves \exists \beta(\beta>0\land\theta^{V_\beta})$
 	યાદ રાખીને, $\ZF$માં અને તેથી $\Th{T}$માં
 	સ્તરાંકો વિશેનાં મૂળભૂત તથ્યો વડે મળે છે:
 	\begin{equation}
 		\Th{T} \Proves \exists M \psi(M). \tag{*}\label{Mpsi}
 	\end{equation}
-	$\psi(X)$ના પહેલા સંયોજકનો ઉપયોગ કરીએ તો,
+	$\psi(X)$ના પહેલા બે સંયોજકોનો ઉપયોગ કરીએ તો,
 	જ્યારે પણ $\Th{T} \Proves \sigma$ હોય, ત્યારે
 	$\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$
 	થાય છે. તેથી \eqref{Mpsi} મુજબ:
@@ -127,7 +127,9 @@ $\ZF$ને સાબિત કરી શકતો નથી તે બતાવ
 
 \begin{prob}
 	બતાવો કે દરેક પૃથક્કરણ-કિસ્સા $\sigma$ માટે
-	$\Z \Proves \forall X((X\text{ પરંપરિત અને ઉપગણ-સંવૃત છે}) \lif \sigma^X)$.
+	\[
+	\Z \Proves \forall X((X\text{ પરંપરિત અને ઉપગણ-સંવૃત છે}) \lif \sigma^X)
+	\].
 	(આ પ્રરૂપ \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ}માં
 	વાપર્યું હતું.)
 \end{prob}
@@ -159,6 +161,6 @@ $\ZF$ને સાબિત કરી શકતો નથી તે બતાવ
 	%	\[
 	%		S = \Setabs{x \in A}{\phi^{V_\alpha}(x)}
 	%	\]
-	%	Now $S \in V_\alpha$, since $S \subseteq A \in V_\alpha$, and clearly $(\forall x \in V_\alpha)(x \in S \liff (\phi^{V_\alpha}(x) \land x \in A)$.
+	%	Now $S \in V_\alpha$, since $S \subseteq A \in V_\alpha$, and clearly $(\forall x \in V_\alpha)(x \in S \liff (\phi^{V_\alpha}(x) \land x \in A))$.
 
 \end{document}

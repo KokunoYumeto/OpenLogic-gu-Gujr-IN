@@ -67,7 +67,7 @@ $\Gamma \cup \{!A\}$માં છે અથવા સ્વયંસિદ્ધ
 \olref[prp]{ax:lif1} વડે $\Gamma \Proves !B \lif (!A \lif !B)$ થાય,
 અને \olref{prop:mp}થી $\Gamma \Proves !A \lif !B$ મળે. જો
 $!B \in \{!A\}$, તો $\Gamma \Proves !A \lif !B$, કારણ કે છેલ્લું
-!!{sentence}~$!A \lif !B$ એ $!A \lif !A$ જ છે અને તેને આપણે
+!!{formula}~$!A \lif !B$ એ $!A \lif !A$ જ છે અને તેને આપણે
 \olref[pro]{ex:identity}માં નિષ્પન્ન કર્યું છે.
 
 \begin{editorial}
@@ -76,7 +76,9 @@ $!B \in \{!A\}$, તો $\Gamma \Proves !A \lif !B$, કારણ કે છે�
 
 અનુમાનના પગલામાં ધારો કે~$\Gamma \cup \{!A\}$માંથી $!B$ની
 !!a{derivation}નું છેલ્લું પગલું~$!B$ મોડસ પોનેન્સ વડે પ્રમાણિત થાય છે.
-(જો તે મોડસ પોનેન્સ વડે પ્રમાણિત ન થતું હોય, તો $!B \in \Gamma$,
+\iftag{FOL}{પરિમાણક-નિયમોના વધારાના કિસ્સાઓની સાબિતી
+\olref[ddq]{thm:deduction-thm-q}માં છે.}{}
+(જો તે મોડસ પોનેન્સ\iftag{FOL}{ અથવા \QR}{} વડે પ્રમાણિત ન થતું હોય, તો $!B \in \Gamma$,
 $!B \ident !A$, અથવા $!B$ સ્વયંસિદ્ધિ છે અને આધાર-કિસ્સાનું એ જ તર્ક
 લાગુ પડે છે.) ત્યારે કોઈ !!{formula}~$!C$ માટે !!{derivation}નાં અગાઉનાં
 પગલાં $!C \lif !B$ અને $!C$ છે; એટલે

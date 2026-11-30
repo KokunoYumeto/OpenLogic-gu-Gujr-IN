@@ -80,7 +80,8 @@
 }{}
 
 \iftag{notprvBox,notprvDiamond}{}{
-  અહીં~\Dual નું !!a{derivation} છે.
+  અહીં~\Dual નું !!a{derivation} છે, જેમાં $!B \liff !C$ એ
+  $(!B \lif !C) \land (!C \lif !B)$નું સંક્ષિપ્ત રૂપ છે.
   \sourcecorrection{OLMD-075}{નીચેના વૃક્ષની પ્રથમ
   $!A \fCenter !A$ પંક્તિમાંથી $\lnot !A,!A \fCenter$
   મેળવવા ડાબી નિષેધનો નિયમ જોઈએ; મૂળમાં તેને જમણી
@@ -102,7 +103,7 @@
     \UnaryInf$\fCenter \Diamond\lnot !A, \Box !A$
     \RightLabel{\RightR{\Exchange}}
     \UnaryInf$\fCenter \Box !A, \Diamond\lnot !A$
-    \RightLabel{\RightR{\lnot}}
+    \RightLabel{\LeftR{\lnot}}
     \UnaryInf$\lnot\Diamond\lnot !A \fCenter \Box !A$
     \RightLabel{\RightR{\liff}}
     \BinaryInf$\fCenter \Box !A \liff \lnot\Diamond\lnot !A$ 

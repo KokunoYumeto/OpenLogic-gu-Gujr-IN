@@ -14,7 +14,7 @@
 \emph{!!{propositional
     variable}s}માંથી\iftag{prvFalse}{\iftag{prvTrue}{,}{ અને}
   વિધાનાત્મક અચળ~$\lfalse$}{}\iftag{prvTrue}{\iftag{prvFalse}{
-    અને}{} વિધાનાત્મક અચળ~$\ltrue$}{} \emph{તાર્કિક સંયોજકો} વડે
+    અને}{ અને} વિધાનાત્મક અચળ~$\ltrue$}{} \emph{તાર્કિક સંયોજકો} વડે
 રચાય છે.
 
 \begin{enumerate}
@@ -34,7 +34,7 @@
 
 વિધાનાત્મક તર્કશાસ્ત્રની આ ભાષાને આપણે $\Lang L_0$થી દર્શાવીએ છીએ.
 
-\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}{%
+\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}{%
 ઉપર રજૂ કરેલા મૂળભૂત સંયોજકો ઉપરાંત, આપણે નીચેના \emph{વ્યાખ્યાયિત}
 સંકેતો પણ વાપરીએ છીએ:
 \startycommalist
@@ -44,9 +44,9 @@
   \iftag{defIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \iftag{defIff}{\ycomma $\liff$ (!!{biconditional})}{}%
   \iftag{defFalse}{\ycomma $\lfalse$ (!!{falsity})}{}%
-  \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}}{}.
+  \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}{}.}{}
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{explain}
 વ્યાખ્યાયિત સંકેત સત્તાવાર રીતે ભાષાનો ભાગ નથી, પણ અનૌપચારિક
 સંક્ષેપ તરીકે રજૂ થાય છે: માત્ર મૂળભૂત સંકેતો વાપરીએ તો ઘણાં લાંબાં
@@ -127,11 +127,11 @@ $\Obj p_i$ના કિસ્સાઓને અનુરૂપ છે. તે�
 $(!B \ast !C)$ લખતી વખતે આપણે ઘણી વાર સૌથી બહારની કૌંસજોડી છોડી
 દઈને માત્ર~$!B \ast !C$ લખીશું.
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{defn}
 વ્યાખ્યાયિત કારકો વાપરીને રચેલાં સૂત્રો નીચે પ્રમાણે સમજવાનાં છે:
 
-\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defEx,defAll}
+\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff}
 
 \tagitem{defTrue}{$\ltrue$ એ
   \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$, જ્યાં
@@ -152,7 +152,7 @@ $(!B \ast !C)$ લખતી વખતે આપણે ઘણી વાર સૌ
     \lnot !B)$}નું સંક્ષિપ્ત રૂપ છે.}{}
 
 \tagitem{defIf}{$!A \lif !B$ એ
-  \iftag{prvOr}{$\lnot !A \lor !B$}{$\lnot (!A \land \lnot !B)$}નું
+  \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}નું
   સંક્ષિપ્ત રૂપ છે.}{}
 
 \tagitem{defIff}{$!A \liff !B$ એ $(!A \lif !B) \land (!B

@@ -159,7 +159,7 @@ $\Char{=}(n, m) = 1$.
 પરંતુ $\Th{Q} \Proves
 (\eq[\num{n}][\num{m}] \land
 \eq[\num{1}][\num{1}])$,
-તેથી $!A_=(\num{n}, \num{m},
+તેથી $!A_{\Char{=}}(\num{n}, \num{m},
 \num{1})$ પણ સાબિત થાય છે.
 $n \neq m$ હોય, તો
 $\Char=(n, m) = 0$.
@@ -168,16 +168,16 @@ $\Th{Q} \Proves \eq/[\num{n}][\num{m}]$;
 તેથી
 $(\eq/[\num{n}][\num{m}] \land \Obj 0 = \Obj 0)$
 પણ સાબિત થાય છે. આમ
-$\Th{Q} \Proves !A_=(\num{n},
+$\Th{Q} \Proves !A_{\Char{=}}(\num{n},
 \num{m}, \num{0})$.
 
 બીજા ભાગમાં પણ બે કિસ્સા છે.
 $n = m$ હોય, તો
-$\Th{Q} \Proves \lforall[y][(!A_=(\num{n}, \num{m}, y)
+$\Th{Q} \Proves \lforall[y][(!A_{\Char{=}}(\num{n}, \num{m}, y)
   \lif \eq[y][\num{1}])]$
 બતાવવાનું છે. અનૌપચારિક રીતે
 દલીલ કરીએ: માનો કે
-$!A_=(\num{n}, \num{m}, y)$,
+$!A_{\Char{=}}(\num{n}, \num{m}, y)$,
 એટલે કે
 \[
 (\eq[\num{n}][\num{n}] \land \eq[y][\num{1}]) \lor
@@ -190,7 +190,7 @@ $\eq[\num{n}][\num{n}]$ સાથે
 વિરોધાભાસમાં છે.
 
 બીજી તરફ, માનો કે $n \neq m$.
-ત્યારે $!A_=(\num{n},
+ત્યારે $!A_{\Char{=}}(\num{n},
 \num{m}, y)$ આ છે:
 \[
 (\eq[\num{n}][\num{m}] \land \eq[y][\num{1}]) \lor

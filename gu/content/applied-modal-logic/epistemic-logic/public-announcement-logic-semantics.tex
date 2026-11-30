@@ -1,4 +1,4 @@
-% Part: applied-modal-logics
+% Part: applied-modal-logic
 % Chapter: epistemic-logic
 % Section: public-announcement-logic-semantics
 
@@ -130,15 +130,18 @@ $\mModel M \mid (p \land \lnot \Knows_b p)$ એક જ નિદર્શ
 હોવાનું કહે છે; આ આકૃતિમાં પહેલામાં બે જગતો અને બીજામાં
 એક જ જગત બચે છે. છતાં બંનેમાં મૂળ પ્રથમ જગતમાં જાહેરાત
 પછી $b$ને $p$ ખબર પડે છે, તેથી મુખ્ય નિષ્કર્ષ જળવાય છે.}
-હકીકતમાં, $\mModel M \mid p$ અને
-$\mModel M \mid (p \land \lnot \Knows_b p)$ એક જ નિદર્શ
+મૂળ નિદર્શમાં $\mSat{M}{\Knows_b p}[w_3]$ હોવાથી,
+$\mModel M \mid (p \land \lnot \Knows_b p)$ એ
+$\mModel M \mid p$માંથી~$w'_3$ કાઢતાં મળે છે. તેથી બંને એક જ નિદર્શ
 નથી: બીજામાં ફક્ત પ્રથમ જગત બચે છે, જ્યારે પહેલામાં પ્રથમ
-અને ત્રીજું બંને બચે છે. બીજા અપડેટમાં એકમાત્ર બચેલું
-જગત પોતાને જ $b$-સુલભ છે અને ત્યાં $p$ સત્ય છે; તેથી
+અને ત્રીજું બંને બચે છે. બંને અપડેટમાં પ્રથમ જગત~$w'_1$થી ફક્ત તે પોતે જ
+$b$-સુલભ છે અને ત્યાં $p$ સત્ય છે; તેથી
 $\mSat{M \mid (p\land\lnot\Knows_b p)}{\Knows_b p}[w'_1]$.
 આથી
-$\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1]$. આમ આ !!a{formula}
+\[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
+(p \land \lnot \Knows_b p)}[w'_1]
+\]. આમ આ !!a{formula}
 જાહેર થયા પછી અસત્ય બને છે.
 
 \end{document}

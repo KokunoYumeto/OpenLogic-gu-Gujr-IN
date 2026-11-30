@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: lindstrom-proof
 
@@ -17,7 +17,7 @@ $n \in \Nat$ પણ છે કે કોઈ પણ બે !!{structure}s $\Struc
 $\Struct{N}$ માટે, જો $\Struct{M} \equiv_n \Struct{N}$ અને
 $\Struct{M} \models_L !E$, તો $\Struct{N} \models_L !E$ પણ. ત્યારે
 $!E$ કોઈ પ્રથમ-ક્રમ !!{sentence}ને સમકક્ષ છે; એટલે કે, એવું પ્રથમ-ક્રમ
-$!D$ છે કે $\Mod(L){!E} = \Mod(L){!D}$.
+$!D$ છે કે $\Mod(L){!E} = \Mod(F){!D}$.
 \end{lem}
 
 \begin{proof}
@@ -40,12 +40,12 @@ $!D = \textstyle\bigvee
   બંધ ચલને $!A$ કરીને નિશ્ચિત $!E$થી અલગ રાખ્યો છે. આ સંપાદકીય
   નામકરણ છે; મૂળના સ્થાનિક બંધ ચલને નવી ગાણિતિક ભૂલ ગણાવ્યો નથી.}
 
-$\Mod(L){!E} = \Mod(L){!D}$નો નિષ્કર્ષ હવે મળે છે. ખરેખર, જો
-$\Struct{N} \models_L !D$, તો કોઈ $\Struct{M} \models_L !E$ માટે
+$\Mod(L){!E} = \Mod(F){!D}$નો નિષ્કર્ષ હવે મળે છે. ખરેખર, જો
+$\Struct{N} \models !D$, તો કોઈ $\Struct{M} \models_L !E$ માટે
 $\Struct{N} \models !D_{\Struct{M}}$; તેથી લેમાની પરિકલ્પનાથી
 $\Struct{N} \models_L !E$ પણ. ઊલટું, જો $\Struct{N} \models_L !E$,
 તો $!D_\Struct{N}$ એ $!D$માંનો એક વિયોજ્ય છે, અને $\Struct{N}
-\models !D_\Struct{N}$ હોવાથી $\Struct{N} \models_L !D$ પણ.
+\models !D_\Struct{N}$ હોવાથી $\Struct{N} \models !D$ પણ.
 \end{proof}
 
 \begin{thm}[લિન્ડસ્ટ્રોમનું પ્રમેય]
@@ -87,13 +87,16 @@ $\Domain{M} \cup \Domain{M}^{<\omega}$ !!{domain} ધરાવતો અને �
 વિધેયો $P$ અને $Q$ ધરાવતી વિસ્તૃત !!{language}માંનો
 $\Struct{M}$નો વિસ્તાર ગણો.
 
-$\Struct{N}_n$, $\Struct{N}$ અને $\Struct{N}^*$ને એ જ રીતે વ્યાખ્યાયિત
-કરો. અગાઉની સાબિતીની જેમ સહાયક ભાષામાં બંને ભાગોના અચળોને અલગ નામ
-આપીએ અને શ્રેણીઓ તથા ક્રમના ઘટકો માટે અલગ ઓળખવાળા પ્રતિઓ લઈએ.
+એ જ જોડીવાળી ઉપશ્રેણી વાપરીને $\Struct{N}_n$, $\Struct{N}$ અને
+$\Struct{N}^*$ને એ જ રીતે વ્યાખ્યાયિત કરો. અગાઉની સાબિતીની જેમ ઘટકો,
+શ્રેણીઓ અને સૂચકોના પ્રકારો માટે અલગ ઓળખવાળી અસંયુક્ત પ્રતિઓ લો.
+ઘટક-સંરચનાઓ અનુરૂપ સંકેતસમૂહોના ન્યૂનરૂપોની ઉપસંરચનાઓ છે અને તેમની
+તુલના કરતી વખતે મૂળ નામો પાછાં મૂકાય છે.
 હવે $\Struct{A}$ને એવી !!{structure} ગણો જેના !!{domain}માં
 $\Struct{M}^*$ અને $\Struct{N}^*$નાં !!{domain}s ઉપરાંત પ્રાકૃતિક
 સંખ્યાઓ~$\Nat$ તથા તેમનો સ્વાભાવિક ક્રમ~$\le$ આવે છે. એની
-!!{language}માં !!{domain}s $\Domain{M}$, $\Domain{N}$,
+!!{language} બંને બાજુની $\Lang{L}$ની અસંયુક્ત પુનઃનામિત પ્રતિઓથી
+બને છે, જેમાં !!{domain}s $\Domain{M}$, $\Domain{N}$,
 $\Domain{M}^{<\omega}$ અને $\Domain{N}^{<\omega}$ દર્શાવતાં વધારાનાં
 વિધેયો છે, તેમજ નીચેના અર્થમાં $\Struct{M}_n$ અને
 $\Struct{N}_n$નાં વ્યાપકક્ષેત્રોને સાંકેતિક રીતે રજૂ કરતાં
@@ -120,7 +123,7 @@ $0\le r\le n$ અને $I_r^{(n)}(\mathbf{a},\mathbf{b})$.
 હવે $R$, $S$, $J$ વગેરે વડે વિસ્તૃત !!{language}~$\Lang{L}$માં એવું
 !!a{sentence}~$!D$ છે જે કહે છે કે $\le$ એ પ્રથમ પરંતુ અંતિમ ઘટક વિનાનો
 વિકિર્ણ સુરેખ ક્રમ છે, $\Struct{M}_n \models_L !E$ અને
-$\Struct{N}_n \not\models_L !E$. વધુમાં, $J(n,n,\emptyseq,\emptyseq)$
+$\Struct{N}_n \not\models_L !E$. વધુમાં, દરેક સૂચક $n$ માટે $J(n,n,\emptyseq,\emptyseq)$
 સાચું છે; દરેક $J(n,r,\mathbf{a},\mathbf{b})$ પોતાની જોડીના
 વ્યાપકક્ષેત્રોમાં સમલંબાઈની શ્રેણીઓ વચ્ચે આણ્વિક સૂત્રોને જાળવે છે;
 અને $r>0$ હોય ત્યારે આગળ અને પાછળના દરેક વિસ્તરણને એ જ જોડીમાં
@@ -161,7 +164,7 @@ $c$ પહેલાં ઓછામાં ઓછા $m$ ઘટકો છે. ગ
   આ અગાઉની સઘનતા-પદ્ધતિની સંપાદકીય વિગત છે, નવી સાબિતી-ખામીનો દાવો નથી.
   મળતા વ્યાપક નિદર્શને અગાઉના $\Struct M^*$થી ભિન્ન
   $\Struct A^*$ નામ પણ આપ્યું છે.}
-ખાસ કરીને, $\Struct{A^*}$માં એવી ઉપ!!{structure}s
+ખાસ કરીને, $\Struct{A^*}$માં એવાં ઘટક ન્યૂનરૂપો
 $\Struct{M_{n^*}}$ અને $\Struct{N_{n^*}}$ હશે કે
 $\Struct{M_{n^*}} \models_L !E$ અને $\Struct{N_{n^*}}
 \not\models_L !E$. હવે $\Domain{M_{n^*}}$ અને

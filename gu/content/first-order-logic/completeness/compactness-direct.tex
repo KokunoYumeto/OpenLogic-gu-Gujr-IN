@@ -137,17 +137,23 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. અલબત્ત, આ
 \olref[mod]{prop:quant-termmodel} એ~$\Gamma^*$ સુસંગત છે (કે તે
 !!{complete} અથવા સંતૃપ્ત છે) એ વાત પર આધાર રાખતો નહોતો; તે ફક્ત
 $\Struct{M(\Gamma^*)}$ આવૃત છે એ હકીકત પર આધાર રાખતો હતો.}{}
+\iftag{FOL}{જો તાદાત્મ્ય આવે, તો તેના બદલે
+\olref[ide]{defn:term-model-factor}ની ભાગફલ રચના વાપરો, જેમાં બંધ પદો માટે
+$t\approx t'$ જો અને માત્ર જો $\eq[t][t']\in\Gamma^*$. પૂર્ણતા અને સાન્ત
+સંતોષ્યતાથી સ્વવાચકતા, સમમિતિ, પરંપરિતતા તથા ફલનો અને વિધેયો સાથેની સુસંગતતા
+મળે છે: આ પૈકી કોઈ ગુણધર્મ નિષ્ફળ જાય, તો સાન્ત સંખ્યાનાં તાદાત્મ્યો અને તેમના
+કોઈ અર્થલક્ષી પરિણામનો નિષેધ~$\Gamma^*$માં આવે; આથી અસંતોષ્ય સાન્ત ઉપગણ મળે.
+તેથી ભાગફલના અર્થઘટનો સુવ્યાખ્યાયિત છે અને દરેક અવયવ કોઈ બંધ પદનું મૂલ્ય છે.
+પરમાણુક તાદાત્મ્યના કિસ્સામાં,
+$\equivrep{t}{\approx}=\equivrep{t'}{\approx}$ જો અને માત્ર જો
+$\eq[t][t']\in\Gamma^*$. \olref[ide]{lem:truth}ની સાબિતી પણ નીચે આપેલા
+સાન્ત સંતોષ્યતાના અવેજો સાથે ચાલે છે.}{}
 સત્યતા સહાયક પ્રમેય (\olref[mod]{lem:truth})ની સાબિતી ત્યારે પણ ચાલે
-છે જ્યારે \olref[ccs]{prop:ccs}\iftag{FOL}{ અને
-\olref[hen]{prop:saturated-instances}ના સંદર્ભોને અનુક્રમે
-\olref{prop:fsat-ccs} અને \olref{prop:fsat-instances}ના સંદર્ભોથી}{}
-બદલીએ.
+છે જ્યારે \olref[ccs]{prop:ccs}ના સંદર્ભોને \olref{prop:fsat-ccs}ના
+સંદર્ભોથી બદલીએ\iftag{FOL}{, અને \olref[hen]{prop:saturated-instances}ના
+સંદર્ભોને \olref{prop:fsat-instances}ના સંદર્ભોથી બદલીએ}{}.
 
-\iftag{FOL}{જો~$\Gamma$માં~$\eq$ આવે, તો
-\olref[ide]{defn:term-model-factor}ની જેમ~$\Struct{M(\Gamma^*)}$નું
-ભાગફલ લો અને \olref[ide]{lem:truth}ની દલીલમાં પણ સુસંગતતાને
-સાન્ત સંતોષ્યતાથી બદલો. પરિણામે ભાગફલ નિદર્શ
-~$\Gamma$ના દરેક વાક્યને સાચું બનાવે છે.}{}
+
 \end{proof}
 
 

@@ -82,8 +82,8 @@ $(1) \Rightarrow (2)$: $f$ આપેલું હોય, તો $g$ને
 $g(x,y) \simeq \fn{Un}(f(x),y)$ વડે વ્યાખ્યાયિત કરો.
 (1) વડે એવો સૂચક~$e$ મેળવો કે દરેક~$y$ માટે
 \begin{align*}
-\cfind{e}(y) & = \fn{Un}(f(e),y) \\
-& = \cfind{f(e)}(y).
+\cfind{e}(y) & \simeq \fn{Un}(f(e),y) \\
+& \simeq \cfind{f(e)}(y).
 \end{align*}
 
 $(2) \Rightarrow (1)$: $g$ આપેલું હોય, તો $s$-$m$-$n$
@@ -92,8 +92,8 @@ $(2) \Rightarrow (1)$: $g$ આપેલું હોય, તો $s$-$m$-$n$
 $\cfind{f(x)}(y) \simeq g(x,y)$. (2) વડે એવો સૂચક~$e$
 મેળવો કે
 \begin{align*}
-\cfind{e}(y) & = \cfind{f(e)}(y) \\
-& = g(e,y).
+\cfind{e}(y) & \simeq \cfind{f(e)}(y) \\
+& \simeq g(e,y).
 \end{align*}
 આથી સાબિતી પૂરી થાય છે.
 \end{proof}
@@ -197,9 +197,9 @@ $\fn{print}(x,y)$ શબ્દમાળા $x$ અને સંખ્યાત�
 $y$ લે છે અને શબ્દમાળા $x$ને $y$ વાર છાપે છે. ત્યારે આ
 ``પ્રોગ્રામ''
 \begin{quote}
+\footnotesize
 \begin{verbatim}
-getinput(y);
-print(diag('getinput(y); print(diag(x), y)'), y)
+getinput(y); print(diag('getinput(y); print(diag(x), y)'), y)
 \end{verbatim}
 \end{quote}
 ઇનપુટ $y$ પર પોતાને $y$ વાર છાપે છે.
@@ -226,7 +226,7 @@ g(diag('g(diag(x), y)'), y)
 આ જ વિચારથી ``નિશ્ચિત-બિંદુ'' સંયોજક મેળવી શકાય છે.
 માનો કે તમારી પાસે લૅમ્બ્ડા પદ $g$ છે અને એવું બીજું
 પદ $k$ જોઈએ છે કે $k$, $gk$ સાથે $\beta$-સમકક્ષ હોય.
-આપણી સંકેત-પદ્ધતિથી પદો વ્યાખ્યાયિત કરો:
+$g$માં મુક્ત ન હોય એવો $x$ પસંદ કરો અને આપણી સંકેત-પદ્ધતિથી પદો વ્યાખ્યાયિત કરો:
 \[
 \fn{diag}(x) = xx
 \]

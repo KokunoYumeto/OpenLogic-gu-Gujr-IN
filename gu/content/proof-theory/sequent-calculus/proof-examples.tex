@@ -199,7 +199,7 @@ $!A$ની ઊંડાઈ~$\depth{!A}$ પર આગમનથી આ બતા�
   !!{formula}sમાંથી બનેલું છે,
   દાખલા તરીકે $!A \ident \lnot !B$,
   $!A \ident (!B \land !C)$
-  અથવા $!A \ident \lforall[x][A(x)]$.
+  અથવા $!A \ident \lforall[x][!B(x)]$.
   આગમન-ધારણા એ છે કે
   $\depth{!D} < \depth{!A}$ હોય તે બધાં $!D$ માટે
   આણ્વિક સ્વયંસિદ્ધોમાંથી $\Log{G1c} \Proves !D \Sequent !D$ છે.
@@ -229,18 +229,18 @@ $!A$ની ઊંડાઈ~$\depth{!A}$ પર આગમનથી આ બતા�
 \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!B, \fCenter !B$
+  \Deduce$!B \fCenter !B$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !B$
+  \UnaryInf$!B, !C \fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C\fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !B \land !C \fCenter !B$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!C, \fCenter !C$
+  \Deduce$!C \fCenter !C$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !C$
+  \UnaryInf$!B, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
@@ -296,7 +296,10 @@ $!A$ની ઊંડાઈ~$\depth{!A}$ પર આગમનથી આ બતા�
 પરંતુ કેટલાંક સિક્વન્ટ તંત્રોમાં આ ન ચાલ્યું હોત.
 અંતઃપ્રજ્ઞાવાદી સિક્વન્ટ કલન \Log{G1i} એ \Log{G1c}ને અનુરૂપ છે;
 તેમાં દરેક સિક્વન્ટની જમણી બાજુ વધુમાં વધુ એક !!{formula}ની મર્યાદા છે.
-$\Delta = \emptyset$ હોય, તો પહેલી !!{proof}
+વળી $\LeftR{\lif}$નો પહેલો આધાર બાજુના ઉત્તરાંગ વગર
+$\Gamma \Sequent !A$ થાય છે.
+ઉપ-!!{proof}~$\pi_1$ના દરેક ઉત્તરાંગમાં વધુમાં વધુ એક !!{formula}
+હોય, તો પહેલી !!{proof}
 \Log{G1i}માં પણ !!a{proof} હોય,
 પરંતુ બીજી ન હોય, કારણ કે એક સિક્વન્ટની જમણી બાજુ
 બંને $!B$ અને~$\lnot !B$ છે.
@@ -304,7 +307,7 @@ $\Delta = \emptyset$ હોય, તો પહેલી !!{proof}
 
 \Log{G1c}માં પણ $!A \ident \lforall[x][!B(x)]$
 હોય ત્યારે નિયમોનો બીજો ક્રમ વાપરી ન શક્યા હોત તે નોંધો.
-આ !!a{proof} \emph{નથી}:
+જો $x$,~$!B(x)$માં મુક્ત આવતું હોય, તો આ !!a{proof} \emph{નથી}:
 \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -315,7 +318,7 @@ $\Delta = \emptyset$ હોય, તો પહેલી !!{proof}
   \UnaryInf$\lforall[x][!B(x)] \fCenter \lforall[x][!B(x)]$
   \DisplayProof
 \]
-કારણ કે~$\RightR{\lforall}$ની આઇગનચલ-શરત તૂટે છે.
+કારણ કે ત્યારે~$\RightR{\lforall}$ની આઇગનચલ-શરત તૂટે છે.
 
 \begin{prop}\ollabel{prop:G3c-axioms}
 $!A, \Gamma \Sequent \Delta, !A$ સ્વરૂપનો દરેક સિક્વન્ટ
@@ -365,7 +368,7 @@ $!B \land !C, \Gamma \Sequent \Delta, !B \land !C$ની
 
 $!A \ident \lforall[x][!B(x)]$ માટે
 $\lforall[x][!B(x)]$, $\Gamma$ કે~$\Delta$માં
-ન આવતો !!a{constant} પસંદ કરો.
+ન આવતો !!a{constant}~$c$ પસંદ કરો.
 $!D = !B(c)$, $\Pi = \lforall[x][!B(x)], \Gamma$
 અને $\Lambda = \Delta$ માટે આગમન-ધારણા લગાવો.
 તેથી $!B(c), \lforall[x][!B(x)], \Gamma \Sequent \Delta, !B(c)$ની

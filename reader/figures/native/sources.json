@@ -311,9 +311,9 @@
     {
       "index": 57,
       "unit": "OLP-0635",
-      "source_sha256": "3eb2ee1a538a45fab79f66d81edc1284565f39ac0f1895527fe595c82915aa91",
+      "source_sha256": "de5707495bfe0cd131aeb54b5c4e606981832388f938a89bd59076c9416e0595",
       "asset": "reader/figures/native/native-figure-57.svg",
-      "svg_sha256": "a732a860a82e0dae67329ce384e29b121193186d6d23fe4555b069b010fc2697",
+      "svg_sha256": "f5abc17babf2ab2f18f270463c7b392a8b7d33940617b6c39d7dd3191851e8b5",
       "description_gu": "|x|નું V આકારનું આલેખ: મૂળબિંદુએ ખૂણો, x પર −2,−1,1,2 અને ઊભા અક્ષ પર1,2નાં અંક; બંને અક્ષો અને લેબલ જાળવેલાં છે."
     },
     {
@@ -412,5 +412,17 @@
     }
   ],
   "note": "Vector exports of the accompanying editable TikZ diagrams, bound to exact diagram and shared definition bytes. Mathematical labels remain paths in these SVG derivatives; editable labels remain in the TeX sources.",
-  "preamble_sha256": "6e85bf1f06eefa1bc956e14ad22e01640bdd23fa712752176a0ec4a21121a2a8"
+  "preamble_sha256": "6e85bf1f06eefa1bc956e14ad22e01640bdd23fa712752176a0ec4a21121a2a8",
+  "reexports": [
+    {
+      "index": 57,
+      "unit": "OLP-0635",
+      "date": "2026-11-30",
+      "previous_source_sha256": "3eb2ee1a538a45fab79f66d81edc1284565f39ac0f1895527fe595c82915aa91",
+      "previous_svg_sha256": "a732a860a82e0dae67329ce384e29b121193186d6d23fe4555b069b010fc2697",
+      "reason": "the English correction of the tick list ('-1,1' -> '-1/-1') reached the diagram with the 30 Nov 2026 update; the tick and label at x = 1 were drawn twice before",
+      "method": "the reader's preamble, preview (tightpage, 1pt border) and the diagram alone, LuaLaTeX from the tree root; MuPDF SVG with glyphs as paths; ElementTree re-serialisation with role img and the Gujarati title",
+      "validation": "the same method on the released diagram gives the retained SVG's size (157.829 x 108.642) and identical outlines and coordinates; only MuPDF's glyph id numbers differ"
+    }
+  ]
 }

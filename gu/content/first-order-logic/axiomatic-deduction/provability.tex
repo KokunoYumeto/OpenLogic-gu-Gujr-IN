@@ -15,6 +15,21 @@
 
 \olsection{\usetoken{S}{derivability}ના ગુણધર્મો}
 
+\begin{editorial}
+આ વિભાગ શાસ્ત્રીય સ્વયંસિદ્ધિઓની અલગ રજૂઆત વાપરે છે. Ax0માં વિધાનાત્મક
+પુનરુક્તિઓના બધા દૃષ્ટાંતો છે. Ax1માં $\lforall[x][!A] \lif \Subst{!A}{t}{x}$
+છે, જ્યાં $t$ એ $x$ માટે !!{free for} છે; Ax2 છે
+$\lforall[x][(!A \lif !B)] \lif (\lforall[x][!A] \lif \lforall[x][!B])$;
+અને $x$ એ $!A$માં મુક્ત ન હોય ત્યારે Ax3 છે $!A \lif \lforall[x][!A]$.
+આ સ્વયંસિદ્ધિઓનાં બધાં સાન્ત સર્વપરિમાણિત બંધરૂપો પણ સ્વયંસિદ્ધિઓ છે.
+અસ્તિત્વપરિમાણક મૂળભૂત હોય તો $\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$નાં
+બધાં સાન્ત સર્વપરિમાણિત બંધરૂપો પણ સમાવો. એકમાત્ર અનુમાન-નિયમ મોડસ પોનેન્સ
+છે. અહીં $\mathsf{Thm}_\Gamma$ એ સ્વયંસિદ્ધિઓ અને $\Gamma$માંથી આ નિયમ
+વડે મળતો ગણ છે, તેથી દરેક !!{derivation} માત્ર સાન્ત સંખ્યામાં આધારવાક્યો
+વાપરે છે. Ax0--Ax3 નામો અને નીચેની સાબિતીઓ આ રજૂઆતને લગતાં છે,
+\olref[qua]{sec}ના પરિમાણક-નિયમોને નહિ.
+\end{editorial}
+
 \begin{prop}[એકદિશવર્ધિતા] જો $\Gamma \subseteq \Delta$ અને $\Gamma \Proves !A$
 હોય, તો $\Delta \Proves !A$ પણ હોય. \end{prop}
 
@@ -26,7 +41,7 @@ $\Delta \Proves !A$ પણ બતાવે છે. \end{proof}
 \begin{prop}\ollabel{prop:provability} $\Gamma \Proves !A$ જો અને માત્ર જો
 $\Gamma\cup \{\lnot!A \}$ અસુસંગત હોય. \end{prop}
 
-\begin{prop} \begin{enumerate}
+\begin{prop}\ollabel{prop:provability-properties} \begin{enumerate}
 \item \ollabel{prop:provability-contr} જો $\Gamma \Proves !A$ અને $\Gamma
 \cup \{ !A\} \Proves \lfalse$, તો $\Gamma$ અસુસંગત છે.
 
@@ -160,8 +175,9 @@ $\Gamma \Proves !B$
 \tagitem{defAnd}{}{\iftag{probAnd}{કસરત.}{કસરત.}}
 
 % prop:provability-mp 
-\tagitem{defIf}{}{ \iftag{probIf}{કસરત.}{ માનો કે
-$\Gamma_0 \Proves !A$ અને $\Gamma_0 \Proves !A \lif !B $ બંને છે.
+\tagitem{defIf}{}{ \iftag{probIf}{કસરત.}{ એવો સામાન્ય સાન્ત
+$\Gamma_0 \subseteq \Gamma$ પસંદ કરો કે $\Gamma_0 \Proves !A$ અને
+$\Gamma_0 \Proves !A \lif !B $ બંને હોય.
 
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A$ & ધારણા \\
@@ -206,7 +222,7 @@ $\Gamma \Proves !B$ માટેની સાબિતી સમાન છે:
 \end{proof}
 
 \begin{probtag}{probOr,probAnd,probIf} આની સાબિતી પૂરી કરો:
-\olref[fol][axd][prv]{prop:provability}. 
+\olref[fol][axd][prv]{prop:provability-properties}. 
 \end{probtag}
 
 \begin{thm}[સર્વત્રીકરણ] \ollabel{thm:Generalization} જો $\Gamma \Proves

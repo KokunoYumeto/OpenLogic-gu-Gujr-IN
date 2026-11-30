@@ -28,7 +28,7 @@ $\Gamma \Proves \lforall[x][!A(x)]$.
 નિગમન પ્રમેય વડે $\Gamma \Proves \ltrue \lif !A(c)$. કારણ કે $c$ એ
 $\Gamma$ કે~$\ltrue$માં આવતું નથી, તેથી
 $\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$ મળે છે. હવે
-$\ltrue$ સ્વયંસિદ્ધિ હોવાથી મોડસ પોનેન્સ વડે
+\olref[prp]{ax:ltrue} વડે $\Proves \ltrue$ હોવાથી, \olref[ded]{prop:mp} વડે
 $\Gamma \Proves \lforall[x][!A(x)]$.
 \end{proof}
 
@@ -42,6 +42,7 @@ $\Gamma \Proves \lforall[x][!A(x)]$.
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
+કોઈપણ બંધ પદ~$t$ માટે:
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
 
