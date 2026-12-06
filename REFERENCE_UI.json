@@ -1,0 +1,101 @@
+{
+  "language": "gu",
+  "witnesses": [
+    {
+      "path": "open-logic-config.sty",
+      "sha256": "5a594d5a1caec8444a0c45a0b4d94c0c00647505e7e00eaa05ee77c8de1b8848",
+      "name_bindings": 0,
+      "caption_keys": [
+        "contents",
+        "chapter",
+        "part",
+        "figure",
+        "table",
+        "proof",
+        "bib",
+        "ref",
+        "appendix",
+        "appendices",
+        "photocredits",
+        "history",
+        "reading",
+        "theorem",
+        "example",
+        "definition",
+        "lemma",
+        "proposition",
+        "corollary",
+        "problem",
+        "problems",
+        "remark",
+        "axiom",
+        "note",
+        "case",
+        "convention",
+        "listfigure",
+        "listtable"
+      ],
+      "conjunction_keys": []
+    },
+    {
+      "path": "open-logic-locale.sty",
+      "sha256": "8f1d52028242a30738834d5d3197f7bf7bb9a0d7a07d349c8d229d995e0dd6d8",
+      "name_bindings": 0,
+      "caption_keys": [
+        "preface",
+        "contents",
+        "chapter",
+        "part",
+        "appendix",
+        "appendices",
+        "figure",
+        "table",
+        "proof",
+        "bib",
+        "ref",
+        "index",
+        "listfigure",
+        "listtable",
+        "glossary",
+        "photocredits",
+        "history",
+        "reading",
+        "instigator",
+        "editorialboard",
+        "contributors",
+        "OLP",
+        "OLT",
+        "OLTlink",
+        "license"
+      ],
+      "conjunction_keys": []
+    },
+    {
+      "path": "gu/repo/reader/full-reader.tex",
+      "sha256": "7935ba8a3227c85f8dbe6a4eb38a2967cfa7b762abb7b3c778dfd645898a01ed",
+      "name_bindings": 42,
+      "caption_keys": [],
+      "conjunction_keys": [
+        "crefpairconjunction",
+        "crefmiddleconjunction",
+        "creflastconjunction",
+        "crefrangeconjunction"
+      ]
+    }
+  ],
+  "exact_name_bindings": 42,
+  "caption_fallback_keys": [],
+  "conjunctions": {
+    "crefpairconjunction": " અને ",
+    "crefmiddleconjunction": ", ",
+    "creflastconjunction": " અને ",
+    "crefpairgroupconjunction": " અને ",
+    "crefmiddlegroupconjunction": ", ",
+    "creflastgroupconjunction": " અને ",
+    "crefrangeconjunction": "થી~"
+  },
+  "new_pair_word": null,
+  "derived_forms": {},
+  "structural_reference_decisions": [],
+  "scope": "Names, finite source-derived structural formats and conjunction initialization only; labels, counters, target selection and translated source bytes are unchanged. Complete and standalone native fixtures test the emitted interface."
+}

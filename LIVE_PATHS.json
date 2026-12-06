@@ -1,0 +1,48 @@
+{
+  "schema": "olp-live-paths/1",
+  "language": "gu",
+  "inventory_rows": 7,
+  "audit_rows": 13,
+  "dispositions": {
+    "not-supplied": 5,
+    "live-configuration": 1,
+    "live-script": 1,
+    "archived-driver": 2,
+    "live-manifest": 1,
+    "archived-original-documentation": 1,
+    "live-documentation": 2
+  },
+  "changed_live_files": [
+    "README.en.md",
+    "README.md",
+    "olp-edition.toml",
+    "tools/package_reader_edition.py",
+    "units.jsonl"
+  ],
+  "archived_drivers": [
+    {
+      "old_path": "reader/full-reader.tex",
+      "new_path": "edition/previous-drivers/reader/full-reader.tex",
+      "sha256": "7935ba8a3227c85f8dbe6a4eb38a2967cfa7b762abb7b3c778dfd645898a01ed"
+    },
+    {
+      "old_path": "reader/full-reader-resolved-body.tex",
+      "new_path": "edition/previous-drivers/reader/full-reader-resolved-body.tex",
+      "sha256": "7c94e252bfb6a770b00bd92010edc5ba9f4ee8de0b8fef31076ce07d5fd15e64"
+    }
+  ],
+  "historical_evidence_changed": [],
+  "unresolved_live_content_references": [],
+  "release_urls_policy": "All HTTP(S) URL bytes retained; local active paths are mapped independently",
+  "execution_scope": "Path/hash/source preservation checks only; these records do not claim execution of every legacy packaging tool",
+  "archived_documentation": [
+    {
+      "old_path": "README.md",
+      "path": "edition/README.original.md",
+      "sha256": "af451a6dad83d81740588f6a396a3cdfa3dd4cc61e6a58d6c2c51f4c398d40dd",
+      "bytes": 8028,
+      "exact_original_move": true
+    }
+  ],
+  "readme_migration": "README_MIGRATION.json"
+}

@@ -1,0 +1,291 @@
+{
+  "language": "gu",
+  "bindings": [
+    {
+      "helper": "stageshier",
+      "english": "Stages-are-key",
+      "translation": "તબક્કાઓ પાયારૂપ છે",
+      "macro_body": "\\emph{તબક્કાઓ પાયારૂપ છે}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "5a594d5a1caec8444a0c45a0b4d94c0c00647505e7e00eaa05ee77c8de1b8848",
+        "line": 98,
+        "excerpt": "\\renewcommand{\\stageshier}{\\emph{તબક્કાઓ પાયારૂપ છે}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "6caf161975a9e3ad267436aed5ba96171b0bd6748834094e9a2d9ce8ca78e527",
+        "line": 12,
+        "excerpt": "\\item[] \\stageshier. દરેક ગણ કોઈક તબક્કે રચાય છે.\n",
+        "origin": "gu/content/set-theory/z/story.tex",
+        "origin_sha256": "1ae873564708bac7427b55768d853ffc13b79efd9e7c2ba62adaa45ebba86e05"
+      },
+      "components": {
+        "stage_noun": "તબક્કો",
+        "source_phrase_components": "stage(s); foundational role in the displayed account of set formation",
+        "native_label": "તબક્કાઓ પાયારૂપ છે"
+      },
+      "mapping": "The same \\stageshier control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesord",
+      "english": "Stages-are-ordered",
+      "translation": "તબક્કાઓ ક્રમબદ્ધ છે",
+      "macro_body": "\\emph{તબક્કાઓ ક્રમબદ્ધ છે}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "5a594d5a1caec8444a0c45a0b4d94c0c00647505e7e00eaa05ee77c8de1b8848",
+        "line": 99,
+        "excerpt": "\\renewcommand{\\stagesord}{\\emph{તબક્કાઓ ક્રમબદ્ધ છે}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "6caf161975a9e3ad267436aed5ba96171b0bd6748834094e9a2d9ce8ca78e527",
+        "line": 13,
+        "excerpt": "\\item[] \\stagesord. તબક્કાઓ ક્રમબદ્ધ છે: કેટલાક બીજા તબક્કાઓની\n\\emph{પહેલાં} આવે છે.\\footnote{ખરેખર આપણે અપ્રત્યક્ષ રીતે\nમાનીશું કે તબક્કાઓ \\emph{સુક્રમિત} છે. તેનો અર્થ શું થાય તે\n\\olref[ordinals][]{chap}માં સમજાવ્યું છે. આ એક મહત્ત્વની ધારણા છે.\nહકીકતમાં \\citet{Scott1974}ની ખૂબ ચતુર પદ્ધતિ વાપરીને આ ધારણાને\n\\emph{ટાળી} શકાય અને પછી તેને \\emph{તારવી} શકાય. (આ પ્રથમ તબક્કો\nહોવો જોઈએ એમ શા માટે માનવું તે પણ સમજાવશે.) અહીં તેની વિગતમાં\nજઈ શકતા નથી; વધુ માટે \\citet{ButtonLT1} જુઓ.}\n",
+        "origin": "gu/content/set-theory/z/story.tex",
+        "origin_sha256": "1ae873564708bac7427b55768d853ffc13b79efd9e7c2ba62adaa45ebba86e05"
+      },
+      "components": {
+        "stage_noun": "તબક્કો",
+        "source_phrase_components": "stage(s); ordered, with the displayed before/after relation",
+        "native_label": "તબક્કાઓ ક્રમબદ્ધ છે"
+      },
+      "mapping": "The same \\stagesord control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesacc",
+      "english": "Stages-accumulate",
+      "translation": "તબક્કાઓમાં સંચય થાય છે",
+      "macro_body": "\\emph{તબક્કાઓમાં સંચય થાય છે}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "5a594d5a1caec8444a0c45a0b4d94c0c00647505e7e00eaa05ee77c8de1b8848",
+        "line": 100,
+        "excerpt": "\\renewcommand{\\stagesacc}{\\emph{તબક્કાઓમાં સંચય થાય છે}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "6caf161975a9e3ad267436aed5ba96171b0bd6748834094e9a2d9ce8ca78e527",
+        "line": 21,
+        "excerpt": "\\item[] \\stagesacc. કોઈ પણ તબક્કા $S$ માટે, અને તબક્કા~$S$ની\n\\emph{પહેલાં} રચાયેલા કોઈ પણ ગણો માટે: તબક્કા~$S$ પર એવો ગણ\nરચાય છે જેના સભ્યો બરાબર તે ગણો જ હોય. તબક્કા~$S$ પર બીજું\nકંઈ રચાતું નથી.\n",
+        "origin": "gu/content/set-theory/z/story.tex",
+        "origin_sha256": "1ae873564708bac7427b55768d853ffc13b79efd9e7c2ba62adaa45ebba86e05"
+      },
+      "components": {
+        "stage_noun": "તબક્કો",
+        "source_phrase_components": "stage(s); accumulation of the displayed collections of earlier sets",
+        "native_label": "તબક્કાઓમાં સંચય થાય છે"
+      },
+      "mapping": "The same \\stagesacc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagessucc",
+      "english": "Stages-keep-going",
+      "translation": "તબક્કાઓ આગળ વધતા રહે છે",
+      "macro_body": "\\emph{તબક્કાઓ આગળ વધતા રહે છે}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "5a594d5a1caec8444a0c45a0b4d94c0c00647505e7e00eaa05ee77c8de1b8848",
+        "line": 101,
+        "excerpt": "\\renewcommand{\\stagessucc}{\\emph{તબક્કાઓ આગળ વધતા રહે છે}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/z/pairs.tex",
+        "sha256": "24f9225af2d169fe6821e4424061c2e845809d72cb02b6614f4c0869e4203ff6",
+        "line": 29,
+        "excerpt": "\\item[] \\stagessucc. કોઈ અંતિમ તબક્કો નથી.\n",
+        "origin": "gu/content/set-theory/z/pairs.tex",
+        "origin_sha256": "fb14b4ff7baeb96cfb520d733b902764c16802743b1bbcf9a0dc3256a4a83322"
+      },
+      "components": {
+        "stage_noun": "તબક્કો",
+        "source_phrase_components": "stage(s); continuation, expressed by the source as absence of a last stage",
+        "native_label": "તબક્કાઓ આગળ વધતા રહે છે"
+      },
+      "mapping": "The same \\stagessucc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinf",
+      "english": "Stages-hit-infinity",
+      "translation": "તબક્કાઓ અનંતતા સુધી પહોંચે છે",
+      "macro_body": "\\emph{તબક્કાઓ અનંતતા સુધી પહોંચે છે}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "5a594d5a1caec8444a0c45a0b4d94c0c00647505e7e00eaa05ee77c8de1b8848",
+        "line": 102,
+        "excerpt": "\\renewcommand{\\stagesinf}{\\emph{તબક્કાઓ અનંતતા સુધી પહોંચે છે}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/z/infinity-again.tex",
+        "sha256": "cd8aea54d8792b5150e277a0a944d35cb5025f0cea691cf0b826976841f74c75",
+        "line": 123,
+        "excerpt": "\\item[] \\stagesinf. કોઈ અનંત તબક્કો છે. એટલે કે એવો તબક્કો છે\nજે (ક) પહેલો તબક્કો નથી, અને જેની (ખ) પહેલાં અમુક તબક્કાઓ છે,\nપણ જેને (ગ) તત્કાલ પૂર્વવર્તી તબક્કો નથી.\n",
+        "origin": "gu/content/set-theory/z/infinity-again.tex",
+        "origin_sha256": "b8d8bea37eac44e7e554e64f6711748b4c00164f4c9ce3c80762afa64977d2b7"
+      },
+      "components": {
+        "stage_noun": "તબક્કો",
+        "source_phrase_components": "stage(s); reaching infinity, with the displayed definition of an infinite stage",
+        "native_label": "તબક્કાઓ અનંતતા સુધી પહોંચે છે"
+      },
+      "mapping": "The same \\stagesinf control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "limofsize",
+      "english": "Limitation-of-size",
+      "translation": "કદની મર્યાદા",
+      "macro_body": "\\emph{કદની મર્યાદા}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "5a594d5a1caec8444a0c45a0b4d94c0c00647505e7e00eaa05ee77c8de1b8848",
+        "line": 103,
+        "excerpt": "\\renewcommand{\\limofsize}{\\emph{કદની મર્યાદા}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "82227d4dd90543e04b7de0e92987b8f1dfe03c40e386d789778f48502c531228",
+        "line": 6,
+        "excerpt": "\\olsection{કદની મર્યાદા}",
+        "origin": "gu/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "6f6bfe12b7d17aad9a3455ee61ac2271183324dae36548364fc882fbbe78a225"
+      },
+      "components": {
+        "stage_noun": "તબક્કો",
+        "source_phrase_components": "size; limitation; exact native section heading",
+        "native_label": "કદની મર્યાદા"
+      },
+      "mapping": "The same \\limofsize control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinex",
+      "english": "Stages-are-inexhaustible",
+      "translation": "તબક્કાઓ અખૂટ છે",
+      "macro_body": "\\emph{તબક્કાઓ અખૂટ છે}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "5a594d5a1caec8444a0c45a0b4d94c0c00647505e7e00eaa05ee77c8de1b8848",
+        "line": 104,
+        "excerpt": "\\renewcommand{\\stagesinex}{\\emph{તબક્કાઓ અખૂટ છે}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "1e498bb52eb219c79336e5f0a330b5eec2bea23456a66893157d6309e839516b",
+        "line": 23,
+        "excerpt": "\\item[] \\stagesinex. તબક્કાઓની સંખ્યા નિરપેક્ષ રીતે\n\tઅનંત છે; પદાનુક્રમ શક્ય હોય એટલો ઊંચો છે.\n",
+        "origin": "gu/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "6d449a65bc71bb0ad9803040e0c7b8b657b77cc5680228e5134d739ee65818e2"
+      },
+      "components": {
+        "stage_noun": "તબક્કો",
+        "source_phrase_components": "stage(s); inexhaustibility, retaining the source statement about absolute infinity",
+        "native_label": "તબક્કાઓ અખૂટ છે"
+      },
+      "mapping": "The same \\stagesinex control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagescofin",
+      "english": "Stages-are-super-cofinal",
+      "translation": "તબક્કાઓ સર્વ-સહઅંતિમ છે",
+      "macro_body": "\\emph{તબક્કાઓ સર્વ-સહઅંતિમ છે}",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "5a594d5a1caec8444a0c45a0b4d94c0c00647505e7e00eaa05ee77c8de1b8848",
+        "line": 105,
+        "excerpt": "\\renewcommand{\\stagescofin}{\\emph{તબક્કાઓ સર્વ-સહઅંતિમ છે}}",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "1e498bb52eb219c79336e5f0a330b5eec2bea23456a66893157d6309e839516b",
+        "line": 83,
+        "excerpt": "\\item[] \\stagescofin. જો $A$ ગણ હોય અને દરેક\n\t$x \\in A$ માટે $\\tau(x)$ તબક્કો હોય, તો દરેક\n\t$\\tau(x)$ પછી આવતો એક તબક્કો છે, જ્યાં $x \\in A$.\n",
+        "origin": "gu/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "6d449a65bc71bb0ad9803040e0c7b8b657b77cc5680228e5134d739ee65818e2"
+      },
+      "components": {
+        "stage_noun": "તબક્કો",
+        "source_phrase_components": "stage(s); beyond every family of stages indexed by a set, retaining the exact displayed A/tau(x) statement",
+        "native_label": "તબક્કાઓ સર્વ-સહઅંતિમ છે"
+      },
+      "mapping": "The same \\stagescofin control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "indcase*",
+      "english": "is atomic",
+      "translation": "$#3$ પરમાણુક છે: ",
+      "status": "supplied_native_declaration",
+      "source": {
+        "path": "source/gu/repo/reader/full-reader.tex",
+        "sha256": "7935ba8a3227c85f8dbe6a4eb38a2967cfa7b762abb7b3c778dfd645898a01ed",
+        "line": 144,
+        "excerpt": "\\RenewDocumentCommand{\\indcase}{s t{!} m m +m}{%\n  \\DeclareDocumentMacro\\indfrm{#3}\\DeclareDocumentMacro\\indfrmp{#3}\\DeclareDocumentMacro\\indcomplex{#4}%\n  \\IfBooleanTF{#1}{$#3$ પરમાણુક છે: }{$#3\\ident #4$: }%\n  \\IfBooleanTF{#2}{સ્વાધ્યાય.}{#5}}"
+      },
+      "components": "Exact supplied native branch body; #3 remains the formula argument."
+    },
+    {
+      "helper": "indcase!",
+      "english": "exercise.",
+      "translation": "સ્વાધ્યાય.",
+      "status": "supplied_native_declaration",
+      "source": {
+        "path": "source/gu/repo/reader/full-reader.tex",
+        "sha256": "7935ba8a3227c85f8dbe6a4eb38a2967cfa7b762abb7b3c778dfd645898a01ed",
+        "line": 144,
+        "excerpt": "\\RenewDocumentCommand{\\indcase}{s t{!} m m +m}{%\n  \\DeclareDocumentMacro\\indfrm{#3}\\DeclareDocumentMacro\\indfrmp{#3}\\DeclareDocumentMacro\\indcomplex{#4}%\n  \\IfBooleanTF{#1}{$#3$ પરમાણુક છે: }{$#3\\ident #4$: }%\n  \\IfBooleanTF{#2}{સ્વાધ્યાય.}{#5}}"
+      },
+      "components": "Exact supplied native exercise branch, including punctuation."
+    },
+    {
+      "helper": "equation",
+      "english": "equation",
+      "translation": "સમીકરણ",
+      "forms": {
+        "singular": "સમીકરણ",
+        "plural": "સમીકરણો",
+        "capital_singular": "સમીકરણ",
+        "capital_plural": "સમીકરણો"
+      },
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-reference-ui.sty",
+        "sha256": "4ce1c44e5dac92fa81b06e25e8d302b837ea2e4c67fbc6f080fc23d618c32974",
+        "line": 1,
+        "excerpt": "",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact existing native singular/plural declarations, both reference interfaces.",
+      "mapping": "Only cleveref equation name strings change. Existing equation labels, equation counter values and reference targets retain their exact bytes."
+    }
+  ],
+  "indcase_signature": "s t{!} m m +m",
+  "content_files": 722,
+  "content_hash_mapping_identity": true,
+  "content_manifest_sha256": "a4d761ef521fcdd15d9df356c05e1dd8bf3035c7a757e55be9beae3990ab0845",
+  "scope": "Configuration-only bindings. Native labels are preserved where supplied. Newly authored labels are identified individually and map to the exact same displayed source principle and macro. No assertion about a different theorem or about unexecuted native rendering is made.",
+  "validation": "Pending native fixture execution; this report records construction and exact source evidence."
+}

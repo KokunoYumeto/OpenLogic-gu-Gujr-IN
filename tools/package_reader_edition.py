@@ -3,6 +3,22 @@
 Membership is explicit. Private task state, review ledgers, old editions,
 rendering caches and administrative documents are outside this distribution.
 """
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from pathlib import Path
 from hashlib import sha256
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
@@ -31,13 +47,13 @@ FILES = ['LICENSE.md','README.md','CITATION.cff','SOURCE_PROVENANCE.json',
          'units.jsonl',
          'lang/orthography.json','lang/lint-exceptions.tsv',
          'docs/BUILD_FULL_READER.gu.md','docs/LICENSE_NOTES.md',
-         'docs/EDITION_HISTORY.gu.md','reader/full-reader.tex',
-         'reader/full-reader-resolved-body.tex','reader/full-reader-config.sty',
+         'docs/EDITION_HISTORY.gu.md','edition/previous-drivers/reader/full-reader.tex',
+         'edition/previous-drivers/reader/full-reader-resolved-body.tex','reader/full-reader-config.sty',
          'reader/gu-reader-layout.tex','reader/full-reader.bbl',
          'reader/full-source-index.html','upstream/LICENSE.md','upstream/README.md',
          'upstream/open-logic-config.sty','upstream/open-logic-envs.sty',
          'upstream/open-logic-locale.sty','upstream/open-logic-complete-config.sty']
-DIRECTORIES = ['gu/content','upstream/content','upstream/sty','upstream/include','upstream/bib',
+DIRECTORIES = ['content','upstream/content','upstream/sty','upstream/include','upstream/bib',
                'upstream/assets/diagrams','upstream/assets/photos','fonts',
                'reader/assets','reader/figures/native','reader/fonts/exact-operators',
                'provenance/canon','docs/sync-20261130']
@@ -73,7 +89,7 @@ def members():
         for path in sorted((ROOT/name).rglob('*')):
             if path.is_file() and not any(part in ('.git','__pycache__') for part in path.parts) and path.suffix.lower() not in GENERATED_SUFFIXES:
                 add(path)
-    assert sum(name.startswith('gu/content/') and name.endswith('.tex') for name in result)==722
+    assert sum(name.startswith('content/') and name.endswith('.tex') for name in result)==722
     assert sum(name.startswith('upstream/content/') and name.endswith('.tex') for name in result)==722
     return result
 
@@ -84,8 +100,8 @@ def main():
     assert len(provenance['units'])==722
     for row in provenance['units']:
         assert digest(ROOT/'upstream'/row['path'])==row['english_sha256'],row['id']
-        assert digest(ROOT/'gu'/row['path'])==row['gujarati_sha256'],row['id']
-    reader=ROOT/'reader/full-reader.tex';body=ROOT/'reader/full-reader-resolved-body.tex'
+        assert digest(_olp_live_path(ROOT, row['path']))==row['gujarati_sha256'],row['id']
+    reader=ROOT/'edition/previous-drivers/reader/full-reader.tex';body=ROOT/'edition/previous-drivers/reader/full-reader-resolved-body.tex'
     assert body.read_bytes() in reader.read_bytes(), 'The cumulative reader must contain the exact resolved body.'
     build=load(BUILD/'FULL_READER_BUILD.json')
     assert build['input']['sha256']==digest(reader)
@@ -126,7 +142,7 @@ def main():
     for number,uid in enumerate(primary,10):
         name=f'{number:02d}-OpenLogic-gu-Gujr-IN-{uid}-Part-Text.tex'
         part=text[begins[uid]:ends[uid]].rstrip()+'\n'
-        prefix='% ભાગનો સંપાદનીય પાઠ. સંપૂર્ણ પ્રોજેક્ટની શૈલી અને સંદર્ભ સાથે વાપરો; મુખ્ય દસ્તાવેજ reader/full-reader.tex છે.\n\n'
+        prefix='% ભાગનો સંપાદનીય પાઠ. સંપૂર્ણ પ્રોજેક્ટની શૈલી અને સંદર્ભ સાથે વાપરો; મુખ્ય દસ્તાવેજ edition/previous-drivers/reader/full-reader.tex છે.\n\n'
         (OUT/name).write_text(prefix+part,encoding='utf-8',newline='\n');parts.append(name)
     selected=members()
     for name in [NAMES[1],NAMES[4]]+parts:
@@ -155,7 +171,7 @@ def main():
         assert set(archive.namelist())==set(selected)|{'SOURCE_INVENTORY.json'}
         for row in inventory['files']:
             data=archive.read(row['path']);assert len(data)==row['bytes'] and sha256(data).hexdigest()==row['sha256']
-        assert archive.read('reader/full-reader.tex')==(OUT/NAMES[1]).read_bytes()
+        assert archive.read('edition/previous-drivers/reader/full-reader.tex')==(OUT/NAMES[1]).read_bytes()
     names=NAMES+parts
     (OUT/'99-SHA256SUMS-Full.txt').write_text(''.join(digest(OUT/name)+'  '+name+'\n' for name in names),encoding='utf-8',newline='\n')
     names=names+['99-SHA256SUMS-Full.txt']

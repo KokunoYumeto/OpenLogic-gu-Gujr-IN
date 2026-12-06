@@ -1,0 +1,71 @@
+{
+  "schema": "olp-bounded-reference-repairs/1",
+  "language": "gu",
+  "files": [
+    {
+      "path": "content/proof-theory/propositions-as-types/propositions-as-types.tex",
+      "origin": "gu/content/proof-theory/propositions-as-types/propositions-as-types.tex",
+      "attached_sha256": "a6a35498eb9f03ac8f0cc979906efb9ed8a832660249f8e01985664a48bbaf97",
+      "sha256_before": "a6a35498eb9f03ac8f0cc979906efb9ed8a832660249f8e01985664a48bbaf97",
+      "sha256_after": "17069e8a72a588fa15c8e74c3e1ade21545eaadd20ed4224e9d69b482255cb30",
+      "edits": [
+        {
+          "old": "\\olref[pt]{sec}",
+          "new": "\\olref[int][pty][pt]{sec}",
+          "occurrences": 1,
+          "source_lines": [
+            22
+          ],
+          "reason": "Fully qualify the imported section named in the chapter annotation",
+          "statement_correspondence": "The annotation names the proofs-to-terms section, the same chapter imports that exact source basename, and its explicit olfileid declares int/pty/pt. The current complete AUX recorded the short citation under udf/udf/pt. Only the two namespace arguments change.",
+          "witnesses": [
+            "pt"
+          ]
+        },
+        {
+          "old": "\\olref[red]{sec}",
+          "new": "\\olref[int][pty][red]{sec}",
+          "occurrences": 1,
+          "source_lines": [
+            22
+          ],
+          "reason": "Fully qualify the imported section named in the chapter annotation",
+          "statement_correspondence": "The annotation names the reduction section, the same chapter imports that exact source basename, and its explicit olfileid declares int/pty/red. The current complete AUX recorded the short citation under udf/udf/red. Only the two namespace arguments change.",
+          "witnesses": [
+            "red"
+          ]
+        }
+      ]
+    }
+  ],
+  "witnesses": {
+    "pt": {
+      "path": "content/proof-theory/propositions-as-types/proofs-to-terms.tex",
+      "sha256": "d2aef85624dcaafb95dde46ae15cb103ed6009a33a991ea577d393e17aafe9bd",
+      "origin": "gu/content/proof-theory/propositions-as-types/proofs-to-terms.tex",
+      "exact_spans": [
+        {
+          "literal": "\\olfileid[gu]{int}{pty}{pt}"
+        },
+        {
+          "import_in_citing_chapter": "\\olimport{proofs-to-terms}"
+        }
+      ]
+    },
+    "red": {
+      "path": "content/proof-theory/propositions-as-types/reduction.tex",
+      "sha256": "5a2fa0835632e64f7a670a63b35e315b8c2d9d6f42b246a7cd83c190590a77fd",
+      "origin": "gu/content/proof-theory/propositions-as-types/reduction.tex",
+      "exact_spans": [
+        {
+          "literal": "\\olfileid[gu]{int}{pty}{red}"
+        },
+        {
+          "import_in_citing_chapter": "\\olimport{reduction}"
+        }
+      ]
+    }
+  },
+  "exact_source_spans_changed": 2,
+  "scope": "Exact chapter-import/section-label correspondence; native full-reader rerun required."
+}

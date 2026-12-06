@@ -1,0 +1,18 @@
+% Native helper names; new adapter code MIT. Existing native words retain their source licence.
+\providecommand*\OLPNativeHelperNames{}
+\renewcommand*\OLPNativeHelperNames{%
+\renewcommand*\stageshier{\emph{તબક્કાઓ પાયારૂપ છે}}%
+\renewcommand*\stagesord{\emph{તબક્કાઓ ક્રમબદ્ધ છે}}%
+\renewcommand*\stagesacc{\emph{તબક્કાઓમાં સંચય થાય છે}}%
+\renewcommand*\stagessucc{\emph{તબક્કાઓ આગળ વધતા રહે છે}}%
+\renewcommand*\stagesinf{\emph{તબક્કાઓ અનંતતા સુધી પહોંચે છે}}%
+\renewcommand*\limofsize{\emph{કદની મર્યાદા}}%
+\renewcommand*\stagesinex{\emph{તબક્કાઓ અખૂટ છે}}%
+\renewcommand*\stagescofin{\emph{તબક્કાઓ સર્વ-સહઅંતિમ છે}}%
+}
+\RenewDocumentCommand{\indcase}{s t{!} m m +m}{%
+  \DeclareDocumentMacro\indfrm{#3}\DeclareDocumentMacro\indfrmp{#3}\DeclareDocumentMacro\indcomplex{#4}%
+  \IfBooleanTF{#1}{$#3$ પરમાણુક છે: }{$#3\ident #4$: }%
+  \IfBooleanTF{#2}{સ્વાધ્યાય.}{#5}}
+\AddToHook{begindocument/end}[olp-native-helper-names]{\OLPNativeHelperNames}
+\expandafter\addto\csname extrasgujarati\endcsname{\OLPNativeHelperNames}

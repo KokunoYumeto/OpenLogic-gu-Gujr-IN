@@ -1,0 +1,18 @@
+{
+  "schema": "finite-babel-failures/1",
+  "language": "gu",
+  "changes": [
+    {
+      "path": "open-logic-debug-margin-flow.sty",
+      "before_sha256": "0c6ecc1f25bae3848ecc6779f52b971269146507bd7b0e0993ec5c98c9831bb3",
+      "after_sha256": "516a7c5fadcfcc9d4d07f72471c0121542e41a4bc139b559e4b41ebc6267e92a",
+      "before_fragment": "\\bbl@bodydir\\z@\\bbl@pardir\\z@\\bbl@textdir\\z@",
+      "after_fragment": "\\ifdefined\\directlua\n  \\@ifundefined{bbl@attr@dir}{}{\\bbl@bodydir\\z@\\bbl@pardir\\z@\\bbl@textdir\\z@}%\n \\else\n  \\bbl@bodydir\\z@\\bbl@pardir\\z@\\bbl@textdir\\z@\n \\fi",
+      "inverse_exact": true,
+      "native_scope": "The original Gujarati basics/debug execution fails at the first margin label with undefined bbl@attr@dir. The guarded one-page section succeeds and is text-dictionary/pixel identical to the explicitly disclosed omission-only reference."
+    }
+  ],
+  "native_comparison_sha256": "4fdd13bbb3a0163e3ace14be340c329078f76e9ad689c5cb118ad73776bf411f",
+  "native_comparison": "build/reports/v7-native-failures/successful-controls.json",
+  "limits": "The single-pass matched diagnostic chapters retain their recorded unresolved references. They establish the stated failure repair and exact successful-control rendering; they do not substitute for the final full-reader/standalone reference gates."
+}
