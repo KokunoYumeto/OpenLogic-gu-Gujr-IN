@@ -1,0 +1,76 @@
+% Screen and print typesetting for the narrow book measure.
+\newcommand*{\slcIfUnit}[2]{%
+ \ifcsdef{theolpart}{%
+  \edef\slcThisUnit{\theolpart/\theolchapter/\theolsection}%
+  \ifdefstring{\slcThisUnit}{#1}{#2}{}%
+ }{}}
+\newcommand*{\slcDisplaySpace}{%
+ \medmuskip=2mu plus 1mu minus 1mu\relax
+ \thickmuskip=3mu plus 1mu minus 1mu\relax
+ \thinmuskip=2mu\relax}
+\AtBeginEnvironment{defish}{%
+ \slcIfUnit{fol/seq/prl}{\mdfsetup{nobreak=true}}%
+ \slcIfUnit{fol/seq/qrl}{\mdfsetup{nobreak=true}}%
+ \slcIfUnit{fol/ntd/prl}{\mdfsetup{nobreak=true}}%
+ \slcIfUnit{fol/ntd/qrl}{\mdfsetup{nobreak=true}}}
+\AtBeginEnvironment{defn}{%
+ \slcIfUnit{sfr/siz/enm}{\mdfsetup{nobreak=true}}%
+ \slcIfUnit{fol/seq/ide}{\mdfsetup{nobreak=true}}}
+\AtBeginEnvironment{prop}{%
+ \slcIfUnit{fol/ntd/ppr}{\mdfsetup{nobreak=true}}%
+ \slcIfUnit{fol/com/ide}{\mdfsetup{nobreak=true}}}
+\AtBeginEnvironment{figure}{%
+ \slcIfUnit{tur/mac/cmb}{\tikzset{every picture/.append style={scale=.978,transform shape}}}}
+\makeatletter
+\newcommand*{\slcPairingSmall}[1]{%
+ \small\setlength{\arraycolsep}{3.25pt}\slcStartDisplay}
+\newcommand*{\slcOpenDisplay}{%
+ \begingroup
+ \def\slcNextDisplay{\slcStartDisplay}%
+ \slcIfUnit{sfr/siz/pai-alt}{%
+   \def\slcNextDisplay{\@ifnextchar\small{\slcPairingSmall}{\slcStartDisplay}}}%
+ 
+ \slcIfUnit{tur/mac/cmb}{\small}%
+ \slcNextDisplay}
+\AtBeginDocument{%
+ \NewCommandCopy{\slcStartDisplay}{\[}%
+ \NewCommandCopy{\slcCloseDisplay}{\]}%
+ \protected\def\[{\slcOpenDisplay}%
+ \protected\def\]{\slcCloseDisplay\endgroup}%
+ \everydisplay\expandafter{\the\everydisplay\slcIfUnit{tur/mac/cmb}{\slcDisplaySpace}}}
+\makeatother
+
+\AddToHook{begindocument/end}{%
+ \pdfinfo{/Author (Richard Zach, Open Logic Project)}}
+
+\AtBeginEnvironment{prop}{%
+ \slcIfUnit{sfr/set/pai}{\mdfsetup{nobreak=true}}%
+ \slcIfUnit{fol/mat/siz}{\mdfsetup{nobreak=true}}%
+ \slcIfUnit{fol/com/cpd}{\mdfsetup{nobreak=true}}}
+\AtBeginEnvironment{cor}{\slcIfUnit{fol/syn/ext}{\mdfsetup{nobreak=true}}}
+\AtBeginEnvironment{defn}{\slcIfUnit{fol/com/ide}{\mdfsetup{nobreak=true}}}
+\AtBeginEnvironment{defn}{\slcIfUnit{tur/mac/dis}{\mdfsetup{nobreak=true}}}
+\AtBeginEnvironment{prop}{\slcIfUnit{tur/mac/cmb}{\mdfsetup{nobreak=true}}}
+\AtBeginEnvironment{defn}{%
+  \slcIfUnit{sfr/fun/rel}{\mdfsetup{nobreak=true}}%
+  \slcIfUnit{tur/mac/tur}{\mdfsetup{nobreak=true}}%
+  \slcIfUnit{mth/ind/idf}{\mdfsetup{nobreak=true}}%
+}
+% Keep bibliography entries and the active areas of long URLs together.
+\AddToHook{env/thebibliography/begin}{\interlinepenalty=10000\relax}
+
+% Leave room for the first inference below a heading.
+\AtBeginDocument{%
+  \pretocmd{\subsection}{%
+    \slcIfUnit{fol/seq/prl}{\Needspace{10\baselineskip}}%
+    \slcIfUnit{fol/seq/srl}{\Needspace{6\baselineskip}}%
+    \slcIfUnit{fol/ntd/prl}{\Needspace{10\baselineskip}}%
+  }{}{\PackageError{slc}{Could not set the space for rule headings}{}}%
+  \pretocmd{\section}{%
+    \slcIfUnit{fol/ntd/sid}{\Needspace{7\baselineskip}}%
+    \ifnum\value{chapter}=10\relax\Needspace{8\baselineskip}\fi%
+  }{}{\PackageError{slc}{Could not set the space for theorem headings}{}}}
+\AtBeginEnvironment{defn}{%
+  \slcIfUnit{tur/und/hal}{\mdfsetup{nobreak=true}}%
+  \slcIfUnit{fol/seq/sou}{\mdfsetup{nobreak=true}}%
+  \slcIfUnit{fol/seq/der}{\mdfsetup{nobreak=true}}}

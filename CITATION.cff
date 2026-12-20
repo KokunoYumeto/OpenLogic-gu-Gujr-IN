@@ -1,15 +1,37 @@
 cff-version: 1.2.0
-message: "Cite the Open Logic Project as the original author; identify the Gujarati AI-translated edition separately."
-title: "ઓપન લોજિક — ગુજરાતી"
-type: book
+message: "Cite Richard Zach and the Open Logic Project contributors. Identify the Gujarati edition when quoting the translation."
+title: "ગણો, તર્ક, સંગણન. અધિતર્કનો મુક્ત પરિચય"
 authors:
+  - family-names: "Zach"
+    given-names: "Richard"
   - name: "Open Logic Project"
-url: "https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN"
-repository-code: "https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN"
-abstract: "Gujarati AI-translated edition of the Open Logic Project text, source revision 1e960beff9ed7835bf3e3f1335e21af3439cd107. AI translation and editorial notes produced using OpenAI Codex GPT-5.6 Sol, GPT-6 Sol and GPT-6.1 Sol, Ultra effort. Text: CC BY 4.0; separate image and font terms apply."
+url: "https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/tree/textbooks/slc-a699128f"
+preferred-citation:
+  type: book
+  title: "ગણો, તર્ક, સંગણન. અધિતર્કનો મુક્ત પરિચય"
+  authors:
+    - family-names: "Zach"
+      given-names: "Richard"
+    - name: "Open Logic Project"
+  year: 2026
+  url: "https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/tree/textbooks/slc-a699128f"
+  languages:
+    - gu
+abstract: >-
+  Gujarati edition of Sets, Logic, Computation by Richard Zach and the Open
+  Logic Project contributors. The chapter on logics beyond first-order logic
+  draws on notes by Jeremy Avigad. AI translation and typesetting by OpenAI
+  Codex with integration and mathematical editing by Claude Opus 5.5.
+  The source guide credits the translators, editors, illustrators and tools.
 references:
+  - type: book
+    title: "Sets, Logic, Computation"
+    authors:
+      - family-names: "Zach"
+        given-names: "Richard"
+    url: "https://github.com/rzach/sets-logic-computation/tree/6178f32f61645f3b62ef621b4c5a88f8e67778ad"
   - type: book
     title: "The Open Logic Text"
     authors:
       - name: "Open Logic Project"
-    url: "https://github.com/OpenLogicProject/OpenLogic/tree/1e960beff9ed7835bf3e3f1335e21af3439cd107"
+    url: "https://github.com/OpenLogicProject/OpenLogic/tree/a699128f273f258ed289b7219c29db3a037c4877"

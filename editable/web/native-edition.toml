@@ -1,0 +1,37 @@
+locale = "gu"
+language_tag = "gu-Gujr-IN"
+script = "Gujr"
+babel = "gujarati"
+engine = "lualatex"
+repository = "https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN"
+schema_version = 1
+products = ["slc-screen-pdf", "slc-print-pdf", "slc-print-cover-pdf"]
+edition_commit = "146346f9c0f2c6b34c598c01749ffcfb71466b40"
+book_commit = "72fb22459e0126e722d4c4b2a93382af42fd4a2b"
+
+[paths]
+course = "source/locale/gu/textbooks/sets-logic-computation"
+content = "source/locale/gu/content"
+
+[pins.olp]
+repository = "https://github.com/OpenLogicProject/OpenLogic"
+commit = "a699128f273f258ed289b7219c29db3a037c4877"
+
+[pins.photos]
+repository = "https://github.com/OpenLogicProject/photos"
+commit = "81c1990df896568410b452fea68b81cbb6ce46fa"
+
+[pins.portraits]
+repository = "https://github.com/OpenLogicProject/portraits"
+commit = "1a92d54a0bf964d35b5300f45f1830749c462544"
+
+[pins.slc]
+repository = "https://github.com/rzach/sets-logic-computation"
+commit = "6178f32f61645f3b62ef621b4c5a88f8e67778ad"
+
+[public]
+title = "ગણો, તર્ક, સંગણન"
+description = "અધિતર્કનો મુક્ત પરિચય. Richard Zachના પુસ્તકની ગુજરાતી આવૃત્તિ."
+limitations = ["ગુજરાતી AI-અનુવાદની સ્વતંત્ર માનવીય સમીક્ષા થઈ નથી."]
+attribution = "મૂળ પાઠ Richard Zach અને Open Logic Projectના સહયોગીઓનો છે. પ્રથમ-ક્રમ તર્કશાસ્ત્રથી આગળનું પ્રકરણ Jeremy Avigadની નોંધો પર આધારિત છે. ગુજરાતી AI-અનુવાદ અને AI-નિર્મિત નોંધો OpenAI Codex (GPT-5.6 Sol, GPT-6 Sol અને GPT-6.1 Sol, Ultra effort) વડે તૈયાર થયાં છે. પુસ્તકનો અનુવાદ અને ગોઠવણી GPT-6.1 Sol (Ultra effort) વડે અને સંકેતોનું સંપાદન, આકૃતિઓનાં વર્ણનો અને સૂત્રોનાં વાચનો GPT-6 Astra (Ultra) વડે થયાં છે. અંગ્રેજી પાઠ સાથે સંકલન અને અક્ષરાંકન માટે GPT-6.0 Astra અને GPT-6 Astra (OpenAI, ChatGPT Pro) અને સંકલન તથા ગણિતીય સુધારા માટે Claude Opus 5.5 (Anthropic, effort max) વપરાયાં છે. આ આવૃત્તિમાં વધારાનો અનુવાદ, સંપાદન, વધારાનાં સૂત્રવાચનો, સંપાદકીય પરિશિષ્ટ અને પૃષ્ઠોની ગોઠવણી OpenAI Codex (GPT-6.3 Astra, reasoning effort max) વડે તૈયાર થયાં છે."
+license = "મૂળ પાઠ અને ગુજરાતી અનુવાદ CC BY 4.0 હેઠળ છે. Matthew Leadbeaterનાં ચિત્રો CC BY-NC 4.0 હેઠળ છે. ફોટોગ્રાફના પરવાના અને શ્રેય અલગ આપેલા છે."

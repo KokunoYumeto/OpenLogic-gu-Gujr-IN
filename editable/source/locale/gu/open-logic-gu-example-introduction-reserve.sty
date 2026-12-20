@@ -1,0 +1,22 @@
+% Keep the two actually observed Gujarati example introductions with their trees.
+% New code: MIT. Every original section argument and example body passes intact.
+\AddToHook{begindocument/end}{%
+ \NewCommandCopy\OLPGuOriginalSection\olsection
+ \RenewDocumentCommand\olsection{o m}{%
+  \ifboolexpr{test {\ifdefstring{\theolpart}{nml}} and
+   test {\ifdefstring{\theolchapter}{tab}} and
+   test {\ifdefstring{\theolsection}{prk}}}{%
+   \typeout{OLP-GU-EXAMPLE-INTRO nml:tab:prk reserve=24baselines}%
+   \Needspace{24\baselineskip}%
+  }{}%
+  \IfNoValueTF{#1}{\OLPGuOriginalSection{#2}}{\OLPGuOriginalSection[#1]{#2}}%
+ }%
+}
+\AddToHook{env/ex/before}{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{nml}} and
+  test {\ifdefstring{\theolchapter}{tab}} and
+  test {\ifdefstring{\theolsection}{mru}}}{%
+  \typeout{OLP-GU-EXAMPLE-INTRO nml:tab:mru example reserve=20baselines}%
+  \Needspace{20\baselineskip}%
+ }{}%
+}

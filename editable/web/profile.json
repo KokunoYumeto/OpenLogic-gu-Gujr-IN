@@ -1,0 +1,172 @@
+{
+  "babel": "gujarati",
+  "bibliography_source": "bib/open-logic.bib",
+  "bibliography_style": "bib/natbib-oup.bst",
+  "book": "sets-logic-computation",
+  "diagram_attribution": "આકૃતિઓનાં ગુજરાતી વર્ણનો પુસ્તકનાં મૂળ ચિત્રો અને ગુજરાતી આવૃત્તિના આધારે OpenAI Codex, GPT-6 Astra (Ultra) વડે તૈયાર કર્યાં છે.",
+  "diagram_description_witnesses": [
+    "gu-diagrams"
+  ],
+  "entry": "slc.tex",
+  "epubcheck": {
+    "path": "epubcheck.jar",
+    "sha256": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65"
+  },
+  "figure_exports": [
+    {
+      "directory": "figures-1",
+      "receipt_sha256": "1eafed9501e40ac255503b1be9c59d61ac991e9c5fcd97d418c8f33426e58e3f"
+    }
+  ],
+  "frontmatter": {
+    "asset_version": "screen",
+    "cover_text": "locale/gu/textbooks/sets-logic-computation/include/cover-text.tex",
+    "decorative_raster_hashes": [
+      "fa571a4b9cbbe5e9926dd4f1da82a1f0d4a23567ce9c47ad805403dc7836762e",
+      "c4eb7e2c8d974c8f8b08532c09072c2c86f0dd35c5c72d4a97cb86f2290b94b6",
+      "9044863e5efe19abacd8097e9dfb3266d45797626945082333acb65897ea0b6c",
+      "637f3df3470a275313c22123ccaf96bb033cc2c041644ab30221ee7188a6df6d",
+      "03e7a5be0b89e68dc6cd5abe3002db857af8fff4eca727c9d8749a50df32209e"
+    ],
+    "driver": "locale/gu/textbooks/sets-logic-computation/slc-screen.tex",
+    "metadata": "locale/gu/textbooks/sets-logic-computation/slc-metadata.tex"
+  },
+  "glossary": {
+    "definition_source": "locale/gu/textbooks/sets-logic-computation/olpkit-before-olp.tex",
+    "source": "locale/gu/textbooks/sets-logic-computation/include/glossary.tex"
+  },
+  "locale": "gu",
+  "locale_source": "locale/gu/textbooks/sets-logic-computation/locale/open-logic-locale.sty",
+  "modern_xparse": true,
+  "modified": "2026-12-20T11:56:00Z",
+  "notation_configuration": [
+    "open-logic-config.sty",
+    "locale/gu/open-logic-config.sty",
+    "locale/gu/textbooks/sets-logic-computation/slc-config.sty"
+  ],
+  "packages": {
+    "glossaries.sty": {
+      "sha256": "abb78fea8c63b8946a2e1cf10cb92311d6a1976876c714f112d424babfc53ee7"
+    },
+    "nameref.sty": {
+      "sha256": "567afe6847e20afcd0cbc5898274b815055cf96db3bee2fc74b97b310d17f602"
+    },
+    "natbib.sty": {
+      "sha256": "6f2454e1b60fea87d4466fb68780afbf73b53bc53adf58512547425ddcef6733"
+    }
+  },
+  "photo_credit_directory": "locale/gu/textbooks/sets-logic-computation/locale/photocredits",
+  "projection_configuration": [
+    "open-logic-config.sty",
+    "locale/gu/open-logic-config.sty",
+    "locale/gu/textbooks/sets-logic-computation/slc-config.sty",
+    "sty/open-logic-book-envs.sty",
+    "locale/gu/textbooks/sets-logic-computation/slc-envs.sty",
+    "sty/open-logic.sty"
+  ],
+  "prose_definition_source": "locale/gu/textbooks/sets-logic-computation/olpkit-after-olp.tex",
+  "released_package_declarations": {
+    "glossaries.sty": {
+      "declaration_sha256": [
+        "12c54042f1f25eab215643005588d63ba9fb9f01b2dc158f69958f25be164c18"
+      ],
+      "source_sha256": "abb78fea8c63b8946a2e1cf10cb92311d6a1976876c714f112d424babfc53ee7"
+    },
+    "nameref.sty": {
+      "declaration_sha256": [
+        "bf8d0542dff4abb23f5d9ac641293ed1c09d57410c859e3f79636eaa79d669b9"
+      ],
+      "source_sha256": "567afe6847e20afcd0cbc5898274b815055cf96db3bee2fc74b97b310d17f602"
+    },
+    "natbib.sty": {
+      "declaration_sha256": [
+        "87c3d446d9505b35ed85a6ed424db5376e022a46a29946925e6515e7df1ab296",
+        "c3daceab5d924715495ac73ff1352bd62c67088b38b7b187590e9578b5513cf5",
+        "1a37ab94fda5e71014defe73640d00161ed01ce7c9e8aa897e33ea6aad2105f5",
+        "3c0e2a51fd73a5df2e76ae95e3d188a646adaa57e48cdd7237c2279c6212faff",
+        "cbffdae3abfebed4ea22ef27b92146c5b7dab80f237094a68c600450cdfe1d15",
+        "77014a0891ab9c05e8fbed2e47f8c5a9c47701ddb6bdfe4803567b48e9c39cca"
+      ],
+      "source_sha256": "6f2454e1b60fea87d4466fb68780afbf73b53bc53adf58512547425ddcef6733"
+    }
+  },
+  "released_unit_sources": {},
+  "token_base_source": "locale/gu/open-logic-config.sty",
+  "web_fonts": {
+    "faces": [
+      {
+        "source": "fonts/NotoSansGujarati-Regular.ttf",
+        "weight": 400
+      },
+      {
+        "source": "fonts/NotoSansGujarati-Bold.ttf",
+        "weight": 700
+      }
+    ],
+    "family": "Noto Sans Gujarati",
+    "licence_source": "fonts/OFL.txt",
+    "script": "Gujr"
+  },
+  "witnesses": {
+    "aux": {
+      "path": "native-aux.aux",
+      "sha256": "be7bf291a67f9f776a52a4d16d18385a649906e8d2586d911da7ef626960a4ca"
+    },
+    "bbl": {
+      "path": "native-bbl.bbl",
+      "sha256": "b0031264b5ce811120df5f67358b7c2a1940a26eea96d0cff3f3b0edeabb7cba"
+    },
+    "credits_policy": {
+      "path": "course-credits.json",
+      "sha256": "14235032ac61c3201f6be24e161377fe53866e22f39e50861a570d3bf3c29b8f"
+    },
+    "css": {
+      "path": "native-css.css",
+      "sha256": "f2356e7cb24919f0c029e2404efd0a72d76683878189512ef70850f4233c8408"
+    },
+    "display_settings": {
+      "path": "display_settings.json",
+      "sha256": "608005898f73504a0832b2120e4f71e872763b5c600032f12834fad915a98aca"
+    },
+    "edition": {
+      "path": "native-edition.toml",
+      "sha256": "b8a13c819dc26dc1d231e07b2b46156916e35a4e0756af6d7f40b305493dc3b8"
+    },
+    "fls": {
+      "path": "photo-inputs.fls",
+      "sha256": "f622f74c2a6d3557db032fc903ff67a843abe81c8afe8407aeaaa8e88e0ea257"
+    },
+    "gls": {
+      "path": "native-gls.gls",
+      "sha256": "1446b18d12e331fc12da4da45babb1f1fdf9982082f7a4c72ac52029f215ce83"
+    },
+    "gu-diagrams": {
+      "path": "gu-diagrams.json",
+      "sha256": "4fb4f2e69ebcb4fbcf469b8790d190ef081557fc90e9dd906af273d188bc450c"
+    },
+    "names": {
+      "path": "names.json",
+      "sha256": "aad1f9d8dd61b8afc6317cdbb73332c0734b5a47d0d41931822960488680a5ec"
+    },
+    "pcr": {
+      "path": "native-pcr.pcr",
+      "sha256": "9e03ad26b9add40c6bca6395e155f31950a2f107c8659d0269d92e809187a2d1"
+    },
+    "pdf": {
+      "path": "native-pdf.pdf",
+      "sha256": "79dae3ea443f049cff7ac3e89a992722abb753446d2944e6429c20dc78e28429"
+    },
+    "script": {
+      "path": "native-script.toml",
+      "sha256": "120c068e8958675aa82b2f9034e26b4ed8a75a75e830524a81ee1335a66e5f54"
+    },
+    "thm": {
+      "path": "native-thm.thm",
+      "sha256": "0e0b025291d50ce82cb90ae78bde314483988ed16c9bedba36af83516f849205"
+    },
+    "toc": {
+      "path": "native-toc.toc",
+      "sha256": "62a3e52b7e47b689583122503df8a8dc17864fb643463f920c3110d100babce3"
+    }
+  }
+}

@@ -1,0 +1,179 @@
+% Part: first-order-logic
+% Chapter: completeness
+% Section: compactness-direct
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olfileid[gu]{fol}{com}{cpd}}
+      {\olfileid[gu]{pl}{com}{cpd}}
+
+\olsection{સઘનતા પ્રમેયની સીધી સાબિતી}
+
+પૂર્ણતા પ્રમેયનો આશરો લીધા વિના, તેની સાબિતીમાંના વિચારો વાપરીને
+સઘનતા પ્રમેય સીધો સાબિત કરી શકાય છે. પૂર્ણતા પ્રમેયની સાબિતીમાં આપણે
+!!{sentence}sના સુસંગત ગણ~$\Gamma$થી શરૂ કરીને તેને !!{sentence}sના
+સુસંગત\iftag{FOL}{, સંતૃપ્ત}{} અને !!{complete} ગણ~$\Gamma^*$ સુધી
+વિસ્તાર્યો હતો. પછી~$\Gamma^*$માંથી રચેલા
+\iftag{FOL}{પદ-નિદર્શ~$\Struct{M(\Gamma^*)}$}{!!{valuation}
+~$\pAssign{v(\Gamma^*)}$}માં~$\Gamma$નાં બધાં !!{sentence}s સાચાં છે
+તેમ બતાવ્યું હતું; એટલે~$\Gamma$ સંતોષ્ય હતો.
+
+વાક્યોનો સાન્ત રીતે સંતોષ્ય ગણ સંતોષ્ય છે તેમ બતાવવા આ જ રીત વાપરી
+શકાય છે. સત્યતા સહાયક પ્રમેય સુધી લઈ જતાં પરિણામોનાં એવાં અનુરૂપ
+સ્વરૂપો જ સાબિત કરવાં પડશે જેમાં ``સુસંગત''ને બદલે ``સાન્ત રીતે
+સંતોષ્ય'' મૂકીએ.
+
+\begin{prop}
+\ollabel{prop:fsat-ccs}
+ધારો કે~$\Gamma$ !!{complete} અને સાન્ત રીતે સંતોષ્ય છે. ત્યારે:
+\begin{enumerate}
+\tagitem{prvAnd}{$(!A \land !B) \in \Gamma$ જો અને માત્ર જો
+  $!A \in \Gamma$ અને $!B \in \Gamma$ બંને.}{}
+
+\tagitem{prvOr}{$(!A \lor !B) \in \Gamma$ જો અને માત્ર જો કાં તો
+  $!A \in \Gamma$ અથવા $!B \in \Gamma$.}{}
+
+\tagitem{prvIf}{$(!A \lif !B) \in \Gamma$ જો અને માત્ર જો કાં તો
+  $!A \notin \Gamma$ અથવા $!B \in \Gamma$.}{}
+\end{enumerate}
+\end{prop}
+
+\tagprob{FOL}
+\begin{prob}
+~$\Proves$ વાપર્યા વિના \olref[fol][com][cpd]{prop:fsat-ccs}
+સાબિત કરો.
+\end{prob}
+\tagendprob
+
+\tagprob{notFOL}
+\begin{prob}
+~$\Proves$ વાપર્યા વિના \olref[pl][com][cpd]{prop:fsat-ccs}
+સાબિત કરો.
+\end{prob}
+\tagendprob
+
+\iftag{FOL}{%
+\begin{lem}
+\ollabel{lem:fsat-henkin} દરેક સાન્ત રીતે સંતોષ્ય ગણ~$\Gamma$ને
+સંતૃપ્ત અને સાન્ત રીતે સંતોષ્ય ગણ~$\Gamma'$ સુધી વિસ્તારી શકાય છે.
+\end{lem}
+}{}
+
+\tagprob{FOL}
+\begin{prob}
+\olref[fol][com][cpd]{lem:fsat-henkin} સાબિત કરો. (સંકેત: નિર્ણાયક
+પગલું !!{derivation}s અથવા સુસંગતતાનો જરાય આશરો લીધા વિના એ બતાવવાનું
+છે કે જો~$\Gamma_n$ સાન્ત રીતે સંતોષ્ય હોય, તો
+$\Gamma_n\cup\{!D_n\}$ પણ સાન્ત રીતે સંતોષ્ય છે.)
+\end{prob}
+\tagendprob
+
+\iftag{FOL}{%
+\begin{prop}\ollabel{prop:fsat-instances}
+ધારો કે~$\Gamma$ પૂર્ણ, સાન્ત રીતે સંતોષ્ય અને સંતૃપ્ત છે.
+\begin{tagenumerate}{prvEx,prvAll}
+\tagitem{prvEx}{$\lexists[x][!A(x)]\in\Gamma$ જો અને માત્ર જો ઓછામાં
+  ઓછા એક બંધ પદ~$t$ માટે $!A(t)\in\Gamma$.}{}
+\tagitem{prvAll}{$\lforall[x][!A(x)]\in\Gamma$ જો અને માત્ર જો દરેક
+  બંધ પદ~$t$ માટે $!A(t)\in\Gamma$.}{}
+\end{tagenumerate}
+\end{prop}
+}{}
+
+\tagprob{FOL}
+\begin{prob}
+\olref[fol][com][cpd]{prop:fsat-instances} સાબિત કરો.
+\end{prob}
+\tagendprob
+
+\begin{lem}
+\ollabel{lem:fsat-lindenbaum} દરેક સાન્ત રીતે સંતોષ્ય ગણ~$\Gamma$ને
+!!a{complete} અને સાન્ત રીતે સંતોષ્ય ગણ~$\Gamma^*$ સુધી વિસ્તારી શકાય
+છે.
+\end{lem}
+
+\tagprob{FOL}
+\begin{prob}
+\olref[fol][com][cpd]{lem:fsat-lindenbaum} સાબિત કરો. (સંકેત: નિર્ણાયક
+પગલું એ બતાવવાનું છે કે જો~$\Gamma_n$ સાન્ત રીતે સંતોષ્ય હોય, તો
+$\Gamma_n\cup\{!A_n\}$ અથવા $\Gamma_n\cup\{\lnot !A_n\}$માંથી કોઈ એક
+સાન્ત રીતે સંતોષ્ય છે.)
+\end{prob}
+\tagendprob
+
+\tagprob{notFOL}
+\begin{prob}
+\olref[pl][com][cpd]{lem:fsat-lindenbaum} સાબિત કરો. (સંકેત: નિર્ણાયક
+પગલું એ બતાવવાનું છે કે જો~$\Gamma_n$ સાન્ત રીતે સંતોષ્ય હોય, તો
+$\Gamma_n\cup\{!A_n\}$ અથવા $\Gamma_n\cup\{\lnot !A_n\}$માંથી કોઈ એક
+સાન્ત રીતે સંતોષ્ય છે.)
+\end{prob}
+\tagendprob
+
+\begin{thm}[સઘનતા]
+\ollabel{thm:compactness-direct} $\Gamma$ સંતોષ્ય છે જો અને માત્ર જો તે
+સાન્ત રીતે સંતોષ્ય છે.
+\end{thm}
+
+\begin{proof}
+જો~$\Gamma$ સંતોષ્ય હોય, તો એવી
+\iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+છે કે દરેક $!A\in\Gamma$ માટે
+$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. અલબત્ત, આ
+\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}~$\Gamma$ના દરેક સાન્ત ઉપગણને
+પણ સંતોષે છે, તેથી~$\Gamma$ સાન્ત રીતે સંતોષ્ય છે.
+
+હવે ધારો કે~$\Gamma$ સાન્ત રીતે સંતોષ્ય છે.\iftag{FOL}{
+  \olref{lem:fsat-henkin} મુજબ એવો સાન્ત રીતે સંતોષ્ય, સંતૃપ્ત ગણ
+  $\Gamma'\supseteq\Gamma$ છે.}{} \olref{lem:fsat-lindenbaum} મુજબ
+~$\iftag{FOL}{\Gamma'}{\Gamma}$ને !!a{complete} અને સાન્ત રીતે સંતોષ્ય
+ગણ~$\Gamma^*$ સુધી વિસ્તારી શકાય છે\iftag{FOL}{, અને~$\Gamma^*$ હજી
+સંતૃપ્ત છે}{}. \olref[mod]{defn:termmodel}માંની કલમો પ્રમાણે
+\iftag{FOL}{પદ-નિદર્શ~$\Struct{M(\Gamma^*)}$}{!!{valuation}
+~$\pAssign{v(\Gamma^*)}$} રચો.\iftag{FOL}{ નોંધો કે
+\olref[mod]{prop:quant-termmodel} એ~$\Gamma^*$ સુસંગત છે (કે તે
+!!{complete} અથવા સંતૃપ્ત છે) એ વાત પર આધાર રાખતો નહોતો; તે ફક્ત
+$\Struct{M(\Gamma^*)}$ આવૃત છે એ હકીકત પર આધાર રાખતો હતો.}{}
+\iftag{FOL}{જો તાદાત્મ્ય આવે, તો તેના બદલે
+\olref[ide]{defn:term-model-factor}ની ભાગફલ રચના વાપરો, જેમાં બંધ પદો માટે
+$t\approx t'$ જો અને માત્ર જો $\eq[t][t']\in\Gamma^*$. પૂર્ણતા અને સાન્ત
+સંતોષ્યતાથી સ્વવાચકતા, સમમિતિ, પરંપરિતતા તથા ફલનો અને વિધેયો સાથેની સુસંગતતા
+મળે છે: આ પૈકી કોઈ ગુણધર્મ નિષ્ફળ જાય, તો સાન્ત સંખ્યાનાં તાદાત્મ્યો અને તેમના
+કોઈ અર્થલક્ષી પરિણામનો નિષેધ~$\Gamma^*$માં આવે; આથી અસંતોષ્ય સાન્ત ઉપગણ મળે.
+તેથી ભાગફલના અર્થઘટનો સુવ્યાખ્યાયિત છે અને દરેક અવયવ કોઈ બંધ પદનું મૂલ્ય છે.
+પરમાણુક તાદાત્મ્યના કિસ્સામાં,
+$\equivrep{t}{\approx}=\equivrep{t'}{\approx}$ જો અને માત્ર જો
+$\eq[t][t']\in\Gamma^*$. \olref[ide]{lem:truth}ની સાબિતી પણ નીચે આપેલા
+સાન્ત સંતોષ્યતાના અવેજો સાથે ચાલે છે.}{}
+સત્યતા સહાયક પ્રમેય (\olref[mod]{lem:truth})ની સાબિતી ત્યારે પણ ચાલે
+છે જ્યારે \olref[ccs]{prop:ccs}ના સંદર્ભોને \olref{prop:fsat-ccs}ના
+સંદર્ભોથી બદલીએ\iftag{FOL}{, અને \olref[hen]{prop:saturated-instances}ના
+સંદર્ભોને \olref{prop:fsat-instances}ના સંદર્ભોથી બદલીએ}{}.
+
+
+\end{proof}
+
+
+
+
+
+\tagprob{FOL}
+\begin{prob}
+\olref[fol][com][cpd]{thm:compactness-direct}ની સાબિતી માટે જરૂરી
+સ્વરૂપમાં સત્યતા સહાયક પ્રમેય
+(\olref[fol][com][mod]{lem:truth})ની સંપૂર્ણ સાબિતી લખો.
+\end{prob}
+\tagendprob
+
+\tagprob{notFOL}
+\begin{prob}
+\olref[pl][com][cpd]{thm:compactness-direct}ની સાબિતી માટે જરૂરી
+સ્વરૂપમાં સત્યતા સહાયક પ્રમેય
+(\olref[pl][com][mod]{lem:truth})ની સંપૂર્ણ સાબિતી લખો.
+\end{prob}
+\tagendprob
+
+\end{document}
