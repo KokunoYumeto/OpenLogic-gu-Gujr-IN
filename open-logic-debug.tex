@@ -17,7 +17,7 @@
 \newcommand*{\ollangid}{gu}
 \newcommand*{\ollanguage}{gujarati}
 
-\usepackage{gitinfo2}
+\InputIfFileExists{olp-locale-revision.tex}{}{}
 
 \newcommand*{\olreferencelanguage}{english}
 \input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
@@ -40,6 +40,8 @@
 
 \pagestyle{openlogic}
 
+\hypersetup{pdftitle={ધ ઓપન લોજિક ટેક્સ્ટ (ગુજરાતી પાઠ · ડિબગ આવૃત્તિ)},pdfauthor={Open Logic Project},pdfsubject={ગુજરાતી અનુવાદ અને અક્ષરાંકન AI દ્વારા}}
+\input{fonts/olp-unicode}
 \begin{document}
 
 \begin{titlingpage}
@@ -57,12 +59,30 @@
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-\today
+\today\par
+{\normalsize \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9}\par}
+\par\bigskip
+{\normalsize ગુજરાતી પાઠનો સ્રોત · \href{https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/tree/146346f9c0f2c6b34c598c01749ffcfb71466b40}{\texttt{146346f9c0}}%
+\ifdefined\OLPublishedRevision
+  \quad\href{https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/tree/\OLPublishedRevision}{\texttt{\OLPublishedRevision}}%
+\fi\par}
 
 \end{raggedleft}
 
 \vfill
 
+\begin{flushleft}
+{\sffamily\small\bfseries ગુજરાતી અનુવાદ અને અક્ષરાંકન AI દ્વારા\par}
+\smallskip
+{\sffamily\footnotesize
+મૂળ અનુવાદ અને સંપાદન · OpenAI Codex (GPT-5.6 Sol, GPT-6 Sol, GPT-6.1 Sol, Ultra)\par
+અંગ્રેજી પાઠ સાથે સંકલન અને અક્ષરાંકન · GPT-6.0 Astra, GPT-6 Astra (OpenAI, ChatGPT Pro)\par
+પાઠનું સંકલન અને સંપાદન · Claude Opus 5.5 (Anthropic, max)\par
+આ આવૃત્તિનો અનુવાદ, સંપાદન અને અક્ષરાંકન · OpenAI Codex (GPT-6.3 Astra, max)\par
+સંકલન Floris Alderliefste\par}
+\end{flushleft}
+\medskip
+\renewcommand*{\ollicensetext}[3]{#2ની કૃતિ #1નો પરવાનો #3 છે.}
 \ollicense
 
 \end{titlingpage}

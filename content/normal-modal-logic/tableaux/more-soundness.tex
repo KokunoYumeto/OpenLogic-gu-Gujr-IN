@@ -198,9 +198,6 @@
 \end{prop}
 
 \begin{proof}
-\sourcecorrection{OLMD-061}{મૂળમાં બંને યુક્લિડિયન કિસ્સામાં
-$f(\sigma).n$ લખાયું છે, જે વિધેયના મૂલ્યને ઉપસર્ગ જેવું ગણે છે;
-પૂર્વપક્ષ મુજબ અહીં $f(\sigma.n)$ જરૂરી છે.}
 \begin{tagenumerate}{prvBox,prvDiamond}
 \tagitem{prvBox}{4r$\Box$ને
   $\sFmla{\True}{\Box !B}[\sigma.n] \in \Gamma$ પર લાગુ કરીને
@@ -212,7 +209,7 @@ $f(\sigma).n$ લખાયું છે, જે વિધેયના મૂલ�
     $\mModel{M}$માં અર્થઘટન હોવાથી $Rf(\sigma)f(\sigma.n)$.
     હવે $Rf(\sigma)w$ હોય એવું કોઈપણ જગત~$w$ લો.
     $R$ યુક્લિડિયન હોવાથી $Rf(\sigma.n)w$.
-    $\mSat{M}{\Box !B}[f(\sigma.n)]$ હોવાથી
+    $\mSat{M}{\Box !B}[f(\sigma).n]$ હોવાથી
     $\mSat{M}{!B}[w]$. તેથી $\mSat{M}{\Box !B}[f(\sigma)]$;
     એટલે $\mModel{M}, f$ એ
     $\sFmla{\True}{\Box !B}[\sigma]$ને સંતોષે છે.}}{}
@@ -220,11 +217,7 @@ $f(\sigma).n$ લખાયું છે, જે વિધેયના મૂલ�
   $\sFmla{\False}{\Diamond !B}[\sigma.n] \in \Gamma$ પર લાગુ
   કરીને શાખા વિસ્તારીએ:
   \iftag{probDiamond}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
-      formula}~$\sFmla{\False}{\Diamond!B}[\sigma]$ મળે છે.
-    \sourcecorrection{OLMD-062}{મૂળમાં ડાયમંડ-નિયમનો નિષ્કર્ષ
-    $\sFmla{\True}{\Box!B}[\sigma]$ લખાયો છે; નિયમ-કોષ્ટક અને
-    આ જ પ્રમાણના અંતિમ વાક્ય મુજબ તે
-    $\sFmla{\False}{\Diamond!B}[\sigma]$ હોવો જોઈએ.}
+      formula}~$\sFmla{\True}{\Box!B}[\sigma]$ મળે છે.
     ધારો કે $\mSat{M}{\Gamma}[f]$, ખાસ કરીને
     $\mSat/{M}{\Diamond !B}[f(\sigma.n)]$.
     $f$ એ શાખાના ઉપસર્ગોનું $\mModel{M}$માં અર્થઘટન હોવાથી

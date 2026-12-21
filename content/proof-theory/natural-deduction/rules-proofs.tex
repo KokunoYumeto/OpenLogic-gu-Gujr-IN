@@ -127,13 +127,12 @@ $!A$ સ્વરૂપનાં
 સાબિતી યોગ્ય છે:
 \[
 \AxiomC{$\Discharge{!A}{y}$}
-\RightLabel{\Intro{\lif}}
+\DischargeRule{\Intro{\lif}}{x}
 \UnaryInfC{$!B \lif !A$}
 \DischargeRule{\Intro{\lif}}{y}
 \UnaryInfC{$!A \lif (!B \lif !A)$}
 \DisplayProof
 \]
-\sourcecorrection{OLMD-231}{મૂળ વૃક્ષના પ્રથમ અનુબંધ-પરિચય પર $x$ નિવૃત્તિ-ચિહ્ન મૂકાયું છે, જ્યારે તે કોઈ ધારણા નિવૃત્ત કરતું નથી અને તરતનું ગદ્ય ચિહ્ન છોડવાનું કહે છે; અહીં તે લેબલ કાઢ્યું છે.}
 કોઈ નિયમ એકેય ધારણા
 નિવૃત્ત ન કરે ત્યારે
 નિવૃત્તિ-ચિહ્ન છોડીએ છીએ
@@ -209,13 +208,6 @@ $\lexists[x][!A]$
 અને આધારવિધાન
 $\Subst{!A}{t}{x}$
 હોય.
-\sourcecorrection{OLREA-199}{મૂળ અહીં અસ્તિત્વ-રજૂઆતનું
-સાક્ષીપદ બંધ હોવું જરૂરી કહે છે. પરંતુ આગળના નિયમિત
-સાબિતીના અવેજી-લેમામાં સ્વનિર્ધારક અચળ વિનાનું કોઈ પણ
-પદ લેવાની છૂટ છે. અચળ સાક્ષીપદને સામાન્ય ચલથી બદલતાં
-અહીંની બંધ-પદની શરત તૂટે, ભલે અવેજી-લેમાની બધી
-શરતો પૂરી હોય. તેથી નિયમની યોજનામાંનું સામાન્ય પદ
-લીધું છે; સૂત્રમાં યોગ્ય અવેજીની રૂઢિ જળવાય છે.}
 \Elim{\lexists}થી
 $!A(c)$ સ્વરૂપની
 ધારણાઓ નિવૃત્ત કરી
@@ -246,11 +238,8 @@ $\Subst{!A}{c}{x}$
 
 \Log{N1c} અને~\Log{N1i}માંની
 !!^{proof}s એ
-સૂત્રસ્થાનોના સાન્ત વૃક્ષો છે, જે
-ધારણાઓ અને
-અનુમાન-નિયમોથી
-આગમનાત્મક રીતે બને છે.
-\sourcecorrection{OLMD-232}{મૂળના આ વાક્યમાં N1-સાબિતીઓને સિક્વન્ટોનાં વૃક્ષો કહેવાય છે, પણ આગળની વ્યાખ્યા અને N1 નિયમ-તકતી પ્રમાણે તે સૂત્રોનાં વૃક્ષો છે; સિક્વન્ટો N2 તંત્રમાં આવે છે.}
+સિક્વન્ટોનાં સાન્ત વૃક્ષો છે, જે સ્વયંસિદ્ધોમાંથી
+અનુમાન-નિયમો વડે આગમનાત્મક રીતે બને છે.
 દરેક અંતિમ ડાળી
 ધારણા છે; તેને
 નિવૃત્તિ-ચિહ્ન
@@ -327,7 +316,7 @@ $\Subst{!A}{c}{x}$
   \DeduceC{$!A_2$}
   \AxiomC{}
   \RightLabel{$\delta_3$}
-  \DeduceC{$!A_3$}
+  \DeduceC{$!A_2$}
   \RightLabel{$R$}
   \TrinaryInfC{$!A$}
   \DisplayProof
@@ -341,7 +330,6 @@ $\Subst{!A}{c}{x}$
   ન અપાયું હોય)
   અને અનુમાનો~$R$નો
   યોગ્ય ઉપયોગ હોય.
-  \sourcecorrection{OLMD-233}{મૂળના ત્રણ આધારવિધાનવાળા વૃક્ષમાં $\delta_3$નું નિષ્કર્ષ $!A_2$ લખાયું છે; ઉપર આપેલી અનુક્રમણીકા પ્રમાણે તે $!A_3$ છે.}
   \item નવી !!{proof}માં
   સૌથી ઉપર આવતાં
   !!{formula}નાં સ્થાનો
@@ -356,7 +344,7 @@ $\Subst{!A}{c}{x}$
   જો નિયમ પર~$x$
   (અથવા~$x\, y$)
   ચિહ્ન હોય,
-  તો~\Intro{\lif}, \Intro{\lnot} અને (\Log{N1c}માં) \FalseCl માટે
+તો~\Intro{\lif} અને~\Intro{\lnot} માટે
   $\delta_1$માંનાં
   $x$ ચિહ્નવાળાં બધાં
   ખુલ્લાં ધારણાસ્થાનો
@@ -386,10 +374,8 @@ $\Subst{!A}{c}{x}$
 \emph{તાત્કાલિક
 ઉપ-!!{proof}s}
 કહે છે.
-\Log{N1c} અને~\Log{N1i}
-ના નિયમો
-\olref{tab:N1}માં છે.
-\sourcecorrection{OLMD-234}{મૂળમાં N2c/N2iના નિયમો tab:N1માં છે એમ કહેવાયું છે; નીચે આયાત થતી N1 નિયમ-તકતી અને અહીંની N1 વ્યાખ્યા પ્રમાણે તંત્રોનાં નામ N1c/N1i છે.}
+\Log{N2c} અને~\Log{N2i}ના નિયમો
+\olref{tab:N1}માં છે
 
 \subfile{rules-N1}
 
@@ -423,7 +409,7 @@ $\Subst{!A}{c}{x}$
   $\pheight{\delta} =
   \max(\pheight{\delta_1}, \pheight{\delta_2}, \pheight{\delta_3}) + 1$.
 \end{enumerate}
-જો !!a{formula}~$S$ની
+જો સિક્વન્ટ~$S$ની
 ઊંચાઈ~$\le n$ ધરાવતી
 !!a{proof} હોય, તો
 $\Proves[n] S$ લખીએ છીએ.
@@ -437,7 +423,7 @@ $\Proves[n] S$ લખીએ છીએ.
 !!a{proof} ગણાય છે.
 એટલે
 \[
-\Discharge{!A \land !B}{x}
+!A \land !B^x
 \]
 એ~!!a{proof}~$\delta_1$
 છે. તેની ઊંચાઈ~$0$ છે.
@@ -447,12 +433,12 @@ $\delta_1$માંથી
 બે !!{proof}s~$\delta_2$
 અને~$\delta_3$ મળે છે:
 \[
-\AxiomC{$\Discharge{!A \land !B}{x}$}
+\AxiomC{$!A \land !B^x$}
 \RightLabel{\Elim{\land}[2]}
 \UnaryInfC{$!B$}
 \DisplayProof
 \qquad
-\AxiomC{$\Discharge{!A \land !B}{x}$}
+\AxiomC{$!A \land !B^x$}
 \RightLabel{\Elim{\land}[1]}
 \UnaryInfC{$!A$}
 \DisplayProof
@@ -466,9 +452,8 @@ $!A \land !B$.
 $!A\land !B$નું
 સ્થાન ખુલ્લી ધારણા છે.
 આપણે
-$\pheight{\delta_2} = \pheight{\delta_3} = 1$
+$\pheight{\delta_1} = \pheight{\delta_2} = 1$
 મેળવીએ છીએ.
-\sourcecorrection{OLMD-236}{મૂળમાં $\delta_1$ની ઊંચાઈ એક જ વાક્યમાં $0$ અને પછી $1$ કહેવાઈ છે; અહીં એક પગલું ધરાવતી $\delta_2$ તથા $\delta_3$ની ઊંચાઈ $1$ બતાવી છે.}
 
 \Intro{\land} નિયમથી
 $!B \land !A$ સ્વરૂપનું
@@ -478,11 +463,11 @@ $!B$ અને~$!A$
 જોઈએ. તેથી નીચેનું
 !!a{proof}~$\delta_4$ છે:
 \[
-\AxiomC{$\Discharge{!A \land !B}{x}$}
+\AxiomC{$!A \land !B^x$}
 \RightLabel{\Elim{\land}[2]}
 \UnaryInfC{$!B$}
 \LeftSubproofLabel{$\delta_2$}
-\AxiomC{$\Discharge{!A \land !B}{x}$}
+\AxiomC{$!A \land !B^x$}
 \RightLabel{\Elim{\land}[1]}
 \UnaryInfC{$!A$}
 \RightSubproofLabel{$\delta_3$}

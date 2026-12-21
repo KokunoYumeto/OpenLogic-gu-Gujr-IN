@@ -118,18 +118,12 @@ $\dom{\sigma}$ બધી ક્રમવાચક સંખ્યાઓનો �
 \[
 	\xi(x) = 
 	\begin{cases}
-			A &\text{જો $x=\emptyset$ હોય, અથવા $x$ એવું ફલન ન હોય}\\
+			A &\text{જો $x$ એવું ફલન ન હોય}\\
 			&\hspace{1em}\text{જેનો પ્રદેશ ક્રમવાચક સંખ્યા છે; અન્યથા:}\\
 			\tau(x(\alpha)) & \text{જો $\dom{x} = \ordsucc{\alpha}$ હોય}\\
 			\theta(\ran{x}) & \text{જો $\dom{x}$ સીમા ક્રમવાચક સંખ્યા હોય}
 	\end{cases}
 \]
-\sourcecorrection{OLMD-118}{મૂળની ખંડવાર વ્યાખ્યામાં ખાલી ફલન
-છૂટી જાય છે: તે ફલન છે અને તેનો પ્રદેશ ખાલી ક્રમવાચક સંખ્યા છે,
-એટલે તે પહેલી શરત સંતોષતો નથી; તેનો પ્રદેશ અનુગામી કે સીમા
-ક્રમવાચક પણ નથી. પહેલી શરતમાં ખાલી ફલનને પણ સમાવીને
-તેના માટે $A$ મૂલ્ય લેવું જરૂરી છે. તેથી જ આગળ
-$\xi(\emptyset) = A$ વાપરી શકાય છે.}
 \olref{transrecursionschema} મુજબ એવું પદ $\sigma(x)$ છે કે
 દરેક ક્રમવાચક સંખ્યા $\alpha$ માટે
 $\sigma(\alpha) = \xi(\funrestrictionto{\sigma}{\alpha})$;
@@ -149,6 +143,5 @@ $\sigma(\alpha) = \xi(\funrestrictionto{\sigma}{\alpha}) = \theta(\ran{\funrestr
 હવે \olref[valpha]{defValphas}ને વાજબી ઠેરવવા માત્ર $A
 = \emptyset$, $\tau(x) = \Pow{x}$ અને $\theta(x) = \bigcup x$
 લો. આથી છેવટે $V_\alpha$ની વ્યાખ્યા વાજબી ઠરે છે!{}
-
 
 \end{document}

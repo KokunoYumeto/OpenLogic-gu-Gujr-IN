@@ -34,33 +34,23 @@ V_{\setrank{A}+4}$. તેથી પૃથક્કરણથી આ ગણ લ�
 $\alpha$ ક્રમવાચક સંખ્યા છે, કારણ કે તે
 ક્રમવાચક સંખ્યાઓનો પરંપરિત ગણ છે.
 ખરેખર $\gamma \in \beta \in \alpha$ હોય,
-તો કોઈ $B \subseteq A$ માટે
+તો કોઈ $B \subseteq R$ માટે
 $\beta = \ordtype{B, R}$ છે. પછી
 \olref[ordinals][iso]{wellordinitialsegment}
 મુજબ કોઈ $b \in B$ માટે
 $\gamma = \ordtype{B_b, R_b}$, તેથી
 $\gamma \in \alpha$.
-\sourcecorrection{OLMD-144}{મૂળ પુરાવામાં અહીં
-$B \subseteq R$ લખ્યું છે, જ્યારે $R$ એ
-$B$ પરનો સંબંધ છે અને રચનામાં જરૂરી
-ધારણા $B \subseteq A$ છે.}
 
 વિરોધાભાસ માટે ધારો કે !!a{injection}
 $f \colon \alpha \to A$ છે. હવે આ રીતે લો:
 \begin{align*}
 	B &= \ran{f}\\
-	R &= \Setabs{\tuple{f(\gamma), f(\delta)} \in A \times A}{\gamma,\delta\in\alpha \land \gamma \in \delta}.
+	R &= \Setabs{\tuple{f(\alpha), f(\beta)} \in A \times A}{\alpha \in \beta}.
 \end{align*}
 સ્પષ્ટપણે $\alpha = \ordtype{B, R}$ અને
 $\tuple{B, R} \in C$. તેથી $\alpha
 \in \alpha$, જે વિરોધાભાસ છે.
 \end{proof}
-\sourcecorrection{OLMD-145}{મૂળ સંબંધ-સૂત્રમાં
-$f(\alpha)$ છે, પરંતુ $f$નું ક્ષેત્ર $\alpha$
-હોવાથી $f(\alpha)$ વ્યાખ્યાયિત નથી.
-સંબંધની જોડી માટે $\gamma,\delta\in\alpha$
-એવા નવા સૂચકો લીધા છે અને
-$\gamma\in\delta$ શરત સ્પષ્ટ કરી છે.}
 
 આમાંથી એક ઊંડું પરિણામ મળે છે:
 
@@ -110,18 +100,12 @@ $\Setabs{\tuple{a, b} \in A \times A}{f(a)
 સુક્રમિતતા નિષ્ફળ જાય, તો અનંતાતીત
 ગણાંક-અંકગણિત જટિલ બનશે. ઉદાહરણ તરીકે,
 $A$ અને $B$ અનંત હોય, તો
-$\cardeq{A \disjointsum B}{M}$ અને
-$\cardeq{A \times B}{M}$, જ્યાં
+$\cardeq{\cardeq{A \disjointsum B}{A \times B}}{M}$, જ્યાં
 $M$ એ $A$ અને $B$માંથી મોટો ગણ છે,
 એવો વિચાર છોડવો પડશે
 (\olref[card-arithmetic][simp]{cardplustimesmax} જુઓ).
 સમસ્યા સરળ છે: જો $A$ અને $B$ના કદની
 \emph{તુલના} જ કરી ન શકીએ, તો કયો મોટો
 છે તે પૂછવાનો અર્થ નથી.
-\sourcecorrection{OLMD-146}{મૂળના અંતિમ સૂત્રમાં
-\texttt{\string\cardeq}ને ફરી \texttt{\string\cardeq}ના પહેલા સ્થાનમાં
-મૂક્યું છે, એટલે તે ગણોની સમકદતાનો
-દાવો વ્યક્ત કરતું નથી. અહીં ઇચ્છિત બે
-સમકદતા-દાવા અલગ લખ્યા છે.}
 
 \end{document}

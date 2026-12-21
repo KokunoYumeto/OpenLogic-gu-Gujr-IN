@@ -115,7 +115,8 @@ $\cardle{\alpha}{\alpha \times \alpha}$ પણ છે;
 અંતે આપણને ઇચ્છેલું સરળીકરણ મળે છે:
 
 \begin{thm}\ollabel{cardplustimesmax}
-$\cardfont{a}, \cardfont{b}$ અનંત ગણાંકો હોય, તો:
+જો $\cardfont{a}, \cardfont{b}$ એ $0$થી જુદા ગણાંકો હોય અને
+તેમનામાંથી ઓછામાં ઓછો એક અનંત હોય, તો
 \[
 	\cardfont{a}
 \cardtimes \cardfont{b} = \cardfont{a} \cardplus \cardfont{b} =
@@ -126,11 +127,16 @@ $\cardfont{a}, \cardfont{b}$ અનંત ગણાંકો હોય, તો:
 \begin{proof}
 સામાન્યતા ગુમાવ્યા વિના
 $\cardfont{a} = \max(\cardfont{a},
-\cardfont{b})$ ધારો. પછી \olref{alphatimesalpha}
-વાપરીને
-$\cardfont{a}\cardtimes\cardfont{a} = \cardfont{a} \leq \cardfont{a}
-\cardplus \cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a} \leq
-\cardfont{a} \cardtimes \cardfont{a}$.
+\cardfont{b})$ ધારો. તો $\cardfont{a}$ અનંત છે અને $1 \leq \cardfont{b}
+\leq \cardfont{a}$. તેથી \olref[opps]{cardopsmonotone} અને
+\olref{alphatimesalpha} વાપરતાં
+\begin{align*}
+	\cardfont{a} &\leq \cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardplus \cardfont{a} \leq \cardfont{a} \cardtimes
+	\cardfont{a} = \cardfont{a}\\
+	\cardfont{a} &= \cardfont{a} \cardtimes 1 \leq \cardfont{a} \cardtimes \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{a} = \cardfont{a}
+\end{align*}
 \end{proof}\noindent એ જ રીતે
 $\cardfont{a}$ અનંત હોય, તો કદ
 $\leq\cardfont{a}$ ધરાવતા ગણોના $\cardfont{a}$

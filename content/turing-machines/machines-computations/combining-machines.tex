@@ -37,7 +37,7 @@
     \item સંક્રમણ વિધેય નીચે આપેલું વિધેય $\delta''$ છે:
     \[\delta''(q,\sigma) =
     \begin{cases}
-      \delta(q,\sigma) & \text{જો $q \in Q$ અને $\delta(q,\sigma)$ વ્યાખ્યાયિત હોય}\\
+      \delta(q,\sigma) & \text{જો $q \in Q$ હોય}\\
       \delta'(q,\sigma) & \text{જો $q \in Q'$ હોય}\\
       \tuple{q_0', \sigma, \TMstay} & \text{જો $q \in Q$ હોય અને
       $\delta(q,\sigma)$ અવ્યાખ્યાયિત હોય}
@@ -76,7 +76,7 @@ $M$ના થંભવાના સંરૂપણમાં હેડ ખાન�
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
@@ -100,7 +100,7 @@ $M$ના થંભવાના સંરૂપણમાં હેડ ખાન�
   \node[state]         (E) [below left of=D] {$q_4$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -131,7 +131,7 @@ $M$ના થંભવાના સંરૂપણમાં હેડ ખાન�
   \node[state]         (6) [left of=5]  {$q_9$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -159,8 +159,7 @@ $M$ના થંભવાના સંરૂપણમાં હેડ ખાન�
     $M$ અને $M'$ શિસ્તબદ્ધ હોય અને અનુક્રમે
     $f\colon \Nat^k \to \Nat$ અને
     $f'\colon \Nat \to \Nat$ વિધેયો ગણતા હોય, તો
-    $M \frown M'$, $\comp{f}{f'}$ ગણે છે. જો $M$ અને $M'$ની
-    ટેપની વર્ણમાળા એક જ હોય, તો $M \frown M'$ શિસ્તબદ્ધ પણ છે.
+    $M \frown M'$ શિસ્તબદ્ધ છે અને~$\comp{f}{f'}$ ગણે છે.
 \end{prop}
 
 \begin{proof}
@@ -169,12 +168,12 @@ $M$ના થંભવાના સંરૂપણમાં હેડ ખાન�
     હેડ ખાનું~$1$ વાંચે છે. હવે~$M'$ની પ્રારંભિક
     અવસ્થામાં જઈએ, તો મશીન આઉટપુટ $f'(m)$ સાથે,
     ફરી ખાનું~$1$ વાંચતાં, થંભશે.
-    ટેપની વર્ણમાળા એક જ હોય, તો \olref[dis]{defn:disciplined}ની બીજી શરતો પણ
+    \olref[dis]{defn:disciplined}ની બીજી શરતો પણ
     પૂરી થાય છે.
 \end{proof}
 
 \begin{prob}
-    \cref{tur:mac:dis:prob:disc-succ}નું મશીન~$M$
+    \zcref{tur:mac:dis:prob:disc-succ}નું મશીન~$M$
     લઈને અને $M \frown M$ રચીને $f(x) = x+2$
     ગણતું શિસ્તબદ્ધ ટ્યુરિંગ મશીન આપો.
 \end{prob}

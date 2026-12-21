@@ -9,7 +9,7 @@
 આપો કે આ $\ZF$ની \emph{અંદર} અપાતી સાબિતી નહીં,
 પણ $\ZF$ \emph{વિશે}ની સાબિતી છે:
 \begin{thm}\ollabel{zfnotfinitely}
-	$\ZF$ સુસંગત હોય તો તેનું સીમિત સ્વયંસિદ્ધીકરણ શક્ય નથી. વધુ સામાન્ય રીતે:
+	$\ZF$નું સીમિત સ્વયંસિદ્ધીકરણ શક્ય નથી. વધુ સામાન્ય રીતે:
 	જો $\Th{T}$ સીમિત હોય અને $\Th{T} \Proves \ZF$ હોય,
 	તો $\Th{T}$ અસુસંગત છે.
 	
@@ -19,37 +19,29 @@
 	અર્થ દરેક $\phi \in \ZF$ માટે
 	$\Th{T} \Proves \phi$ એવો કરીએ છીએ.)
 \end{thm}
-\sourcecorrection{OLREA-161}{સીમિત સ્વયંસિદ્ધીકરણ અંગેના
-પ્રથમ નિવેદનમાં સુસંગતતાની શરત સ્પષ્ટ કરી છે. અસુસંગત
-સિદ્ધાંતનું સીમિત સ્વયંસિદ્ધીકરણ થઈ શકે છે; નીચેનું વધુ
-સામાન્ય નિવેદન કોઈ પણ \emph{સુસંગત} સીમિત સિદ્ધાંત
-$\ZF$ને સાબિત કરી શકતો નથી તે બતાવે છે.}
 \begin{proof}
 	$\Th{T} \Proves \ZF$ થાય એવો સીમિત $\Th{T}$
 	નક્કી કરો. તેથી $\Th{T}$ પ્રતિબિંબન, એટલે કે
 	\olref[sth][replacement][ref]{reflectionschema}, સાબિત
 	કરે છે. $\Th{T}$ સીમિત હોવાથી તેને એક જ સંયોજન
-	$\theta$ તરીકે ફરી લખી શકીએ. આ સૂત્રને તબક્કા $0$થી ઉપર પ્રતિબિંબિત
-	કરીને $\Th{T} \Proves \exists \beta(\beta>0\land(\theta \liff \theta^{V_\beta}))$
-	મળે છે. સ્પષ્ટપણે $\Th{T} \Proves \theta$ હોવાથી,
-	$\Th{T} \Proves \exists \beta(\beta>0\land\theta^{V_\beta})$ મળે છે.
+$\theta$ તરીકે ફરી લખી શકીએ. આ સૂત્ર વડે પ્રતિબિંબન કરતાં
+$\Th{T} \Proves \exists \beta(\theta \liff \theta^{V_\beta})$ મળે છે.
+સ્પષ્ટપણે $\Th{T} \Proves \theta$ હોવાથી,
+$\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$ મળે છે.
 	
 	હવે $\psi(X)$ નીચેનું ટૂંકું લખાણ હોય:
 	\[
-		\begin{aligned}
-        &\theta^X \land X\neq\emptyset \land X\text{ પરંપરિત છે} \\
-        &\quad\land (\forall Y \in X)((Y\neq\emptyset\land Y\text{ પરંપરિત છે})\lif \lnot \theta^{Y})
-        \end{aligned}
+		\theta^X \land X\text{ પરંપરિત છે} \land (\forall Y \in X)(Y\text{ પરંપરિત છે}\lif \lnot \theta^{Y})
 	\]
-	આશરે તેનો અર્થ એ છે કે $X$ એ $\theta$નો અખાલી પરંપરિત
+	આશરે તેનો અર્થ એ છે કે $X$ એ $\theta$નો પરંપરિત
 	નિદર્શ છે અને આ બાબતમાં $\in$-લઘુતમ છે. હવે
-	$\Th{T} \Proves \exists \beta(\beta>0\land\theta^{V_\beta})$
+$\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$
 	યાદ રાખીને, $\ZF$માં અને તેથી $\Th{T}$માં
 	સ્તરાંકો વિશેનાં મૂળભૂત તથ્યો વડે મળે છે:
 	\begin{equation}
 		\Th{T} \Proves \exists M \psi(M). \tag{*}\label{Mpsi}
 	\end{equation}
-	$\psi(X)$ના પહેલા બે સંયોજકોનો ઉપયોગ કરીએ તો,
+	$\psi(X)$ના પહેલા સંયોજકનો ઉપયોગ કરીએ તો,
 	જ્યારે પણ $\Th{T} \Proves \sigma$ હોય, ત્યારે
 	$\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$
 	થાય છે. તેથી \eqref{Mpsi} મુજબ:
@@ -58,15 +50,10 @@ $\ZF$ને સાબિત કરી શકતો નથી તે બતાવ
 	\intertext{આ અને ફરીથી \eqref{Mpsi} વાપરતાં:}
 		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \psi(N))^M)
 	\intertext{ખાસ કરીને, તેથી:}
-		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\neq\emptyset\land (N\text{ પરંપરિત છે})^M \land (\theta^N)^M))
+		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)((N\text{ પરંપરિત છે})^N \land (\theta^N)^M))
 	\intertext{તેથી, પરંપરિતતા અંગેના મૂળભૂત તર્કથી:}
-		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\neq\emptyset\land N\text{ પરંપરિત છે} \land \theta^N))
+		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\text{ પરંપરિત છે} \land \theta^N))
 	\end{align*}
-	\sourcecorrection{OLMD-125}{મૂળની ત્રીજી પંક્તિમાં
-	$N$ની પરંપરિતતા પરનું સાપેક્ષીકરણ ભૂલથી $N$ સુધી
-	કરાયું છે. અહીં બહારના પ્રતિબિંબિત નિદર્શ $M$
-	સુધી કર્યું છે. $M$ પરંપરિત અને $N\in M$ હોવાથી
-	પછીની પંક્તિમાં નિરપેક્ષતા વાપરી શકાય છે.}
 	આથી $\Th{T}$ અસુસંગત છે.\footnote{આ ``મૂળભૂત
 	દલીલ''માં પરંપરિત ગણો માટે નિરપેક્ષતાનાં અમુક
 	તથ્યો સાબિત કરવાનાં આવે છે.}
@@ -82,54 +69,26 @@ $\ZF$ને સાબિત કરી શકતો નથી તે બતાવ
 	મર્યાદાઓ લાગુ પડે છે.)
 \end{prop}
 \begin{proof}
-    પૃથક્કરણના (અનંત સંખ્યાના) કિસ્સાઓ સિવાય $\Th{T}$ની
-    બધી સ્વયંસિદ્ધિઓનું સંયોજન $\theta$ લો. આ વખતે માત્ર
-    પરંપરિત નિદર્શ લેવાને બદલે નીચેની શરત વાપરીએ:
-    \[
-        C(X)\text{ એટલે }X\neq\emptyset\land X\text{ પરંપરિત અને ઉપગણ-સંવૃત છે}.
-    \]
-    હવે વ્યાખ્યા આપીએ:
-    \begin{align*}
-        \chi(X)&\text{ એટલે }C(X)\land\theta^X,\\
-        \psi(X)&\text{ એટલે }\chi(X)\land(\forall Y\in X)\lnot\chi(Y).
-    \end{align*}
-    પ્રતિબિંબનથી કોઈ $V_\beta$માં $\theta$ સાચું છે.
-    $V_\beta$ અખાલી, પરંપરિત અને ઉપગણ-સંવૃત લઈ શકાય છે.
-    તેથી $\chi$ સંતોષતો લઘુતમ સ્તરાંકનો ગણ લઈને,
-    \olref{zfnotfinitely}ની જેમ
-    $\Th{T}\Proves\exists M\psi(M)$ મળે છે.
+પૃથક્કરણના (અનંત સંખ્યાના) કિસ્સાઓ \emph{સિવાય} $\Th{T}$ની
+બધી સ્વયંસિદ્ધિઓના સંયોજન માટે $\theta$ વાપરો.
+\olref{zfnotfinitely}ની જેમ $\theta$ પરથી $\psi$ની વ્યાખ્યા આપીને
+બતાવી શકીએ કે $\Th{T} \Proves \exists M \psi(M)$.
 
-    હવે $\psi(X)$માંથી $\theta^X$ મળે છે. બાકીનાં
-    પૃથક્કરણ-કિસ્સાઓ માટે આપણે નીચેનો સુધારેલો પ્રરૂપ વાપરીએ:
-    દરેક પૃથક્કરણ-કિસ્સા $\sigma$ માટે
-    \[
-        \Z\Proves\forall X((X\text{ પરંપરિત અને ઉપગણ-સંવૃત છે})\lif\sigma^X).
-    \]
-    આ નીચેના સ્વાધ્યાયમાં વાચક માટે છોડ્યું છે. તેથી
-    $\Th{T}$ની દરેક સ્વયંસિદ્ધિ $X$માં સાચી છે, અને જ્યારે
-    $\Th{T}\Proves\rho$ હોય ત્યારે
-    $\Th{T}\Proves\forall X(\psi(X)\lif\rho^X)$ મળે છે.
+\olref{zfnotfinitely}ની જેમ આ પ્રરૂપ સ્થાપિત કરી શકીએ:
+જ્યારે પણ $\Th{T} \Proves \sigma$ હોય ત્યારે
+$\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$ હોય છે.
+પછી બરાબર \olref{zfnotfinitely}ની જેમ સાબિતી પૂરી કરીએ.
 
-    હવે \olref{zfnotfinitely}ની જેમ $\exists M\psi(M)$ને
-    $M$માં સાપેક્ષીકૃત કરીએ. તેથી $N\in M$ એવો મળે છે કે
-    $\chi^M(N)$. $M$ પરંપરિત અને ઉપગણ-સંવૃત હોવાથી,
-    $N\in M$ માટે $C^M(N)$માંથી $C(N)$ મળે છે; વળી
-    $(\theta^N)^M\liff\theta^N$. તેથી $\chi(N)$,
-    જે $\psi(M)$ના છેલ્લા સંયોજકથી વિરુદ્ધ છે.
-    આમ $\Th{T}$ અસુસંગત છે.
+જોકે પ્રરૂપ સ્થાપિત કરવા માટે \olref{zfnotfinitely} કરતાં થોડું
+વધારે કામ કરવું પડે છે. છેવટે, પૃથક્કરણના કિસ્સાઓ $\Th{T}$માં છે,
+પણ તેઓ $\theta$ના સંયોજકો નથી. છતાં દરેક પૃથક્કરણ-કિસ્સા $\sigma$ માટે
+$\Th{T} \Proves \forall X(X\text{ પરંપરિત છે} \lif \sigma^X)$
+સાબિત કરીને આ અડચણ દૂર કરી શકીએ. આ વાચક માટે છોડીએ છીએ.
 \end{proof}
-    \sourcecorrection{OLMD-126}{મૂળમાં માત્ર પરંપરિતતા પરથી
-    બધા પૃથક્કરણ-કિસ્સાઓ સાચા હોવાનું કહ્યું છે. તે ખોટું છે:
-    $X=\omega$માં $A=3$ માટે ``$x=0$ અથવા $x=2$''થી
-    મળતો ઉપગણ $\{0,2\}$ સભ્ય નથી. સાબિતીમાં નિદર્શો
-    ઉપગણ-સંવૃત પણ લીધા છે અને અનુગામી સ્વાધ્યાયમાં આ
-    જરૂરી શરત ઉમેરી છે.}
 
 \begin{prob}
 	બતાવો કે દરેક પૃથક્કરણ-કિસ્સા $\sigma$ માટે
-	\[
-	\Z \Proves \forall X((X\text{ પરંપરિત અને ઉપગણ-સંવૃત છે}) \lif \sigma^X)
-	\].
+$\Z \Proves \forall X(X\text{ પરંપરિત છે} \lif \sigma^X)$.
 	(આ પ્રરૂપ \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ}માં
 	વાપર્યું હતું.)
 \end{prob}
@@ -150,8 +109,6 @@ $\ZF$ને સાબિત કરી શકતો નથી તે બતાવ
 જો $\Z$ + ``દરેક સુક્રમ અનન્ય ક્રમવાચક સંખ્યા સાથે
 ક્રમ-એકરૂપ છે'' સુસંગત હોય, તો તે પ્રતિસ્થાપનનો
 કોઈક કિસ્સો સાબિત કરી શકતું નથી.
-
-
 
 	%	By assumption, $\psi^{V_\alpha}$ has the form: 
 	%	\[

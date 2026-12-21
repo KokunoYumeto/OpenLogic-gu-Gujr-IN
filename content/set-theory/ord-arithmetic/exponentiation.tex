@@ -21,18 +21,9 @@ $\Setabs{\gamma \in
 $f(\gamma_0) < g(\gamma_0)$, જ્યાં
 $\gamma_0 = \text{max}\Setabs{\gamma \in \alpha}{f(\gamma) \neq
 g(\gamma)}$. પછી $\ordexpo{\alpha}{\beta}$ને
-$\ordtype{\text{finfun}(\beta, \alpha), \sqsubset}$
+$\ordtype{\text{finfun}(\alpha, \beta), \sqsubset}$
 તરીકે વ્યાખ્યાયિત કરી શકીએ. પોટર આ સ્પષ્ટ વ્યાખ્યા
 વાપરે છે અને તરત જ સમજાવે છે:
-\sourcecorrection{OLMD-132}{મૂળમાં
-$\text{finfun}(\alpha,\beta)$ એ $\alpha$થી
-$\beta$ સુધીનાં મર્યાદિત આધારવાળાં ફલનો છે,
-પરંતુ તેનો ક્રમપ્રકાર $\ordexpo{\alpha}{\beta}$
-લખાયો છે. આ ફલનોનો ઊલટો-શબ્દકોશક્રમ
-$\ordexpo{\beta}{\alpha}$ આપે છે. તેથી અહીં
-$\ordexpo{\alpha}{\beta}$ માટે
-$\text{finfun}(\beta,\alpha)$ લીધો છે; છેલ્લાં
-સ્વાધ્યાયમાં પણ એ જ સુધારો છે.}
 \begin{quote}
 	આ ક્રમની પસંદગી માત્ર યોગ્ય પુનરાવર્તી શરત
 	સંતોષતી ક્રમવાચક ઘાતક્રિયાની વ્યાખ્યા મેળવવાની
@@ -53,16 +44,8 @@ $\beta$ની નકલ'' તરીકે અને ગુણાકારને
 \begin{align*}
 	\ordexpo{\alpha}{0} &= 1\\
 	\ordexpo{\alpha}{\beta\ordplus 1} &=\ordexpo{\alpha}{\beta} \ordtimes \alpha\\
-	\ordexpo{\alpha}{\beta} &= \bigcup_{0 < \delta < \beta}\ordexpo{\alpha}{\delta}& & \text{જો $\beta$ સીમા ક્રમવાચક સંખ્યા હોય}
+	\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{જો $\beta$ સીમા ક્રમવાચક સંખ્યા હોય}
 \end{align*}
-\sourcecorrection{OLMD-133}{મૂળના સીમા-યોગગણમાં
-$\delta=0$નો ઘાત $1$ સામેલ હોવાથી
-$\ordexpo{0}{\omega}=1$ મળે છે; પરંતુ
-$\text{finfun}(\omega,0)$ ખાલી હોવાથી તેનો ક્રમપ્રકાર $0$ છે.
-સીમા-યોગગણમાં $0<\delta$ની શરત ઉમેરી છે. શૂન્ય આધાર
-માટે હવે સીમા ઘાત $0$ મળે છે; અશૂન્ય આધાર માટે
-$\ordexpo{\alpha}{0}=1\leq\ordexpo{\alpha}{1}$ હોવાથી
-આ ફેરફાર સીમા ઘાતનું મૂલ્ય બદલતો નથી.}
 \end{defn}
 
 આપણે \emph{ગણસિદ્ધાંતીઓ તરીકે} કામ કરતા હોત,
@@ -78,14 +61,10 @@ $\ordexpo{2}{\omega} =
 
 \begin{prob}
 અનંતાતીત અનુમાનથી સાબિત કરો કે જો
-$\ordexpo{\alpha}{\beta} = \ordtype{\text{finfun}(\beta, \alpha),
+$\ordexpo{\alpha}{\beta} = \ordtype{\text{finfun}(\alpha, \beta),
 \sqsubset}$ વ્યાખ્યાયિત કરીએ, તો
 \olref[sth][ord-arithmetic][expo]{ordexporecursion}નાં
 પુનરાવર્તી સમીકરણો મળે છે.
-\sourcecorrection{OLMD-134}{મૂળના આ સ્વાધ્યાયમાં
-પણ OLMD-132 મુજબ $\text{finfun}$ના આર્ગ્યુમેન્ટોનું સ્થાન
-સુધાર્યું છે. OLMD-133માં સીમા-સમીકરણ પણ સુધાર્યું
-હોવાથી હવે શૂન્ય આધાર સહિત આ સ્વાધ્યાય માન્ય છે.}
 \end{prob}
 
 \end{document}

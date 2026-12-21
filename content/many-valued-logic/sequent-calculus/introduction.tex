@@ -19,27 +19,18 @@
 
 હવે યાદ કરો કે સિક્વન્ટ
 \begin{align*}
-    !A_1, \dots, !A_m & \Sequent !B_1, \dots, !B_n
+    !A_1, \dots, !A_n & \Sequent !B_1, \dots, !B_n
 \intertext{નું અર્થઘટન નીચેના !!{formula} તરીકે થઈ શકે છે:}
     (!A_1 \land \cdots \land !A_m) & \lif (!B_1 \lor \cdots \lor
 !B_n)
 \end{align*}
-\sourcecorrection{OLMV-017}{સ્થિર અંગ્રેજી મૂળ
-સિક્વન્ટની ડાબી બાજુનો છેલ્લો ક્રમસૂચક $n$ લખે છે,
-પણ તરત નીચેના અર્થઘટનમાં ડાબી બાજુ માટે $m$ વાપરે છે.
-બંને બાજુની લંબાઈ સ્વતંત્ર રહે તે માટે અહીં ડાબે
-$!A_1,\dots,!A_m$ અને જમણે $!B_1,\dots,!B_n$ રાખ્યા છે.}
 બીજા શબ્દોમાં, !!^a{valuation}~$\pAssign{v}$ સિક્વન્ટ
 $\Gamma \Sequent \Delta$ને \emph{સંતોષે છે} જો અને માત્ર જો
 કોઈ $!A \in \Gamma$ માટે $\pValue{v}(!A) = \False$ હોય
 અથવા કોઈ $!A \in \Delta$ માટે $\pValue{v}(!A) = \True$ હોય.
 આ અર્થઘટન મુજબ આરંભિક સિક્વન્ટો $!A \Sequent !A$
 હંમેશા સંતોષાય છે, કારણ કે $\pValue v(!A) = \True$ અથવા
-$\pValue{v}(!A) = \False$ હોય છે.
-\sourcecorrection{OLMV-018}{સ્થિર અંગ્રેજી મૂળ
-આરંભિક સિક્વન્ટ અંગેના અસત્ય-કિસ્સામાં
-\texttt{\textbackslash pValue}નું મૂલ્યાંકન-ચલ $v$
-છોડી દે છે. બંને વિકલ્પોમાં એ જ $v$ રાખ્યું છે.}
+$\pValue(!A) = \False$ હોય છે.
 
 અહીં બાજુનાં સૂત્રો $\Gamma$ અને $\Delta$ છોડી દઈને
 $\Log{LK}$માં પ્રેરણ સંયોજકના અનુમાન-નિયમો આપ્યાં છે:

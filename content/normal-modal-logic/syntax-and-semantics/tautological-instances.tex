@@ -73,7 +73,7 @@ $\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ�
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{$\mSat{M}{}[w]$ની વ્યાખ્યા મુજબ}.
+        &\qquad \text{$\pSat{v}{}$ની વ્યાખ્યા મુજબ}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -124,7 +124,7 @@ $\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ�
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
+        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
         \text{ક્યાં તો } \pSat{v}{!B} \text{ અને } \pSat{v}{!C}\\
         & \text{અથવા } \pSat/{v}{!B} \text{ અને } \pSat/{v}{!C}\\
         &\qquad \text{$\pSat{v}{}$ની વ્યાખ્યા મુજબ}\\
@@ -145,18 +145,6 @@ $\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ�
       \end{align*}}}{}
   \end{enumerate}
   \end{proof}
-\begin{editorial}
-\textbf{OLREA-099.} આધારકિસ્સામાં અચલ $\lfalse$ સંતોષાતું નથી, એટલે $\pSat/{v}{\lfalse}$ અને $\mSat/{M}{\lfalse}[w]$ બંને વિધાનો સાચાં છે.
-\end{editorial}
-\sourcecorrection{OLMD-007}{સ્થિર અંગ્રેજી મૂળમાં
-નકારનો આગમન-કિસ્સો \texttt{prvFalse} હેઠળ મૂકાયો છે;
-અહીં એ જ પ્રમાણ \texttt{prvNot} હેઠળ મૂક્યું છે.}
-\sourcecorrection{OLMD-008}{દ્વિપક્ષીયના આગમન-કિસ્સાની
-પ્રથમ સમતામાં મૂળે \texttt{lif} લખાયેલું છે; કિસ્સાના
-સૂત્ર અને અંતિમ સમતા પ્રમાણે તેને \texttt{liff} કર્યું છે.}
-\sourcecorrection{OLMD-009}{નકારના કિસ્સાની અંતિમ
-સમતાનું કારણ મૂળે \texttt{pSat}ની વ્યાખ્યા કહે છે;
-તે ખરેખર નિદર્શનની \texttt{mSat} સત્યતા-વ્યાખ્યા છે.}
 
 \begin{prop}\ollabel{prop:valid-taut}
   પુનરુક્તિના બધા પ્રતિસ્થાપન દૃષ્ટાંતો માન્ય છે.

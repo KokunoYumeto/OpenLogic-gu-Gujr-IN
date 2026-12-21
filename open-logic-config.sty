@@ -13,19 +13,67 @@
 \setlocalecaption{gujarati}{photocredits}{ફોટોગ્રાફનો શ્રેય}
 \setlocalecaption{gujarati}{history}{ઐતિહાસિક નોંધો}
 \setlocalecaption{gujarati}{reading}{વધુ વાંચન}
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{theorem}{\mbox{પ્રમેય}}
+\else
 \setlocalecaption{gujarati}{theorem}{પ્રમેય}
+\fi
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{example}{\mbox{ઉદાહરણ}}
+\else
 \setlocalecaption{gujarati}{example}{ઉદાહરણ}
+\fi
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{definition}{\mbox{વ્યાખ્યા}}
+\else
 \setlocalecaption{gujarati}{definition}{વ્યાખ્યા}
+\fi
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{lemma}{\mbox{લેમા}}
+\else
 \setlocalecaption{gujarati}{lemma}{લેમા}
+\fi
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{proposition}{\mbox{વિધાન}}
+\else
 \setlocalecaption{gujarati}{proposition}{વિધાન}
+\fi
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{corollary}{\mbox{ઉપસિદ્ધાંત}}
+\else
 \setlocalecaption{gujarati}{corollary}{ઉપસિદ્ધાંત}
+\fi
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{problem}{\mbox{સ્વાધ્યાય}}
+\else
 \setlocalecaption{gujarati}{problem}{સ્વાધ્યાય}
+\fi
 \setlocalecaption{gujarati}{problems}{સ્વાધ્યાયો}
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{remark}{\mbox{નોંધ}}
+\else
 \setlocalecaption{gujarati}{remark}{નોંધ}
+\fi
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{axiom}{\mbox{સ્વયંસિદ્ધિ}}
+\else
 \setlocalecaption{gujarati}{axiom}{સ્વયંસિદ્ધિ}
+\fi
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{note}{\mbox{નોંધ}}
+\else
 \setlocalecaption{gujarati}{note}{નોંધ}
+\fi
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{case}{\mbox{કિસ્સો}}
+\else
 \setlocalecaption{gujarati}{case}{કિસ્સો}
+\fi
+\ifdefined\zcsetup
+\setlocalecaption{gujarati}{convention}{\mbox{સંકેત-પરંપરા}}
+\else
 \setlocalecaption{gujarati}{convention}{સંકેત-પરંપરા}
+\fi
 \setlocalecaption{gujarati}{listfigure}{આકૃતિઓની સૂચિ}
 \setlocalecaption{gujarati}{listtable}{કોષ્ટકોની સૂચિ}
 \settexttoken{constant}{અચળ}{અચળો}[અચળ][અચળો]
@@ -105,24 +153,17 @@
 \renewcommand{\stagescofin}{\emph{તબક્કાઓ સર્વ-સહઅંતિમ છે}}
 \renewcommand{\TAss}{ધારણા}
 
-\newcommand{\guEditionGloss}[1]{#1}
+
 \newcommand{\guUnaryEquality}{\fn{equality}}
-\newcommand{\guSourcePath}[1]{\nolinkurl{#1}}
-\newcommand{\sourcecorrection}[2]{%
-  \par\smallskip\noindent\textbf{સ્રોત-સુધારો #1.} #2\par\smallskip}
-
-% The OLMD-111 note contains exactly two bare subscripted identifiers.
-% Supply math delimiters to those exact token sequences inside its note;
-% preserve the note's wording and every other source-correction argument.
-\NewCommandCopy\OLPGuOriginalSourceCorrection\sourcecorrection
-\RenewDocumentCommand\sourcecorrection{m +m}{%
- \ifstrequal{#1}{OLMD-111}{%
-  \begingroup\long\def\OLPGuCorrectionBody{#2}%
-  \patchcmd{\OLPGuCorrectionBody}{O_w}{\(O_w\)}{}{\PackageError{olp-gu-layout}{Expected O_w in OLMD-111}{Review this exact source note.}}%
-  \patchcmd{\OLPGuCorrectionBody}{M_1}{\(M_1\)}{}{\PackageError{olp-gu-layout}{Expected M_1 in OLMD-111}{Review this exact source note.}}%
-  \OLPGuOriginalSourceCorrection{#1}{\OLPGuCorrectionBody}\endgroup
- }{\OLPGuOriginalSourceCorrection{#1}{#2}}}
-
 % Shared layout adjustment, applied to all drivers.
 \setlength{\emergencystretch}{3em}
 \ifdefined\setpnumwidth\setpnumwidth{3em}\setrmarg{4em}\fi
+
+% Gujarati has no indefinite article. Preserve the number switch and
+% let the surrounding text supply its own word spaces.
+\renewcommand{\article}[1]{}
+\renewcommand{\Article}[1]{}
+\expandafter\RenewDocumentCommand\csname @printtoken\endcsname{t^ ta m !ts}{%
+  \IfBooleanTF{#1}%
+    {\IfBooleanTF{#4}{\printtoken{P}{#3}}{\printtoken{S}{#3}}}%
+    {\IfBooleanTF{#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}}

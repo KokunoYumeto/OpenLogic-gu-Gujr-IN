@@ -66,7 +66,6 @@ $\LeftR{\land}_1$ અને $\LeftR{\land}_2$ ઉપરાંત
 \UnaryInf$!A \land !B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
-\sourcecorrection{OLMD-300}{મૂળના અંતિમ સંકોચન-પગલામાં મુખ્ય સંયોજન અને બાજુના સંદર્ભ વચ્ચેનો અલ્પવિરામ ખૂટે છે; ઉમેર્યો છે.}
 \end{ex}
 
 એક નિયમથી થતા અનુમાનનું બીજા નિયમોથી અનુકરણ કરવું
@@ -121,7 +120,7 @@ $!A \liff !B$ એ $(!A \lif !B) \land (!B \lif !A)$નું
 \item \Axiom$\Gamma, !A, !B \fCenter \Delta$
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \RightLabel{\LeftR{\liff}}
-\BinaryInf$!A \liff !B, \Gamma \fCenter \Delta$
+\BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \item
 \Axiom$!A, \Gamma \fCenter \Delta, !B$
@@ -130,11 +129,8 @@ $!A \liff !B$ એ $(!A \lif !B) \land (!B \lif !A)$નું
 \BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \end{enumerate}
-\Log{G1c}માં નિષ્પન્નક્ષમ છે. \Log{G3c}માં જમણો નિયમ નિષ્પન્નક્ષમ
-અને બંને નિયમો સ્વીકાર્ય છે તે બતાવો.
-\sourcecorrection{OLMD-301}{મૂળમાં ડાબા દ્વિઅનુસરણ-નિયમનું મુખ્ય સૂત્ર પણ જમણી બાજુ છે. તેને નિષ્કર્ષની ડાબી બાજુ મૂક્યું છે: બંને આધાર અનુક્રમે બંને સૂત્રો સત્ય હોય અને બંને અસત્ય હોય તે કિસ્સા આવરે છે.}
+(ક)~\Log{G1c}માં અને (ખ)~\Log{G3c}માં નિષ્પન્નક્ષમ છે.
 \end{prob}
-
 
 \begin{ex}\ollabel{ex:weak-adm}
 \Log{G1c}નો $\RightR{\Weakening}$ નિયમ,
@@ -148,14 +144,10 @@ $!A \liff !B$ એ $(!A \lif !B) \land (!B \lif !A)$નું
 સાબિતીનો વિચાર સરળ છે:~\Log{G3c}માં
 આધાર $\Gamma \Sequent \Delta$ની !!a{proof}~$\pi$ છે એમ ધારો.
 $\pi$ના દરેક સિક્વન્ટના ઉત્તરાંગમાં !!{formula}~$!A$ ઉમેરો.
-પરિમાણકના નિયમો હોય, તો પહેલાં તેમની આઇગનચલ-અચળોને
-$!A$માં ન આવતા તાજા અચળોથી બદલી લઈએ;
-આ નામબદલી સાબિતીની સંરચના કે ઊંચાઈ બદલતી નથી.
-પછી સ્વયંસિદ્ધો સ્વયંસિદ્ધ જ રહે છે;
+સ્વયંસિદ્ધો સ્વયંસિદ્ધ જ રહે છે.
 યોગ્ય અનુમાનો પણ યોગ્ય અનુમાન જ રહે છે.
-નવી !!{proof}નો અંતિમ સિક્વન્ટ $\Gamma \Sequent
+નવી !!{proof}નો અંતિમ !!{formula} $\Gamma \Sequent
 \Delta, !A$ છે.
-\sourcecorrection{OLMD-302}{મૂળ નવી સાબિતીના આ અંતને સૂત્ર કહે છે, પરંતુ દર્શાવેલું પદ આખું સિક્વન્ટ છે. તે પ્રમાણે અહીં અંતિમ સિક્વન્ટ કહ્યું છે.}
 
 પરંતુ $\RightR{\Weakening}$ નિયમ~\Log{G3c}માં નિષ્પન્નક્ષમ નથી.
 તે હોય એમ ધારો: ફક્ત~\Log{G3c}ના સ્વયંસિદ્ધો અને નિયમો,
@@ -235,10 +227,9 @@ $\RightR{\Weakening}$ અને $\LeftR{\Weakening}$ના કિસ્સામ
   $\Gamma \Sequent \Delta, !A$ની \Log{G3c}-!!{proof} $\pi'$ મળે.
   $n$ પર આગમનથી સાબિતી કરીએ.
   $n=0$ હોય, તો $\pi$ ફક્ત સ્વયંસિદ્ધ $\Gamma \Sequent \Delta$ છે
-  (સામાન્ય ઓળખ-સ્વયંસિદ્ધના કિસ્સામાં કોઈ આણ્વિક $!C$
+  (એટલે કે કોઈ આણ્વિક $!C$
   બંને $\Gamma$ અને~$\Delta$માં આવે છે);
   $\Gamma \Sequent \Delta, !A$ પણ સ્વયંસિદ્ધ છે.
-  \sourcecorrection{OLMD-303}{મૂળના આધાર-કિસ્સાના કૌંસમાં ફક્ત આણ્વિક ઓળખ-સ્વયંસિદ્ધનો ઉલ્લેખ છે. G3cના કોષ્ટકમાં અસત્ય ડાબે હોય તે સ્વયંસિદ્ધ પણ છે; તેની જમણી બાજુ સૂત્ર ઉમેરવાથી તે પણ સ્વયંસિદ્ધ રહે છે. આ બીજો આધાર-કિસ્સો અહીં સ્પષ્ટ નોંધ્યો છે.}
   $n = \pheight{\pi} >0$ હોય,
   તો !!{proof}~$\pi$નું છેલ્લું અનુમાન હોય.
   વપરાયેલા નિયમ પ્રમાણે કિસ્સા જુદા પાડીએ.

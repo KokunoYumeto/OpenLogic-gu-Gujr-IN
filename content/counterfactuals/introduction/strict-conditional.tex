@@ -24,14 +24,14 @@ $(!A \strictif !B) \lor (!B \strictif !A)$ માન્ય નથી. કડક 
 વિધાન $!A \strictif !B$, $\lnot !A \lor !B$ને સમતુલ્ય પણ નથી;
 એટલે તે સત્યતાફલનલક્ષી નથી.
 
-અહીં \Log{S5}ના પરિપ્રેક્ષ્યમાં નીચેના સંબંધો મળે છે:
+આપણને મળે છે:
 \begin{align}
   !A \strictif !B & \Entails \lnot !A \lor !B
   \text{ પરંતુ:}\\
   \lnot !A \lor !B & \Entails/ !A \strictif !B\\
   !B & \Entails/ !A \strictif !B\\
   \lnot !A & \Entails/ !A \strictif !B\\
-  \lnot(!A \strictif !B) & \Entails/ !A \land \lnot !B
+  \lnot(!A \lif !B) & \Entails/ !A \land \lnot !B
   \text{ પરંતુ:}\\
   !A \land \lnot !B & \Entails \lnot(!A \strictif !B)
   \intertext{તેમ છતાં કડક શરતી વિધાન પર મોડસ પોનેન્સનો નિયમ લાગુ પડે છે:}
@@ -46,7 +46,6 @@ $(!A \strictif !B) \lor (!B \strictif !A)$ માન્ય નથી. કડક 
   !A \strictif !B & \Entails \lnot !B \strictif \lnot !A\\
   \lnot !B \strictif \lnot !A & \Entails !A \strictif !B
 \end{align}
-\sourcecorrection{OLMD-108}{મૂળમાં પાંચમી ફલિતતા-પંક્તિએ ભૌતિક સંયોજક મૂક્યો છે; તે રૂપ માટે દર્શાવેલી અ-ફલિતતા ખોટી છે, તેથી અહીં કડક સંયોજક મૂક્યો છે.}
 
 \begin{prob}
   કડક શરતી વિધાન માટે માન્ય ન હોય એવા ફલિતતા-સંબંધોના
@@ -79,7 +78,7 @@ $(!A \strictif !B) \lor (!B \strictif !A)$ માન્ય નથી. કડક 
 તેમ છતાં કડક શરતી વિધાનના પોતાના ``વિરોધાભાસો'' છે. અસત્ય પૂર્વપક્ષ
 અથવા સત્ય પરિણામ ધરાવતું ભૌતિક શરતી વિધાન સત્ય હોય છે; તેવી જ રીતે
 \emph{અનિવાર્યપણે} અસત્ય પૂર્વપક્ષ અથવા અનિવાર્યપણે સત્ય પરિણામ ધરાવતું
-કડક શરતી વિધાન સત્ય હોય છે. વધુમાં, \Log{S5}માં દરેક સત્ય કડક શરતી
+કડક શરતી વિધાન સત્ય હોય છે. વધુમાં, દરેક સત્ય કડક શરતી
 વિધાન અનિવાર્યપણે સત્ય છે અને દરેક અસત્ય કડક શરતી વિધાન અનિવાર્યપણે
 અસત્ય છે. બીજા શબ્દોમાં,
 \begin{align}

@@ -10,13 +10,12 @@
 
 \olsection{સિક્વન્ટો સાથેનું સ્વાભાવિક નિગમન: \Log{N2c} અને~\Log{N2i}}
 
-\Log{N1c} અથવા~\Log{N1i}માંની
+\Log{G1c} અથવા~\Log{G1i}માંની
 !!^a{proof}~$\delta$
 બતાવે છે કે તેનું
 અંતિમ-!!{formula}~$!A$
 તેની ખુલ્લી ધારણાઓમાંથી
 ફલિત થાય છે.
-\sourcecorrection{OLMD-237}{મૂળમાં અહીં G1c/G1i લખાયું છે, પણ ખુલ્લી ધારણાવાળી સૂત્ર-સાબિતીઓની ચર્ચા N1c/N1i અંગે છે; G1 તંત્ર સિક્વન્ટ-કલનનાં છે.}
 જો~$\Gamma$ એવા
 !!{formula}s~$!B$નો
 ગણ હોય કે~$!B^x$
@@ -100,8 +99,7 @@ $\delta \Proves \Gamma
 $!B$ અને~$!A(a)$
 હાજર ન હોય તોપણ
 એ નિયમો યોગ્ય રીતે
-લાગુ પાડી શકાય છે. આ જ પરિપાટી \Log{N2c}ના \FalseCl{}ને પણ લાગુ પડે છે:
-તેની દર્શાવેલી નકારેલી ધારણા આધારવિધાનના સંદર્ભમાં ગેરહાજર હોઈ શકે છે.
+લાગુ પાડી શકાય છે.
 
 \begin{prop}
 જો~$\delta$ એ~$!A$ની
@@ -180,7 +178,6 @@ $\Gamma \Sequent !A$ની
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  \sourcecorrection{OLMD-238}{મૂળના આ N2 વૃક્ષમાં પૂર્વાંગમાં $x:B$ લખાયું છે; તરતની દલીલ અને ચિહ્નિત સૂત્રની વ્યાખ્યા પ્રમાણે $x:!B$ જોઈએ.}
   જો~$!B^x$,
   $\delta_1$ની ખુલ્લી
   ધારણા ન હોય,
@@ -263,19 +260,15 @@ $x:!B \in \Gamma$
   \DisplayProof
   \]
   આગમન-પરિકલ્પનાથી
-  \Log{N1c} (\Log{N1i})
-  માં~$!C$ની
-  !!a{proof}~$\delta_1'$
-  છે. પહેલા કિસ્સામાં
-  $!B^x$ એ તેની
-  ખુલ્લી ધારણા છે;
+  \Log{N1c} (\Log{N1i})માં~$!C$ની !!a{proof} છે.
+  પહેલા કિસ્સામાં $!B^x$ એ~$\delta'$ની ખુલ્લી ધારણા છે,
   બીજામાં નથી.
   !!{proof}~$\delta'$ને
   આ રીતે લઈ શકાય:
   \[
   \bottomAlignProof
   \AxiomC{$\Discharge{!B}{x}$}
-  \RightLabel{$\delta_1'$}
+  \RightLabel{$\delta_1$}
   \DeduceC{$!C$}
   \DischargeRule{\Intro{\lif}}{x}
   \UnaryInfC{$!B \lif !C$}
@@ -283,14 +276,13 @@ $x:!B \in \Gamma$
   \quad\text{ અથવા }\quad
   \bottomAlignProof
   \AxiomC{}
-  \RightLabel{$\delta_1'$}
+  \RightLabel{$\delta_1$}
   \DeduceC{$!C$}
   \RightLabel{\Intro{\lif}}
   \UnaryInfC{$!B \lif !C$}
   \DisplayProof
   \]
   અનુક્રમે.
-  \sourcecorrection{OLMD-239}{મૂળના અંતિમ બે N1 વૃક્ષોમાં $\delta_1$ લખાયું છે, જે N2 ઉપસાબિતી છે; આગમનથી મળતી N1 સાબિતી $\delta_1'$ છે. પહેલીમાં $!B^x$ ખુલ્લું છે તે પણ એ જ ઉપસાબિતી માટે કહેવાય છે.}
 \end{proof}
 
 \end{document}

@@ -12,7 +12,7 @@
 
 વિલિયમ ક્રેગનું અંતર્વેશન પ્રમેય કહે છે:
 જો $!A \Entails !B$, તો એવું
-!!a{formula}~$!C$ (\emph{અંતર્વેશક}) છે કે
+!!a{sentence}~$!C$ (\emph{અંતર્વેશક}) છે કે
 $!A \Entails !C$ અને $!C \Entails !B$.
 મહત્ત્વની વાત એ છે કે અંતર્વેશક~$!C$
 એવો પસંદ કરી શકાય કે આ~$!C$માં આવતાં
@@ -106,8 +106,7 @@ $\Log{G3c} \Proves !C,
   જો $n=0$, તો
   $\maeh{\Gamma_1}{\Gamma_2} \Sequent
   \maeh{\Delta_1}{\Delta_2}$
-  સ્વયંસિદ્ધ છે. પહેલાં તે પરમાણ્વીય ઓળખ-સ્વયંસિદ્ધ છે એમ ધારો;
-  તેથી કોઈ પરમાણ્વીય !!{formula}~$!A$ એ
+સ્વયંસિદ્ધ છે અને કોઈ પરમાણ્વીય !!{formula}~$!A$ એ
   $\Gamma_1, \Gamma_2$ તથા
   $\Delta_1, \Delta_2$ બંનેમાં આવે છે.
   ડાબે~$!A$ પહેલા કે બીજા ભાગમાં,
@@ -124,7 +123,7 @@ $\Log{G3c} \Proves !C,
     ડાબે અને જમણે બંને છે.
     $!C, \Gamma_2 \Sequent \Delta_2$
     !!{provable} રહે તેની ખાતરી માટે
-    $!C \ident \lfalse$ લેવું એક વિકલ્પ છે.
+    $!C \ident \lfalse$ લેવું એ જ એકમાત્ર વિકલ્પ છે.
     \item $!A \in \Gamma_1$ અને
     $!A \in \Delta_2$. ત્યારે
     $\Gamma_1 \Sequent \Delta_1, !A$
@@ -136,8 +135,7 @@ $\Log{G3c} \Proves !C,
     $!A, \Gamma_1 \Sequent \Delta_1$
     અને $\Gamma_2 \Sequent \Delta_2, !A$
     સ્વયંસિદ્ધ હોય, પરંતુ તેમાં~$!A$
-    ખોટી બાજુએ છે. આ સ્વયંસિદ્ધો~$!A$ અંતર્વેશક બને તે માટે જરૂરી
-    બે સિક્વન્ટો સીધા આપતાં નથી. તેના બદલે
+    ખોટી બાજુએ છે. એટલે $!A$ અંતર્વેશક નથી. તેમ છતાં
     $\RightR{\lnot}$ અને
     $\LeftR{\lnot}$ વડે
     $\Gamma_1 \Sequent \Delta_1, \lnot!A$
@@ -201,8 +199,8 @@ $\Log{G3c} \Proves !C,
     આપણી છે. સક્રિય સૂત્ર બીજા
     ભાગમાં મૂક્યું હોય તોય
     આગમન-પૂર્વધારણા લાગુ પડે,
-    પરંતુ આગમન-પૂર્વધારણાથી મળેલો અંતર્વેશક નીચે જરૂરી બે સિક્વન્ટો
-    સીધા આપતો નથી (કસરત: આ રચના અજમાવી જુઓ).
+    પરંતુ ત્યારે આપણે અંતર્વેશક શોધી શકીશું નહીં
+    (કસરત: પ્રયત્ન કરી જુઓ).
 
     પહેલાં~$\lnot !A$ પહેલા ભાગમાં
     હોય તે સ્થિતિ લો.
@@ -455,9 +453,8 @@ $\Log{G3c} \Proves !C,
     $\RightR{\lforall}$ લગાવતાં
     $\Gamma_1 \Sequent \Delta_1,
     \lforall[x][!A(x)], !C_1$ મળે છે.
-    (સ્વચલ-શરત પૂરી છે: મૂળ નિયમ તેના નિષ્કર્ષમાંથી $c$ને બાકાત રાખે છે,
-    અને નીચેની ભાષાઓના છેદની દલીલ ઉમેરાયેલા સંદર્ભ $!C_1$માંથી પણ
-    $c$ને બાકાત રાખે છે.)
+    (સ્વચલ-શરત પૂરી થાય છે, કારણ કે~$\pi$ના અંતે
+    \RightR{\lforall}ના નિયમમાં તે પહેલેથી જ પૂરી થતી હતી.)
     તેથી
     $\Lang L(!C_1) \subseteq
     \Lang L(\Gamma_1, \Delta_1, \lforall[x][!A(x)])
@@ -521,13 +518,8 @@ $\Log{G3c} \Proves !C,
     \lexists[x][!A(x)], !A(t))
     \cap \Lang L(\Gamma_2, \Delta_2)$ મળે છે.
     યાદ કરો કે !!{function}s નથી.
-    પદ~$t$ ચલ હોઈ શકે; એ
-    ભાષામાં નવું અતાર્કિક ચિહ્ન ઉમેરતું નથી,
-    એટલે એ કિસ્સામાં અંતર્વેશક સીધો ચાલે.
-    અચળના કિસ્સામાં તે
-    !!a{constant} છે, એટલે
+    એટલે પદ~$t$ માત્ર !!a{constant} જ હોઈ શકે, એટલે કે
     $t \ident b$.
-    \sourcecorrection{OLMD-206}{મૂળ લખાણમાં !!{function}s ન હોવાથી $t$ માત્ર અચળ છે એવો દાવો છે; ચલ પણ પદ છે, પરંતુ તે અંતર્વેશકની અતાર્કિક શબ્દાવલી વધારતું નથી. નીચેની અચળ-વિભાગની દલીલ યથાવત્ છે.}
     જો $b \notin \Lang L(!C_1)$
     અથવા
     $b \in \Lang L(\Gamma_1, \Delta_1,
@@ -542,8 +534,7 @@ $\Log{G3c} \Proves !C,
     \lexists[x][!A(x)])
     \cap \Lang L(\Gamma_2, \Delta_2)$ હોય તો?
     પહેલાં~$!C_1$માં~$b$ના
-    દરેક દૃષ્ટાંતને એવા નવા !!a{variable}~$y$થી બદલી,
-    જે~$!C_1$માં મુક્ત કે બદ્ધ રીતે આવતો ન હોય,
+    દરેક દૃષ્ટાંતને !!a{variable}~$y$થી બદલીને
     $!C_1 \ident \Subst{!C_1'}{b}{y}$
     લખી શકાય, જ્યાં~$!C_1'$માં~$b$
     આવતો નથી. વધુમાં, કાં તો
@@ -672,7 +663,10 @@ $\Log{G3c} \Proves !C,
 \Gamma, \Gamma'
 & \Entails \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff
 R'(x_1, \dots, x_n))]],
-\intertext{અહીં $\Gamma'$ એ $\Gamma$માં $R$ના બધા દૃષ્ટાંતોને $R' \notin \Lang L$થી બદલીને મળ્યું છે. $\Gamma$ એ $R$ને \emph{સ્પષ્ટ રીતે વ્યાખ્યાયિત કરે છે} ત્યારે અને માત્ર ત્યારે જ જ્યારે $R$ ન ધરાવતું એવું $!A(x_1, \dots, x_n)$ છે કે}
+  \intertext{અહીં $\Gamma'$ એ $\Gamma$માં $R$નાં બધાં સ્થાનોને
+  $R' \notin \Lang L$થી બદલીને મળ્યું છે. $\Gamma$ એ $R$ને
+  \emph{સ્પષ્ટ રીતે વ્યાખ્યાયિત કરે છે} ત્યારે અને માત્ર ત્યારે જ
+  જ્યારે એવું કોઈ~$!A(x_1, \dots, x_n)$ હોય જેમાં~$R$ ન હોય અને}
 \Gamma &\Entails
 \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1,
 \dots, x_n))]].
@@ -694,32 +688,28 @@ R'(x_1, \dots, x_n))]],
   વ્યાખ્યાયિત કરે છે.
   ઉપર મુજબ~$R'$ અને~$\Gamma'$
   લો તથા
-  $\Lang L' = (\Lang L \setminus \{R\}) \cup \{R'\}$ ને
-  નામબદલેલી આસપાસની ભાષા લો, જેથી $\Lang L(\Gamma') \subseteq \Lang L'$.
+  $\Lang L' = \Lang L(\Gamma') = \Lang L \setminus \{R\}
+  \cup \{R'\}$ લો.
   પૂર્વધારણાથી મળે છે:
   \begin{align*}
     \Gamma, \Gamma' & 
     \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) 
     \liff R'(x_1, \dots, x_n))]]
-  \intertext{$c_1$, \dots,~$c_n$ એ પરસ્પર જુદાં અને $\Gamma$માં ન આવતાં !!{constant}s હો. ઉલટાવી શકવાના ઉપપ્રમેયથી મળે છે:}
+  \intertext{$c_1$, \dots,~$c_n$ એ $\Gamma$માં ન આવતાં !!{constant}s હો. ઉલટાવી શકવાના ઉપપ્રમેયથી મળે છે:}
     \Gamma, \Gamma', R(c_1,\dots,c_n) & \Sequent  R'(c_1, \dots, c_n)
   \intertext{માએહારાનું ઉપપ્રમેય આના પર લગાવો:}
     \maeh{\Gamma, R(c_1,\dots,c_n)}{\Gamma'} & \Sequent
       \maeh{\ }{R'(c_1, \dots, c_n)}
-  \intertext{ત્યારે અંતર્વેશક મળે છે, જેને $!A(c_1,\dots,c_n)$ લખીએ.
-  વિશિષ્ટ અચળો $c_i$ને એકસાથે ચલો $x_i$થી બદલતાં $!A(x_1,\dots,x_n)$
-  મળે છે; પહેલાં બદ્ધ ચલોની નામબદલી કરીને ચલ પકડાઈ જતું ટાળીએ. ત્યારે}
+  \intertext{એવું~$!A \ident !A(x_1, \dots, x_n)$ મળે કે}
     \Gamma, R(c_1,\dots,c_n) & \Sequent !A(c_1, \dots, c_n) \\
     !A(c_1, \dots, c_n), \Gamma' & \Sequent R'(c_1, \dots, c_n)
-  \intertext{આ બંનેની !!{proof}s છે. અંતર્વેશક $!A(c_1,\dots,c_n)$ની ભાષા
-  $\bigl(\Lang L(\Gamma) \setminus \{R\}\bigr) \cup \{c_1,\dots,c_n\}$માં
-  સમાવિષ્ટ છે. ખાસ કરીને $!A$માં $R$ કે $R'$ નથી. બીજા સિક્વન્ટની !!{proof}માં $R'$ને સર્વત્ર $R$થી બદલો; ત્યારે આની !!a{proof} મળે છે:}
+  \intertext{આ બંનેની !!{proof}s છે. કારણ કે $\Lang L(!A) = \Lang L_1 \cap
+  \Lang L_2 = \Lang L(\Gamma) \setminus \{R\}$, $!A$માં~$R$ નથી.
+  બીજા સિક્વન્ટની !!{proof}માં $R'$ને સર્વત્ર $R$થી બદલો.
+  આમ આની !!a{proof} મળે છે:}
     !A(c_1, \dots, c_n), \Gamma & \Sequent R(c_1, \dots, c_n)
   \end{align*}
-  \sourcecorrection{OLMD-207}{મૂળમાં અંતર્વેશકની ભાષા સામાન્ય ભાષાના બરાબર છે અને અપરિભાષિત $L_1,L_2$ વાપરે છે; ઉપપ્રમેય માત્ર સમાવેશ આપે છે, જે અહીં પૂરતો છે.}
-  દરેક દિશામાં \RightR{\lif} લગાવી, પછી $\liff$ની સામાન્ય વ્યાખ્યા
-  મુજબ \RightR{\land}થી બંને અનુબંધોને જોડો અને ક્રમશઃ
-  \RightR{\lforall} લગાવી આની !!a{proof} મેળવો:
+  \RightR{\lif} અને \RightR{\lforall} લગાવી આની !!a{proof} મેળવો:
   
   \[
     \Gamma \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1, \dots, x_n))]].
@@ -728,17 +718,15 @@ R'(x_1, \dots, x_n))]],
   $!A(x_1, \dots, x_n)$
   એ~$\Gamma$માં~$R$ને
   સ્પષ્ટ રીતે વ્યાખ્યાયિત કરે છે.
-  \sourcecorrection{OLMD-209}{મૂળ અંતિમ વાક્યમાં $!R$ લખાયું છે, જ્યારે $R$ અહીં વ્યાખ્યાયિત થતું વિધેયચિહ્ન છે.}
 \end{proof}
 
 અંતર્વેશનને સમકક્ષ ત્રીજું પરિણામ
 (જેને પણ માએહારાના ઉપપ્રમેયથી
 સાબિત કરી શકાય) આ છે:
-જો બે સુસંગત સિદ્ધાંતો~$\Gamma_1$ અને~$\Gamma_2$માં એવો
-સિદ્ધાંત~$\Gamma$ સમાયેલો હોય જે સંપૂર્ણ સામાન્ય ભાષા
-$\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$ના દરેક !!{sentence}
-સાપેક્ષ પૂર્ણ હોય, તો $\Gamma_1 \cup \Gamma_2$ સુસંગત છે.
-\sourcecorrection{OLMD-210}{મૂળમાં $\Lang L(\Gamma)$ને માત્ર સામાન્ય ભાષાનો ઉપગણ કહે છે; આગળની પૂર્ણતાની દલીલ દરેક સામાન્ય-ભાષાના વાક્ય પર ચાલે છે, તેથી અહીં ભાષાઓની સમાનતા જરૂરી છે.}
+જો બે સુસંગત સિદ્ધાંતો~$\Gamma_1$ અને~$\Gamma_2$માં
+$\Lang L(\Gamma) \subseteq \Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$
+ભાષાનો પૂર્ણ સિદ્ધાંત~$\Gamma$ સમાયેલો હોય, તો
+$\Gamma_1 \cup \Gamma_2$ સુસંગત છે.
 
 યાદ કરો: પૂર્ણ સિદ્ધાંત એવો છે કે તેની
 ભાષાના દરેક !!{sentence}~$!A$ માટે
@@ -755,9 +743,7 @@ $\Gamma_1 \Entails !A$ અને
 $\Gamma_2 \Entails \lnot !A$
 બંને હોઈ શકે નહીં.
 વિરોધ માટે માનો કે એવું~$!A$ છે.
-$\Gamma_1 \Entails !A$ છે;
-આથી પૂર્ણતા મુજબ
-$\Gamma \Entails !A$ જ હોવું જોઈએ.
+જો $\Gamma_1 \Entails !A$, તો $\Gamma \Entails !A$.
 
 નહીં તો~$\Gamma$ની પૂર્ણતાથી
 $\Gamma \Entails \lnot !A$,
@@ -769,10 +755,8 @@ $\Gamma_1 \Entails \lnot !A$ પણ,
 અને $\Gamma \subseteq \Gamma_2$
 હોવાથી
 $\Gamma_2 \Entails !A$.
-પણ પૂર્વધારણા મુજબ
-$\Gamma_2 \Entails \lnot !A$ પણ છે,
-જે~$\Gamma_2$ની સુસંગતતા સામે છે.
-
+આથી $\Gamma \Entails/ \lnot !A$, નહિતર
+$\Gamma_2$ અસુસંગત હોત.
 
 સાબિતી માટે એટલું જ જરૂરી છે કે
 સામાન્ય

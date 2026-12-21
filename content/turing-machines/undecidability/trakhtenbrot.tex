@@ -20,7 +20,7 @@
   $M$ છેવટે અટકે છે. અટકવાની સમસ્યા અનિર્ણેય
   હોવાથી, આમાંથી પ્રથમ-ક્રમના તર્કનાં !!{sentence}sનું
   પ્રામાણ્ય અને સંતોષ્યતા અનિર્ણેય છે એ ફલિત થાય છે
-  (\cref{tur:und:uns:thm:decision-prob,tur:und:uns:cor:undecidable-sat}).
+  (\zcref{tur:und:uns:thm:decision-prob,tur:und:uns:cor:undecidable-sat}).
 
   પરંતુ વાક્યનું પ્રામાણ્ય અને સંતોષ્યતા કોઈ પણ
   !!{structure}s માટે વ્યાખ્યાયિત છે—સાન્ત હોય કે
@@ -42,8 +42,7 @@
   માનો કે ઇનપુટ~$w$ પર શરૂ થયેલું~$M$,
   $k$ પગલાં પછી અટકે છે. પ્રદેશ
   $\Domain{M'}$ તરીકે $\{0, \dots, n\}$ લો,
-  જ્યાં~$n$ એ~$k+1$ અને~$w$ની લંબાઈથી એક વધુમાંથી
-  મોટું છે, અને મૂકો:
+  જ્યાં~$n$ એ~$k$ અને~$w$ની લંબાઈમાંથી મોટું છે, અને મૂકો:
   \[
     \Assign{\prime}{M'}(x) =
     \begin{cases}
@@ -55,9 +54,6 @@
   અને માત્ર ત્યારે જ્યારે $x < y$ અથવા
   $x = y = n$. બાકીની રીતે $\Struct{M'}$ની
   વ્યાખ્યા~$\Struct{M}$ જેવી જ છે.
-  અટકવાના સમય~$k$ સુધીનાં સંરૂપણો જ વિધાનોમાં રાખો;
-  $k$થી મોટા સમય માટે બધાં $\Obj Q_q$ અને
-  $\Obj S_\sigma$ વિધાનો અસત્ય રાખો.
   $\Struct{M'}$ની વ્યાખ્યા મુજબ,
   \olref[ver]{lem:halt-if-valid}ની સાબિતીની
   જેમ, $\Sat{M'}{!T(M,w)}$. અને આપણે~$M$
@@ -88,11 +84,11 @@
 
   \begin{prob}
     એક જ અવસ્થા~$q_0$ અને એક જ સૂચના
-    $\delta(q_0,\TMblank) = \tuple{q_0,\TMblank,\TMstay}$
+    $\delta(q_0,\TMblank) = \tuple{q,\TMblank,\TMstay}$
     ધરાવતું ટ્યુરિંગ મશીન~$M$ લો.
     $\Domain{M''} = \{0, 1, 2\}$,
     $\Assign{\prime}{M''}(0) =
-    \Assign{\prime}{M''}(1) = 1$ અને
+    \Assign{\prime}{M'}(1) = 1$ અને
     $\Assign{\prime}{M''}(2) = 2$, તથા
     $\Assign{<}{M''} = \{\tuple{0,1}, \tuple{1,1}, \tuple{2,2}\}$
     લો.
@@ -147,7 +143,7 @@
 & \lforall[x][\lforall[y][
     ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
-!A(x', y) \land !B(y'))) \land {}\\
+!A(x, y))) \land {}\\
 & \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
@@ -214,19 +210,16 @@ $\Obj 0$, $\Obj 0'$, \dots{}થી જુદો છે.
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\text{ત્યારે અને માત્ર ત્યારે જ્યારે $x < y$ અથવા $x = y = n$,}
   \end{align*}
-  જ્યાં $n = \max(k+1,\len{w}+1)$ અને~$k$ એ
+  જ્યાં $n = \max(k,\len{w})$ અને~$k$ એ
   એવી સૌથી નાની પગલાંની સંખ્યા છે કે
   ઇનપુટ~$w$ પર શરૂ થયેલું~$M$, $k$ પગલાં
   પછી અટક્યું હોય.
-  ઇનપુટ માટે પણ છેડો અલગ રાખવા
-  $\len{w}+1$ લીધું છે; પાછળના સમયનાં વિધાનો પણ
-  એ જ રીતે અસત્ય છે.
   $\Sat{M'}{!T'(M,w) \land !E(M,w)}$
   તેની ચકાસણી કસરત તરીકે છોડી છે.
 \end{proof}
 
 \begin{prob}
-  $\Sat{M'}{!T'(M,w) \land !E(M,w)}$
+  $\Sat{M'}{!T(M,w) \land E(M,w)}$
   સાબિત કરીને \olref[tur][und][tra]{lem:halts-sat}ની
   સાબિતી પૂર્ણ કરો.
 \end{prob}
@@ -241,21 +234,18 @@ $\Obj 0$, $\Obj 0'$, \dots{}થી જુદો છે.
   પર શરૂ થયેલું~$M$ અટકતું નથી.
   $!T'(M,w) \land !E(M,w)$ને કોઈ નિદર્શ
   જ ન હોય, તો વાત પૂરી. તેથી માનો કે
-  $\Struct{M}$ એ~$!T'(M,w) \land !E(M, w)$નું
+  $\Struct{M}$ એ~$!T(M,w) \land !E(M, w)$નું
   નિદર્શ છે. હવે બતાવવું છે કે તે સાન્ત હોઈ
   શકતું નથી.
 
   \olref[ver]{lem:config}ની જેમ સાબિત કરી
   શકીએ કે ઇનપુટ~$w$ પર શરૂ થયેલું~$M$ જો
-  $n$ પગલાં પહેલાં અટક્યું ન હોય અને
-  $n \ge 1$ હોય, તો $!T'(M,w) \Entails
+  $n$ પગલાં પછી અટક્યું ન હોય, તો $!T'(M,w) \Entails
   !C(M, w, n) \land !B(\num{n})$.
   $M$ ઇનપુટ~$w$ પર અટકતું નથી, તેથી
-  દરેક ધન~$n \in \Nat$ માટે
+  દરેક~$n \in \Nat$ માટે
   $!T'(M,w) \Entails !C(M, w, n) \land
-  !B(\num{n})$. પ્રારંભિક સંરૂપણનું
-  $!C(M,w,0)$ ઇનપુટનાં સ્વયંસિદ્ધ વાક્યોમાંથી
-  અલગથી મળે છે.
+  !B(\num{n})$.
   \olref[rep]{prop:mlessk}થી, દરેક~$k < n$
   માટે $!T'(M,w) \Entails \num{k} < \num{n}$.
   વળી $!B(\num{n}) \Entails
@@ -273,7 +263,7 @@ $\Obj 0$, $\Obj 0'$, \dots{}થી જુદો છે.
 
 \begin{prob}
   ઇનપુટ~$w$ પર શરૂ થયેલું~$M$ જો~$n$
-  પગલાં પહેલાં અટક્યું ન હોય અને~$n \ge 1$,
+  પગલાં પછી અટક્યું ન હોય,
   તો $!T'(M,w) \Entails !B(\num{n})$
   સાબિત કરીને
   \olref[tur][und][tra]{lem:sat-halts}ની સાબિતી
@@ -293,7 +283,7 @@ $\Obj 0$, $\Obj 0'$, \dots{}થી જુદો છે.
   મશીન~$M$ અને ઇનપુટ~$w$ માટે વાક્ય
   $!T'(M,w) \land !E(M,w)$ ગણીને~$F$ વડે
   તેને સાન્ત નિદર્શ છે કે નહીં તે નક્કી કરી
-  શકીએ. \cref{tur:und:tra:lem:halts-sat,tur:und:tra:lem:sat-halts}
+  શકીએ. \zcref{tur:und:tra:lem:halts-sat,tur:und:tra:lem:sat-halts}
   મુજબ એવું નિદર્શ ત્યારે અને માત્ર ત્યારે છે
   જ્યારે ઇનપુટ~$w$ પર શરૂ થયેલું~$M$ અટકે.
   એટલે~$F$ વડે અટકવાની સમસ્યા ઉકેલી શકાય;

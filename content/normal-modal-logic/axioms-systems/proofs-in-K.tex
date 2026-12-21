@@ -73,7 +73,7 @@
     & \qquad $(\Box!A \lif (\Box !B \lif \Box(!A \land !B))))$ & \Taut\\
     7. & $(\Box(!B \lif (!A \land !B)) \lif (\Box!B \lif \Box(!A \land !B))) \lif {}$\\
     & \qquad $(\Box!A \lif (\Box !B \lif \Box(!A \land !B)))$ & \MP, 4, 6\\
-    8. & $(\Box!A \lif (\Box !B \lif \Box(!A \land !B)))$ & \MP, 5, 7\\
+    8. & $\Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \MP, 5, 7\\
     9. & $(\Box!A \lif (\Box !B \lif \Box(!A \land !B))) \lif {}$\\
     & \qquad $((\Box!A \land \Box!B) \lif \Box(!A \land !B))$ & \Taut\\
     10. & $(\Box!A \land \Box!B) \lif \Box(!A \land !B)$ & \MP, 8, 9
@@ -84,12 +84,6 @@
     (p \lif (q \lif r)) & \lif ((p \land q) \lif r)
   \end{align*}
 \end{proof}
-\sourcecorrection{OLREA-110}{સ્થિર અંગ્રેજી મૂળના
-સંયોજનના વિપરીત દિશાના પ્રમાણમાં પંક્તિ $6$નું ખુલતું
-કૌંસ અને પંક્તિઓ $8$, $9$નાં કૌંસ સુસંગત નહોતાં.
-તેમને દર્શાવેલી પુનરુક્તિઓ અને મોડસ પોનેન્સ પ્રમાણે
-સંતુલિત કર્યા છે. અગાઉના પ્રમાણમાં આવશ્યકીકરણની
-પંક્તિઓ માટે મૂળ પંક્તિઓ $1$ અને $5$ પણ સ્પષ્ટ નોંધ્યાં છે.}
 
 \begin{prop}
   \iftag{prvBox}{$\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot

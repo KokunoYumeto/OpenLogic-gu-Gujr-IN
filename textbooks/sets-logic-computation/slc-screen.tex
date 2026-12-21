@@ -1,0 +1,63 @@
+\input{olpkit-before-class}
+\def\OLPScreenEdition{1}
+\documentclass[screen]{../../../../sty/open-logic-book}
+
+\usepackage[all]{nowidow}
+
+\definecolor{OLPcolor}{RGB}{151,86,7}
+\definecolor{OLPdkcolor}{RGB}{104,65,6}
+\definecolor{OLPltcolor}{RGB}{248,203,137}
+
+\def\oljobname{slc}
+
+\newcommand{\olpath}{../../../..}
+
+% load all the Open Logic definitions. This will also load the
+% local definitions in open-logic-sample-config.sty
+
+\input{olpkit-before-olp}
+\input{\olpath/sty/open-logic.sty}
+\input{slc-layout.sty}
+\usepackage[toc,style=index]{glossaries}
+\glsenablehyper\makeglossaries
+\input{olpkit-after-olp}
+
+\input{slc-metadata}
+\input{slc-displays.sty}
+\patchcmd{\OLPscreencover}{\vspace*{1cm}}{\vspace*{.58cm}}{}{\PackageError{OpenLogic}{Unknown cover subtitle position}{}}
+
+% we want all the problems deferred to the very end
+
+\input{\olpath/sty/open-logic-defer.sty}
+
+% load glossary entries
+
+\loadglsentries{include/glossary}
+
+% end preamble
+
+\AtBeginDocument{\renewcommand{\cleartoverso}{\clearpage}\let\cleardoublepage\clearpage}
+\newcommand*{\olpPrintFolio}{}
+\input{slc-production}
+\renewcommand*{\olpCoverPortraitWidth}{0.218}
+\renewcommand*{\olpCoverPortraitSpacing}{0.218}
+\begin{document}
+\raggedbottom
+
+\OLPscreencover{\hfill\hspace{\olpCoverPortraitSpacing\textwidth}\includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}\hfill{}
+
+\hfill{}
+\includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}
+\hfil\includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/turing-circle.pdf}\hfil{}
+\includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/skolem-circle.pdf}
+\hfill{}
+
+\hfill{}
+\includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/noether-circle.pdf}\hspace{\olpCoverPortraitSpacing\textwidth}\hfill{}
+}
+
+% Now load the actual text
+
+\input{slc}
+
+\end{document}

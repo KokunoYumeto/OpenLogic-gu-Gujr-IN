@@ -82,13 +82,7 @@ $\cutrank{\pi} > 0$ (અથવા બંને)
 જ્યારે $\cheight{\pi} = 0$ હોય
 (બંને આધારવિધાન સ્વયંસિદ્ધ હોય), ત્યારે
 કિસ્સા~A અને~B લાગુ પડે છે.
-$\cheight{\pi} > 0$ના કિસ્સા C--Eમાં આવે છે.
-\sourcecorrection{OLREA-190}{મૂળ અહીં કિસ્સા C--D કહે છે,
-પરંતુ બંને છેલ્લાં અનુમાનોમાં કટસૂત્ર મુખ્ય હોય ત્યારે
-નીચેનો કિસ્સો E જરૂરી છે. તેથી સંપૂર્ણ શ્રેણી C--E કરી છે.}
-
-કિસ્સા A અને Bનાં પહેલા સ્વરૂપો સ્વયંસિદ્ધોને પરમાણ્વીય ઓળખ-સ્વયંસિદ્ધો
-માને છે; નીચે આપેલાં વૈકલ્પિક સ્વરૂપો અસત્યતાનાં સ્વયંસિદ્ધોને પણ આવરે છે.
+$\cheight{\pi} > 0$ના કિસ્સા C--Dમાં આવે છે.
 
 \paragraph{કિસ્સો A:}
 કોઈ~$!B$ એ~$\Gamma$ અને~$\Delta$ બંનેમાં છે.
@@ -151,12 +145,11 @@ $!A, !A, \Gamma' \Sequent \Delta$ની
 સ્વીકાર્યતા
 (\olref[seq][inv]{prop:G3c-cont-adm}) વડે
 $\Gamma \Sequent \Delta$ની !!a{proof} મળે છે.
-બીજા કિસ્સામાં~$\pi_1$ એ
+બીજા કિસ્સામાં~$\pi_2$ એ
 $\Gamma \Sequent \Delta', !A, !A$ની
 !!a{proof} છે; \RightR{\Contraction}ની
 સ્વીકાર્યતા વડે
 $\Gamma \Sequent \Delta$ની !!a{proof} મળે છે.
-\sourcecorrection{OLMD-200}{મૂળમાં બીજા કિસ્સામાં $\pi_2$ લખ્યું છે; બેવડા ઉત્તરાંગવાળી સાબિતી ડાબા આધારવિધાનની $\pi_1$ છે.}
 
 \paragraph{કિસ્સો B:}
 આધારવિધાનોમાંથી એક
@@ -233,10 +226,9 @@ $\Pi$ અને~$\Lambda$નાં !!{formula}s
 \RightLabel{\CutCS}
 \BinaryInf$\Gamma, \Pi \fCenter \Delta', !D, \Lambda$
 \RightLabel{$R$}
-\UnaryInf$\Gamma \fCenter \Delta', !D, !D$
+\UnaryInf$\Gamma, \fCenter \Delta', !D, !D$
 \DisplayProof
 \]
-\sourcecorrection{OLMD-201}{મૂળ યોજનાત્મક વૃક્ષના અંતિમ સિક્વન્ટમાં $\Gamma$ પછી વધારાનો અલ્પવિરામ છે; પૂર્વાંગ માત્ર $\Gamma$ છે.}
 !!{height} જાળવતા શિથિલીકરણથી
 અનુક્રમે $\pi_1$ અને $\pi_3$માંથી
 $\pi_1'$ અને $\pi_3'$ મેળવીએ છીએ.
@@ -350,13 +342,9 @@ $\Gamma \Sequent \Delta$,
 \UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\CutCS}
-\BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
+\BinaryInf$\Gamma' \fCenter \Delta$
 \DisplayProof
 \]
-\sourcecorrection{OLREA-191}{મૂળ આ કટના નિષ્કર્ષમાંથી
-$\lexists[x][!B(x)]$ કાઢી નાખે છે, જોકે કટસૂત્ર $!A$ છે.
-બંને આધારવિધાનોમાં રહેલું અસ્તિત્વસૂત્ર સંદર્ભમાં રહેવું
-જોઈએ; અહીં તે પુનઃસ્થાપિત કર્યું છે.}
 ફરી આગમન-પૂર્વધારણા આના પર લગાવીએ:
 \[
 \AxiomC{}
@@ -377,7 +365,6 @@ $\lexists[x][!B(x)]$ કાઢી નાખે છે, જોકે કટસૂ
 $\lexists[x][!B(x)]$, $\Gamma'$
 કે~$\Delta$માં આવતો નથી.
 અંતે \olref[seq][inv]{prop:G3c-cont-adm} લગાવો.
-
 
 \paragraph{કિસ્સો D:}
 $\pi_1$ અને $\pi_2$માંથી ઓછામાં ઓછી એક
@@ -423,7 +410,7 @@ $\pi_1$ અને $\pi_2$માંથી ઓછામાં ઓછી એક
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
-\Deduce$\Gamma \fCenter \Delta', !B \land !C, !C, !A$
+\Deduce$\Gamma \fCenter \Delta, !B \land !C, !C, !A$
 \AxiomC{}
 \RightLabel{$\pi_4'$}
 \Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !C$
@@ -431,7 +418,6 @@ $\pi_1$ અને $\pi_2$માંથી ઓછામાં ઓછી એક
 \BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !C$
 \DisplayProof
 \]
-\sourcecorrection{OLMD-202}{મૂળ બીજા કટ-વૃક્ષમાં $\Delta$ પછી ફરી $!B\land !C$ ઉમેરે છે, જોકે $\Delta=\Delta',!B\land !C$; અહીં $\Delta'$ રાખવાથી બંને આધારવિધાન અને નિષ્કર્ષ મેળ ખાય છે.}
 અહીં \Log{G3c}ની !!{proof}s
 $\pi_1'$ અને $\pi_1''$ એ~$\pi_1$માંથી
 !!{height} જાળવતા શિથિલીકરણથી
@@ -460,10 +446,9 @@ $\Gamma \Sequent \Delta', !B \land !C, !B \land !C$ની
 \RightLabel{$\pi_6$}
 \Deduce$\Gamma \fCenter \Delta', !B \land !C, !C$
 \RightLabel{\RightR{\land}}
-\BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !B \land !C$
+\BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
 \DisplayProof
 \]
-\sourcecorrection{OLMD-203}{મૂળ સંયુક્ત વૃક્ષના અંતિમ સિક્વન્ટમાં $\Delta$ પછી $!B\land !C$ની બે નકલો વધુ છે; $\Delta'$ સાથે બે નકલો મળે છે અને સંકોચનથી ઇચ્છિત $\Delta$ મળે છે.}
 $\Gamma \Sequent \Delta$,
 એટલે~$\Gamma \fCenter \Delta', !B \land !C$ની
 !!a{proof} માટે
@@ -480,9 +465,8 @@ $\pi_1$ અને $\pi_2$ બંને એવા
 
 દરેક કિસ્સામાં કટ !!{formula}~$!A$
 ધરાવતા \CutCS{}ને~$!A$ના
-ઉચિત ઉપ-!!{formula}s અથવા તેના પરિમાણિત અંદરના સૂત્રનાં
-પ્રતિસ્થાપન-દાખલાઓ પરના એક અથવા વધુ કટમાં ફેરવીએ છીએ;
-આ બધાંની ઊંડાઈ નાની હોય છે. આ એ અનુમાનોના સક્રિય
+ઉપ-!!{formula}s પરના એક અથવા વધુ કટમાં ફેરવીએ છીએ.
+આ એ અનુમાનોના સક્રિય
 !!{formula}s છે જેમાં~$!A$ મુખ્ય
 !!{formula} છે. તેથી આ કિસ્સાઓને
 કટ અનુમાનનું ``ઘટાડવું'' અથવા
@@ -559,7 +543,7 @@ $\pi_1$ અને $\pi_2$ બંને એવા
 \]
 અહીં~$\pi_2'''$ એ~$\pi_2''$માંથી
 !!{height} જાળવતા શિથિલીકરણથી મળે છે.
-તેનો કટ-ક્રમ $< \cutrank{\pi}$ છે,
+તેનો કટ-ક્રમ $< \cutr{\pi}$ છે,
 કારણ કે $\depth{!C} < \depth{!B \lor !C}$.
 
 તેથી આગમન-પૂર્વધારણાથી
@@ -614,19 +598,12 @@ $= \depth{!B} < \depth{!B \lor !C}$ છે.
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''[!B \Sequent {}]$}
-\Deduce$!C, !B, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
-\sourcecorrection{OLREA-192}{મૂળ અનુબંધના ઘટાડાનાં
-બંને ચિત્રોમાં $\CutCS$ના આધારવિધાનોના સંદર્ભો મેળ ખાતા નથી:
-ડાબે $!B,\Gamma$ છે અને જમણે માત્ર $\Gamma$ છે. જમણી
-ઉપસાબિતીમાં $!B$ વડે ઊંચાઈ જાળવતું શિથિલીકરણ કરીને
-સામાન્ય સંદર્ભ $!B,\Gamma$ કર્યો છે. આથી દર્શાવેલો કટ
-યોગ્ય બને છે અને આગમન માટે જરૂરી ક્રમ તથા ઊંચાઈની સીમા
-જળવાય છે.}
 તેનો કટ-ક્રમ~$\pi$ કરતાં ઓછો છે.
 આગમન-પૂર્વધારણા
 $!B, \Gamma \fCenter \Delta$ની
@@ -699,9 +676,8 @@ $\RightR{\lforall}$ અનુમાનનો જ સ્વચલ છે
 અને તેની ઉપર જ આવે છે;
 અર્થાત્, તે માત્ર~$\pi_1'$માં આવે છે
 અને~$\pi_1'$ની અંદરના કોઈ અનુમાનનો
-સ્વચલ નથી. જો $x$,~$!B(x)$માં મુક્ત ન આવતું હોય, તો $t$ને નવું અચળ પસંદ કરો;
-તેથી~$!B(t)$ બદલાતું નથી. $\pi_1'$ના~$t$માં આવતા સ્વચલોને નવા
-અચળોથી નામબદલો, જેથી અંતિમ સિક્વન્ટ કે ઊંચાઈ બદલાય નહીં.
+સ્વચલ નથી. $c$ એ~$\pi_2$માં આવતો ન હોવાથી
+તે~$t$માં આવી શકે નહીં.
 \olref[seq][qua]{lem:subst-regular} મુજબ
 !!{proof}~$\Subst{\pi_1'}{t}{c}$ એ
 $\Gamma \Sequent \Delta, !B(t)$ની
@@ -738,13 +714,10 @@ $\Gamma \Sequent \Delta, !B(t)$ની
 \end{prob}
 
 \begin{prob}
-\olref{lem:cut-adm-G3c}ની સાબિતીના કિસ્સા~Cનો
+\olref{lem:cut-adm-G3c}ની સાબિતીના કિસ્સા~Dનો
 એ ઉપકિસ્સો ચકાસો જેમાં~$!A$ એ~$\pi_1$ના
 છેલ્લા અનુમાનમાં મુખ્ય નથી અને તે અનુમાનનો
 અંત~$\LeftR{\lforall}$થી થાય છે.
-\sourcecorrection{OLREA-193}{મૂળ આ એક-આધારવિધાનવાળા
-$\LeftR{\lforall}$ને બે-આધારવિધાનવાળા નિયમોના કિસ્સા Dમાં
-મૂકે છે. આ કસરત કિસ્સા Cની છે; સંદર્ભ એટલો સુધાર્યો છે.}
 \end{prob}
 
 \begin{prob}
@@ -779,23 +752,21 @@ $!A \ident (!B \lif !C)$ હોય ત્યારે
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''[!B \Sequent {}]$}
-\Deduce$!C, !B, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
 \RightLabel{\CutCS}
-\BinaryInf$\Gamma \fCenter \Delta$
+\BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
-\sourcecorrection{OLMD-205}{મૂળ અંતિમ વૃક્ષમાં બીજા કટ પછી પણ પૂર્વાંગમાં $!B$ રહી જાય છે; $!B$ પર કટ કરતાં અંતિમ સિક્વન્ટ $\Gamma\Sequent\Delta$ છે.}
 ઉપરનો \CutCS{} એ~$\pi_1'$ અને $\pi_2''$
 વચ્ચે છે; તેનો કટ-ક્રમ અને કટની
 !!{height} બંને~$\pi$ કરતાં ઓછાં છે.
-પરંતુ આગમન-પૂર્વધારણાથી મળેલી ઉપસાબિતી
-$\pi_1''$ની !!{height} વધી શકે છે. તેથી નીચેના કટની
-કટ-ઊંચાઈ મૂળ~$\pi$ની કટ-ઊંચાઈ કરતાં ઓછી હોવી
-જરૂરી નથી.
+પરંતુ આગમન-પૂર્વધારણા લગાવવાથી મળતી
+!!{proof}~$\pi_1''$ની કટની !!{height}
+હવે~$\pi$ની કટની !!{height} કરતાં ઓછી નથી.
 તેમ છતાં, નીચેના \CutCS{}નું
 કટ !!{formula}~$!B$ હોવાથી તેનો
 કટ \emph{ક્રમ}~$\pi$ના કટ-ક્રમ કરતાં

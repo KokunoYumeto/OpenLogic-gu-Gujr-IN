@@ -39,14 +39,14 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \DisplayProof
 &
 \begin{tabular}[t]{@{}r@{}}
-\Axiom$\Gamma \fCenter !A$
+\Axiom$\Gamma \fCenter \Delta, !A$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof
 \\[3ex]
-\Axiom$\Gamma \fCenter !B$
+\Axiom$ \Gamma \fCenter \Delta, !B$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof\\[3ex]
 \end{tabular}
 \\[4ex]
@@ -86,14 +86,9 @@ $\RightR{\forall}$ અને $\LeftR{\exists}$માં !!{constant}~$a$
 ફલિત-સિક્વન્ટમાં આવવો નહીં. $\Gamma$ એ !!{formula}નો બહુગણ છે,
 અને $\Delta$ ખાલી હોઈ શકે અથવા એક જ !!{formula} ધરાવી શકે.
 સ્વયંસિદ્ધોમાં !!{formula}~$!C$ આણ્વિક હોવું જોઈએ.
-ન્યૂનતમ કલન \Log{G3m}, \Log{G3i}ના અરિક્ત ઉત્તરાંગવાળા અંશનો
-ઉપયોગ કરે છે, $\lnot !A$ને $!A\lif\lfalse$ તરીકે ગણે છે,
-અને આદિમ નિષેધ-નિયમો તથા અસત્યતાનાં સ્વયંસિદ્ધો
-$\lfalse,\Gamma\Sequent\Delta$ છોડે છે.}
+\Log{G1i}માંથી $\lfalse, \Gamma \Sequent \Delta$ સ્વયંસિદ્ધો કાઢી
+નાખતાં \Log{G1m} મળે છે.}
 \ollabel{tab:G3i}
 \end{table}
-\sourcecorrection{OLMD-334}{મૂળ સર્વપરિમાણકના ડાબા નિયમના આધારમાં મુખ્ય સૂત્ર અને સંદર્ભ વચ્ચેનો અલ્પવિરામ ઉમેર્યો છે.}
-\sourcecorrection{OLMD-335}{મૂળ વિકલ્પના જમણા નિયમના આધારમાં બે સૂત્રો છે, જ્યારે આ જ કોષ્ટકની શરત ઉત્તરાંગમાં વધુમાં વધુ એક સૂત્રની છૂટ આપે છે. તેથી એક સૂત્રવાળા બે જુદા દાખલ-નિયમ દર્શાવ્યા છે: એકમાં પહેલું વિકલ્પક અને બીજામાં બીજું વિકલ્પક આધાર છે. આ સ્વરૂપ G1iના કોષ્ટક અને નિયમોના અર્થઘટન સાથે મેળ ખાય છે.}
-\sourcecorrection{OLMD-336}{મૂળની છેલ્લી કૅપ્શન-નોંધ G1નાં તંત્રો અંગે છે; તેને આ G3i કોષ્ટકની વ્યાખ્યા ગણવી નહીં. G1iના અલગ કોષ્ટક અનુસાર G1mમાં જમણું શિથિલીકરણ પણ દૂર કરવું પડે છે. અહીં એ ચૂકી ગયેલી શરત ઉમેરેલી છે; ફક્ત અસત્યનાં સ્વયંસિદ્ધો દૂર કરવાથી મૂળ નકાર-નિયમો સાથે ઇચ્છિત ન્યૂનતમ તર્ક મળતું નથી.}
 
 \end{document}

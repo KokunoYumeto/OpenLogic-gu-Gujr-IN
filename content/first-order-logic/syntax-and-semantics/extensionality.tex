@@ -14,8 +14,8 @@
 પ્રસ્તુત ઘટકો દ્વારા નિર્ધારણને ક્યારેક સંબંધિતતા કહે છે અને તેને
 અનૌપચારિક રીતે આમ વ્યક્ત કરી શકાય: !!a{structure}~$\Struct M$માં
 !!a{variable} નિયુક્તિ~$s$ સાપેક્ષ !!{formula}~$!A$ના સંતોષને અસર કરતાં
-એકમાત્ર પરિબળો !!{domain} અને~$!A$માં ખરેખર આવતા ભાષાના ઘટકોને
-~$\Struct M$ તથા~$s$ કરેલી નિયુક્તિઓ છે.
+એકમાત્ર પરિબળો !!{domain}નું કદ અને~$!A$માં ખરેખર આવતા ભાષાના ઘટકોને
+~$\Struct M$ તથા~$s$ દ્વારા કરેલી નિયુક્તિઓ છે.
 
 આનું એક તાત્કાલિક પરિણામ એ છે કે જ્યાં બે !!{structure}s~$\Struct M$
 અને~$\Struct M'$નું વ્યાપકક્ષેત્ર સરખું હોય અને તે વાક્ય~$!A$માં આવતા
@@ -37,7 +37,7 @@
 \end{prop}
 
 \begin{proof}
-  પહેલાં~$t$ પરના અનુમાન વડે સાબિત કરો કે $!A$માં આવતા સંકેતોથી બનેલા દરેક પદ માટે
+  પહેલાં~$t$ પરના અનુમાન વડે સાબિત કરો કે દરેક પદ માટે
   $\Value{t}{M_1}[s]=\Value{t}{M_2}[s]$. પછી હમણાં સાબિત કરેલા દાવાનો
   અનુમાનના પાયામાં (જ્યાં~$!A$ આણ્વિક છે) ઉપયોગ કરીને~$!A$ પરના
   અનુમાન વડે વિધાન સાબિત કરો.
@@ -86,7 +86,7 @@ $\Struct M$ !!a{structure},~$t$ અને~$t'$ પદો અને~$s$ ચલ-�
 
 \item જો $t\ident\Atom{f}{t_1,\dots,t_n}$ હોય, તો:
 \begin{multline*}
-  \Value{\Subst{t}{t'}{x}}{M}[s]  \\
+  \Value{\Subst{t}{t'}{x}}{M}[s]  = \\
   \begin{aligned}[b]
 & = \Value{\Atom{f}{\Subst{t_1}{t'}{x}, \dots, \Subst{t_n}{t'}{x}}}{M}[s]\\
 & \qquad    \text{$\Subst{t}{t'}{x}$ની વ્યાખ્યાથી}\\
@@ -104,7 +104,7 @@ $\Struct M$ !!a{structure},~$t$ અને~$t'$ પદો અને~$s$ ચલ-�
 \end{proof}
 
 \begin{prop}\ollabel{prop:ext-formulas} $\Struct M$ !!a{structure},
-$!A$ !!a{formula},~$t'$ એ $!A$માં $x$ માટે મુક્તપણે પ્રતિસ્થાપનીય પદ
+$!A$ !!a{formula},~$t'$ પદ
 અને~$s$ ચલ-નિયુક્તિ હોય. ત્યારે
 $\Sat{M}{\Subst{!A}{t'}{x}}[s]$ ત્યારે અને માત્ર ત્યારે જ્યારે
 $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
@@ -119,7 +119,7 @@ $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \end{prob}
 
 \begin{explain}
-  \cref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}નો
+  \zcref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}નો
   મુદ્દો આ છે. ધારો કે આપણી પાસે પદ~$t$ અથવા !!a{formula}~$!A$ અને કોઈ
   પદ~$t'$ છે અને આપણે $\Subst{t}{t'}{x}$નું મૂલ્ય, અથવા
   $\Subst{!A}{t'}{x}$,~!!a{structure}~$\Struct M$માં !!a{variable}
@@ -130,7 +130,7 @@ $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
   $\Subst{s}{m}{x}$માં બદલીને પછી~$\Struct{M}$ અને
   $\Subst{s}{m}{x}$ સાપેક્ષ~$t$નું મૂલ્ય, અથવા
   $\Sat{M}{!A}[\Subst{s}{m}{x}]$ છે કે નહિ, વિચારી શકીએ.
-  \Cref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
+  \zcref[S]{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
   ખાતરી આપે છે કે આપણે ગમે તે રીત અપનાવીએ, જવાબ સરખો જ આવશે.
 \end{explain}
 

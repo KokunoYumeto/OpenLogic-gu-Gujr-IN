@@ -59,10 +59,6 @@ $\Assign{\times}{K}(x,y)$ને $x\nstimes y$ ($\Struct{K}$માં $x$ અન�
 ~$y$નો ``ગુણાકાર''), અને
 $\tuple{x,y}\in\Assign{<}{K}$ને $x\nsless y$ લખીએ. આ સંક્ષેપો વડે
 $\Struct{K}$ની ક્રિયાઓ વધુ સ્પષ્ટ રીતે આ પ્રમાણે આપી શકાય છે:
-\sourcecorrection{OLMAR-007}{સ્થિર અંગ્રેજી મૂળની
-  \texttt{models-of-q.tex}, પંક્તિઓ~55--57માં $x\nsplus y$ના
-  ``sum''વાળા કૌંસને બંધ કર્યા વિના જ $x\nstimes y$ની નવી સમજ શરૂ થાય
-  છે. અહીં સરવાળાની સમજ પછી ગાયબ જમણું કૌંસ પુનઃસ્થાપિત કર્યું છે.}
 \[
 \begin{array}{c|c}
   x & x^\nssucc \\
@@ -108,14 +104,10 @@ $\Sat{K}{\lforall[x][\lforall[y][\eq[(x+y')][(x+y)']]]}$ થોડું વધ�
   $+$ અને $\prime$ સાથે સહમત થાય છે. હવે $x\in\Domain{K}$ ધારો. ત્યારે}
 (x\nsplus a^\nssucc)&=(x\nsplus a)=a=a^\nssucc=(x\nsplus a)^\nssucc
 \intertext{બાકીનો કિસ્સો $y\in\Domain{K}$ અને $x=a$ હોય ત્યારે છે.
-  અહીં પણ $y=n$ પ્રમાણભૂત છે કે $y=a$ છે તે પ્રમાણે કિસ્સા પાડવા પડે:}
+  અહીં પણ $y=n$ પ્રમાણભૂત છે કે $y=b$ છે તે પ્રમાણે કિસ્સા પાડવા પડે:}
 (a\nsplus n^\nssucc)&=(a\nsplus(n+1))=a=a^\nssucc=(a\nsplus n)^\nssucc\\
 (a\nsplus a^\nssucc)&=(a\nsplus a)=a=a^\nssucc=(a\nsplus a)^\nssucc
 \end{align*}
-\sourcecorrection{OLMAR-008}{સ્થિર અંગ્રેજી મૂળની
-  \texttt{models-of-q.tex}, પંક્તિ~105માં $\Domain{K}=\Nat\cup\{a\}$
-  હોવા છતાં બીજા કિસ્સામાં $y=b$ લખાયું છે. આ સંરચનામાં~$b$ નથી;
-  અહીં કોષ્ટક અને તરત પછીની ગણતરી મુજબ $y=a$ પુનઃસ્થાપિત કર્યું છે.}
 આ વિગત અલબત્ત જરૂર કરતાં વધારે છે. દાખલા તરીકે, $z$ ગમે તે હોય
 $a\nsplus z=a$ હોવાથી તરત $a\nsplus a^\nssucc=a$ કહી શકાય. બાકીની
 સ્વયંસિદ્ધિઓ પણ આ જ રીતે ચકાસી શકાય છે.
@@ -142,7 +134,7 @@ $\Struct{N}$માં સત્ય પરંતુ $\Struct{K}$માં અસ�
 
 \begin{ex}
 \ollabel{ex:model-L-of-Q} $\Domain{L}=\Nat\cup\{a,b\}$ અને નીચેના
-કોષ્ટકોથી આપેલાં અર્થઘટનો $\Assign{\Obj{0}}{L} = 0$, $\Assign{\prime}{L}=\nssucc$,
+કોષ્ટકોથી આપેલાં અર્થઘટનો $\Assign{\prime}{L}=\nssucc$,
 $\Assign{+}{L}=\nsplus$ ધરાવતી !!{structure}~$\Struct{L}$ વિચારો:
 \[
 \begin{array}{c|c}
@@ -174,15 +166,13 @@ $y$ બંને અપ્રમાણભૂત હોય, તો ચાર ક�
 \begin{align*}
 & a\nsplus a^\nssucc=b=b^\nssucc=(a\nsplus a)^\nssucc\\
 & b\nsplus b^\nssucc=a=a^\nssucc=(b\nsplus b)^\nssucc\\
-& b\nsplus a^\nssucc=b=b^\nssucc=(b\nsplus a)^\nssucc\\
+& b\nsplus a^\nssucc=b=b^\nssucc=(b\nsplus y)^\nssucc\\
 & a\nsplus b^\nssucc=a=a^\nssucc=(a\nsplus b)^\nssucc\\
 \intertext{જો $x$ પ્રમાણભૂત પરંતુ $y$ અપ્રમાણભૂત હોય, તો}
 & n\nsplus a^\nssucc=n\nsplus a=b=b^\nssucc=(n\nsplus a)^\nssucc\\
 & n\nsplus b^\nssucc=n\nsplus b=a=a^\nssucc=(n\nsplus b)^\nssucc
 \end{align*}
-\begin{editorial}
-\textbf{OLMAR-009.} સ્થિર અંગ્રેજી મૂળની \texttt{models-of-q.tex}, પંક્તિ~166માં $b\nsplus a^\nssucc$ના જમણા પક્ષે $(b\nsplus y)^\nssucc$ આવે છે. આ કિસ્સામાં $y=a$ હોવાથી તે જ મૂલ્ય દર્શાવે છે. અહીં સમીકરણના ડાબા પક્ષ સાથે એકરૂપતા માટે $(b\nsplus a)^\nssucc$ સ્પષ્ટ લખ્યું છે.
-\end{editorial}
+
 તેથી $\Sat{L}{!Q_5}$. પરંતુ $a\nsplus0\neq0\nsplus a$, તેથી
 $\Sat/{L}{\lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]}$.
 \end{ex}

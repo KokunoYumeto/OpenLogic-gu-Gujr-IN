@@ -36,14 +36,8 @@ $\cardsucc{\cardfont{a}}$ની વ્યાખ્યા યોગ્ય છે,
 મુજબ દરેક ગણાંક $\cardfont{a}$ માટે
 $\cardfont{a}$ કરતાં મોટો કોઈ ગણાંક છે, અને
 અનંતાતીત અનુમાનથી $\cardfont{a}$ કરતાં મોટા
-ગણાંકોમાં \emph{લઘુતમ} ગણાંક મળે છે. આલેફ અને બેથના
-અનુક્રમોની બાકીની વ્યાખ્યાઓ અનંતાતીત
-પુનરાવર્તનથી મળે છે.
-\sourcecorrection{OLMD-140}{મૂળનું છેલ્લું વાક્ય
-``$\cardfont{a}$ની બાકીની વ્યાખ્યા'' કહે છે,
-જોકે ઉપર વ્યાખ્યાયિત થતી વસ્તુઓ આલેફ અને બેથના
-અનુક્રમો છે. અહીં એ વિષયને સ્પષ્ટ કર્યો છે;
-ગણિતીય પુનરાવર્તી સૂત્રો બદલ્યાં નથી.}
+ગણાંકોમાં \emph{લઘુતમ} ગણાંક મળે છે. $\cardfont{a}$ની
+વ્યાખ્યાનો બાકીનો ભાગ અનંતાતીત પુનરાવર્તનથી મળે છે.
 
 કૅન્ટરે ``$\aleph$'' સંજ્ઞા રજૂ કરી હતી;
 તે \emph{આલેફ} છે, હિબ્રુ મૂળાક્ષરનો પહેલો
@@ -80,9 +74,7 @@ $\gamma$ માટે $\cardfont{a} = \aleph_\gamma$.
 \end{prop}
 
 \begin{proof}
-અનંત ગણાંકો પર અનંતાતીત અનુમાન કરો. આધાર
-કિસ્સામાં લઘુતમ અનંત ગણાંક આલેફ-શૂન્ય છે.
-અનુમાન-ધારણા એવી લો કે અનંત
+ગણાંકો પર અનંતાતીત અનુમાનથી. અનુમાન માટે ધારો કે
 $\cardfont{b} < \cardfont{a}$ હોય,
 તો $\cardfont{b} = \aleph_{\gamma_\cardfont{b}}$.
 કોઈ $\cardfont{b}$ માટે
@@ -91,20 +83,12 @@ $\cardfont{a} = \cardsucc{(\aleph_{\gamma_\cardfont{b}})}=
 \aleph_{\gamma_\cardfont{b}+1}$. જો $\cardfont{a}$
 કોઈ ગણાંકનો અનુગામી ન હોય, તો ગણાંકો ક્રમવાચક
 સંખ્યાઓ હોવાથી
-$\cardfont{a} = \bigcup_{\omega \leq \cardfont{b} < \cardfont{a}} \cardfont{b} =
-\bigcup_{\omega \leq \cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$;
-તેથી $\gamma = \bigcup_{\omega \leq \cardfont{b} <
+$\cardfont{a} = \bigcup_{\cardfont{b} < \cardfont{a}} \cardfont{b} =
+\bigcup_{\cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$;
+તેથી $\gamma = \bigcup_{\cardfont{b} <
 \cardfont{a}}\gamma_\cardfont{b}$ લઈએ, તો
-$\cardfont{a} = \aleph_\gamma$. આ અનુક્રમ કડક
-વધતો હોવાથી સૂચક અનન્ય છે.
+$\cardfont{a} = \aleph_\gamma$.
 \end{proof}
-\sourcecorrection{OLMD-141}{મૂળની અનુમાન-ધારણા
-દરેક નાના ગણાંક માટે આલેફ-સૂચક માને છે;
-પરંતુ સાન્ત ગણાંકો આલેફ નથી. લઘુતમ અનંત ગણાંકને
-અલગ આધાર કિસ્સો લઈને અને સીમા-કિસ્સાના
-યોગગણોમાં ફક્ત અનંત ગણાંકો રાખીને દલીલને
-સુગઠિત કરી છે. અનન્યતા માટે અનુક્રમની કડક
-વૃદ્ધિ પણ સ્પષ્ટ કરી છે.}
 
 દરેક અનંત ગણાંક કોઈ $\aleph$ છે, તેથી પ્રશ્ન થાય:
 શું દરેક અનંત ગણાંક કોઈ~$\beth$ પણ છે? જો
@@ -118,9 +102,8 @@ $\cardfont{a} = \aleph_\gamma$. આ અનુક્રમ કડક
 \end{defish}
 
 વળી GCH સાચી હોય, તો ગણાંક ઘાતક્રિયાનાં ઘણાં
-સરળીકરણો કરી શકીએ. ખાસ કરીને મોટો ગણાંક અનંત
-હોય અને
-$0<\cardfont{b} < \cardfont{a}$ હોય ત્યારે
+સરળીકરણો કરી શકીએ. ખાસ કરીને
+$\cardfont{b} < \cardfont{a}$ હોય ત્યારે
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$નું મૂલ્ય
 $\cardfont{a}\leq \cardexpo{\cardfont{a}}{\cardfont{b}} \leq
 \cardsucc{\cardfont{a}}$ વચ્ચે બંધાય છે તે
@@ -131,16 +114,6 @@ $\cardfont{a}\leq \cardexpo{\cardfont{a}}{\cardfont{b}} \leq
 $\cardexpo{\cardfont{a}}{\cardfont{b}} =
 \cardsucc{\cardfont{a}}$).\footnote{આ શરત
 \emph{સહઅંતિમતા}થી નક્કી થાય છે.}
-\sourcecorrection{OLMD-142}{મૂળમાં માત્ર
-$\cardfont{b}<\cardfont{a}$ શરત છે, પરંતુ
-$\cardfont{b}=0$ હોય ત્યારે
-$\cardexpo{\cardfont{a}}{0}=1$ અને અનંત
-$\cardfont{a}$ માટે દર્શાવેલી નીચલી સીમા
-$\cardfont{a}\leq 1$ ખોટી પડે છે. તેથી આ
-મર્યાદિત દાવામાં $\cardfont{b}>0$ ઉમેર્યું છે.
-મોટો ગણાંક અનંત હોવાની સંદર્ભ-શરત પણ સ્પષ્ટ કરી છે;
-સાન્ત $\cardfont{a}=3$, $\cardfont{b}=2$ હોય તો
-$3^2=9>4=\cardsucc{3}$ મળે છે.}
 
 પરંતુ GCH એ \emph{પરિકલ્પના} છે,
 \emph{પ્રમેય} નથી. ખરેખર \citet{Godel1938}એ

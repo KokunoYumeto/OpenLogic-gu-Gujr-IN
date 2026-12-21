@@ -196,10 +196,6 @@ $\Log{S5} = \Log{KT5} = \Log{KTB4}$ એ બધાં સ્વવાચક અ�
     \[!A_1, \dots,
     !A_n, \Diamond!B_1, \dots, \Diamond!B_m \Proves[\Sigma]
     \lfalse.\]
-    જો બંનેમાંથી કોઈ યાદી ખાલી હોય, તો તેમાં $\ltrue$ ઉમેરીને
-    વિસંવાદ જાળવી શકાય છે: $\Box\ltrue \in \Delta_1$ અને
-    $\ltrue \in \Delta_2$ છે, કારણ કે બંને ગણો નિષ્પત્તિ હેઠળ
-    બંધ છે. તેથી નીચે $n,m \geq 1$ લઈ શકાય છે.
     $\Diamond (!B_1 \land \dots \land !B_m) \to
     (\Diamond!B_1 \land \dots \land \Diamond!B_m)$ દરેક સામાન્ય
     મોડલ તર્કમાં !!{derivable} હોવાથી આપણે નીચે મુજબ દલીલ કરીને
@@ -220,7 +216,7 @@ $\Log{S5} = \Log{KT5} = \Log{KTB4}$ એ બધાં સ્વવાચક અ�
       & \qquad\text{\PL\ મુજબ} \\
       !A_1, \dots,!A_n & \Proves[\Sigma]
       \Box\lnot (!B_1 \land \dots \land !B_m)\\
-      & \qquad\text{$\lnot\Diamond$ને બદલે $\Box\lnot$} \\
+      & \qquad\text{$\Box\lnot$ને $\lnot\Diamond$ના સ્થાને મૂકીને} \\
       \Box!A_1, \dots,\Box!A_n
       & \Proves[\Sigma] \Box\Box \lnot (!B_1 \land \dots \land !B_m)\\
       & \qquad\text{\olref[mod]{lem:box1} મુજબ} \\
@@ -237,23 +233,8 @@ $\Log{S5} = \Log{KT5} = \Log{KTB4}$ એ બધાં સ્વવાચક અ�
       &\qquad \text{કારણ કે }
       R^\Sigma \Delta_1\Delta_2.
     \end{align*}
-    પરંતુ દરેક $!B_i \in \Delta_2$ છે. નિષ્પત્તિ હેઠળની બંધતાથી
-    $(!B_1 \land \dots \land !B_m) \in \Delta_2$ પણ છે.
-    આ અને ઉપર મળેલું તેનું નિષેધ $\Delta_2$ની સુસંગતતાનો
-    વિરોધ કરે છે.
   \end{enumerate}
 \end{proof}
-
-\sourcecorrection{OLREA-122}{કૅનોનિકલ નિદર્શનનો જગત-ગણ
-અખાલી રહે તે માટે તંત્રની સુસંગતતા બંને નિવેદનોમાં સ્પષ્ટ કરી છે.
-આગળનાં પ્રમાણોમાં તે નિદર્શનના જગતો તરીકે પૂર્ણ સુસંગત ગણો જ
-વપરાય છે.}
-
-\sourcecorrection{OLREA-123}{નબળી સઘનતાના પ્રમાણમાં
-વિસંવાદ માટે પસંદ કરાયેલી સાન્ત યાદીઓ ખાલી હોઈ શકે છે.
-સત્ય સૂત્રથી યાદીઓ લંબાવવાથી બંને સંયોજનો અખાલી બને છે.
-અંતે બીજા ગણમાં સંયોજન તથા તેના નિષેધ બંને હોવાનું પગલું
-પણ સ્પષ્ટ કર્યું છે.}
 
 આ ઉદાહરણોથી એવું લાગી શકે કે મોડલ તર્કનું દરેક તંત્ર~$\Sigma$
 એ અર્થમાં \emph{પૂર્ણ} છે કે $\Sigma$ના દરેક પ્રમેય માન્ય હોય તેવી

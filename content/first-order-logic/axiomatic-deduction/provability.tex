@@ -15,21 +15,6 @@
 
 \olsection{\usetoken{S}{derivability}ના ગુણધર્મો}
 
-\begin{editorial}
-આ વિભાગ શાસ્ત્રીય સ્વયંસિદ્ધિઓની અલગ રજૂઆત વાપરે છે. Ax0માં વિધાનાત્મક
-પુનરુક્તિઓના બધા દૃષ્ટાંતો છે. Ax1માં $\lforall[x][!A] \lif \Subst{!A}{t}{x}$
-છે, જ્યાં $t$ એ $x$ માટે !!{free for} છે; Ax2 છે
-$\lforall[x][(!A \lif !B)] \lif (\lforall[x][!A] \lif \lforall[x][!B])$;
-અને $x$ એ $!A$માં મુક્ત ન હોય ત્યારે Ax3 છે $!A \lif \lforall[x][!A]$.
-આ સ્વયંસિદ્ધિઓનાં બધાં સાન્ત સર્વપરિમાણિત બંધરૂપો પણ સ્વયંસિદ્ધિઓ છે.
-અસ્તિત્વપરિમાણક મૂળભૂત હોય તો $\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$નાં
-બધાં સાન્ત સર્વપરિમાણિત બંધરૂપો પણ સમાવો. એકમાત્ર અનુમાન-નિયમ મોડસ પોનેન્સ
-છે. અહીં $\mathsf{Thm}_\Gamma$ એ સ્વયંસિદ્ધિઓ અને $\Gamma$માંથી આ નિયમ
-વડે મળતો ગણ છે, તેથી દરેક !!{derivation} માત્ર સાન્ત સંખ્યામાં આધારવાક્યો
-વાપરે છે. Ax0--Ax3 નામો અને નીચેની સાબિતીઓ આ રજૂઆતને લગતાં છે,
-\olref[qua]{sec}ના પરિમાણક-નિયમોને નહિ.
-\end{editorial}
-
 \begin{prop}[એકદિશવર્ધિતા] જો $\Gamma \subseteq \Delta$ અને $\Gamma \Proves !A$
 હોય, તો $\Delta \Proves !A$ પણ હોય. \end{prop}
 
@@ -97,18 +82,6 @@ $\Gamma \Proves !B$.}{}
 3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\
 4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
 \end{derivation}
-\sourcecorrection{OLMD-174}{મૂળના આ બીજા
-કિસ્સામાં વિધાન
-$\Gamma\cup\{!A\}\Proves\lfalse$
-છે, પરંતુ સાબિતી
-$\Gamma_0\cup\{\lnot !A\}\Proves\lfalse$
-થી શરૂ થઈ
-$!A$ પર પહોંચે છે.
-અહીં ધારણા અને
-પછીના ચાર પગલાં
-વિધાન મુજબ
-$\lnot !A$ કાઢવા
-સુધાર્યાં છે.}
 
 \item માનો કે $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ અને
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
@@ -125,7 +98,6 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
 કારણ કે $\Gamma_0 \subseteq \Gamma$ અને $\Gamma_1 \subseteq \Gamma$,
 તેથી $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$.
 આથી $\Gamma \Proves \lfalse$.
-
 
 % prop:provability-lor-left 
 \tagitem{defOr}{}{
@@ -154,17 +126,6 @@ $\Gamma \Proves !B$ હોય ત્યારે
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
 3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
 \end{derivation}
-\sourcecorrection{OLMD-176}{મૂળની
-ત્રીજી પંક્તિમાં
-પૂર્વધારણા અને
-બીજી પંક્તિના
-અનુબંધમાંથી
-$!A\lor !B$
-કાઢ્યું છે. મોડસ
-પોનેન્સથી અહીં
-$!A$ મળે છે;
-તે મુજબ સૂત્ર
-સુધાર્યું છે.}
 
 આથી $\Gamma \Proves !A$.
 તેવી જ !!{derivation}
@@ -187,18 +148,7 @@ $\Gamma_0 \Proves !A \lif !B $ બંને હોય.
 
 કારણ કે $\Gamma_0 \subseteq \Gamma$,
 આથી $\Gamma \Proves !B$.
-\sourcecorrection{OLMD-177}{મૂળના
-આ કિસ્સામાં
-$\Gamma_1$ ક્યાંય
-નક્કી કરાયું નથી.
-નિષ્કર્ષ માટે
-પહેલેથી પસંદ
-કરાયેલ સાન્ત
-$\Gamma_0\subseteq\Gamma$
-જ પૂરતું છે;
-વધારાના
-$\Gamma_1$ની
-જરૂર નથી.}}}
+}}
 
 % prop:provability-lif 
 \tagitem{defIf}{}{\iftag{probIf}{કસરત.}{પહેલાં
@@ -278,16 +228,6 @@ $\Subst{(!A_j \lif !A_i)}{x}{c}
 = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$
 પર MP લગાવી $\Subst{!A_i}{x}{c}$ મળે.
 \end{itemize}
-\sourcecorrection{OLMD-178}{મૂળની
-સાબિતીમાં દરેક
-$i$ માટે કિસ્સા
-જુદાં પાડવામાં
-આવે છે, છતાં
-પહેલી શરતમાં
-$!A$ લખાયું છે.
-તેને સંબંધિત
-પંક્તિ $!A_i$
-કરી છે.}
 નવા અનુક્રમમાં !!{constant} $c$
 હવે આવતું નથી તે સ્પષ્ટ છે.
 હવે $\Gamma$નાં જે !!{formula}s
@@ -344,16 +284,6 @@ $\Subst{}{y}{c}$ અવેજીથી
 !!{free for} ન રહે.
 
 \end{proof}
-\sourcecorrection{OLMD-179}{મૂળની
-સાબિતીના પ્રથમ વાક્યમાં
-$\Subst{!A}{y}{x}$
-લખાયું છે, પરંતુ
-પ્રમેયનું વિધાન અને
-આગળનાં વાક્યો
-$\Subst{!A}{y}{c}$
-વિશે છે. એ જ
-અવેજી પ્રથમ
-વાક્યમાં સુધારી છે.}
 
 \begin{lem}[બંધ ચલનું પરિવર્તન]
 \ollabel{lem:ChangeBdVar} 
@@ -376,18 +306,6 @@ $x$ની જગ્યાએ મૂકવા
 !!{free for} છે. આથી
 $\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$
 સ્વયંસિદ્ધિ છે (\textbf{Ax1}).
-\sourcecorrection{OLMD-180}{અગાઉના અંગ્રેજી સ્રોતમાં
-સર્વવાચી પરિમાણક
-આખા અનુબંધ
-પર મૂકાયો છે,
-પરંતુ \textbf{Ax1}
-માટે જરૂરી સ્વરૂપ
-સર્વત્રીકૃત પૂર્વાંગ
-પછી તેના દૃષ્ટાંત
-તરફના અનુબંધનું છે.
-અહીં કૌંસ અને
-અનુબંધનું સ્થાન
-તે મુજબ સુધાર્યું છે.}
 $x$ એ $!A$માં મુક્ત
 ન હોવાથી
 $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$;

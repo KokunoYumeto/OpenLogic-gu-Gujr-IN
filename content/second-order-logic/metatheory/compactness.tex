@@ -30,13 +30,9 @@ $\Gamma \Entails !A$, તો પૂર્ણતા મુજબ $\Gamma \Proves 
 
 
 \begin{thm}
-\ollabel{thm:sol-not-compact}
+\ollabel{thm:sol-undecidable}
 દ્વિતીય-ક્રમ તર્કશાસ્ત્ર સઘન નથી.
 \end{thm}
-\sourcecorrection{OLSOL-011}{સ્થિર અંગ્રેજી મૂળમાં આ પ્રમેયનું
-\texttt{thm:sol-undecidable} લેબલ અગાઉના અનિર્ણેયતા પ્રમેયનું લેબલ
-જ ફરી વાપરે છે. બે અલગ પરિણામોને એક જ લેબલ ન રહે તે માટે અહીં
-\texttt{thm:sol-not-compact} આપ્યું છે.}
 
 \begin{proof}
 અહીં અગાઉની જેમ પ્રમાણભૂત અર્થવિજ્ઞાન અને પસંદગી સહિતનો
@@ -52,27 +48,20 @@ $\Gamma \Entails !A$, તો પૂર્ણતા મુજબ $\Gamma \Proves 
 વાક્ય હોય જે વ્યાપકક્ષેત્રમાં ઓછામાં ઓછા $n$ !!{element}s છે એમ કહે;
 દાખલા તરીકે,
 \[
-!A^{\ge n} \ident \lexists[x_1][\dots\lexists[x_n][
-  \bigwedge_{1\le i<j\le n}\eq/[x_i][x_j]]], \qquad n\ge1.
+!A^{\ge n} \ident \lexists[x_1][\dots\lexists[x_n][(\eq/[x_1][x_2]
+    \land \eq/[x_1][x_3] \land \dots \land \eq/[x_{n-1}][x_n])]].
 \]
-અહીં સાન્ત સંયુક્ત સૂત્ર બધા જુદા સૂચક-જોડાં માટે છે; $n=1$
-હોય ત્યારે રિક્ત સંયુક્ત સૂત્ર~$\ltrue$ છે. તેથી
-$!A^{\ge1}\ident\lexists[x_1][\ltrue]$ છે.
 આ !!{sentence}sનો ગણ વિચારો:
 \[
 \Gamma = \{\lnot \fn{Inf}, !A^{\ge 1}, !A^{\ge 2}, !A^{\ge 3}, \dots\}.
 \]
 તે સાન્ત રીતે સંતોષ્ય છે: મનસ્વી સાન્ત ઉપગણ~$\Gamma_0
-\subseteq \Gamma$ માટે $k$ને એવો સૌથી મોટો $n$ લો કે
-$!A^{\ge n}\in\Gamma_0$ હોય; આવું કોઈ વાક્ય ન હોય તો $k=1$ લો. જો $\Domain{M}$માં $k$ !!{element}s હોય,
+\subseteq \Gamma$ માટે કોઈ $k$ એવો હોય છે કે
+$!A^{\ge k} \in \Gamma$ પરંતુ $n>k$ માટે કોઈ
+$!A^{\ge n} \in \Gamma$ નથી. જો $\Domain{M}$માં $k$ !!{element}s હોય,
 તો $\Sat{M}{\Gamma_0}$. પરંતુ~$\Gamma$ સંતોષ્ય નથી: જો
 $\Sat{M}{\lnot \fn{Inf}}$, તો~$\Domain{M}$ સાન્ત હોવું જોઈએ;
 માનો તેનું કદ~$k$ છે. ત્યારે $\Sat/{M}{!A^{\ge k+1}}$.
-\sourcecorrection{OLSOL-012}{સ્થિર અંગ્રેજી મૂળ સાન્ત ઉપગણની
-દલીલમાં $n>k$ માટે $!A^{\ge n}$ આખા $\Gamma$માં નથી એમ કહે છે,
-પરંતુ એ બધા વાક્યો $\Gamma$માં છે. અહીં તે શરત પસંદ કરેલા સાન્ત
-ઉપગણ~$\Gamma_0$ માટે મૂકી છે. તેમાં કદની એક પણ શરત ન હોય તો
-ઓછામાં ઓછું એક ઘટક ધરાવતું નિદર્શ લેવા $k$ને એક લઈ શકાય છે.}
 \end{proof}
 
 \begin{prob}

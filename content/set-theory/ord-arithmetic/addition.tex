@@ -56,17 +56,10 @@ $\alpha_1, \alpha_2, \beta_1, \beta_2$ માટે કહીએ કે:
 \end{defn}
 \noindent
 ધ્યાન આપો કે અહીં સંકેતનો થોડો ઢીલો ઉપયોગ કર્યો છે.
-$D=\alpha\disjointsum\beta$ લખીએ તો કડક રીતે
-``$\rlexless$''ને બદલે નીચેનો સંબંધ લખવો જોઈએ:
-\[
-\Setabs{\tuple{x,y}\in D\times D}{x\rlexless y}.
-\]
+કડક રીતે ``$\rlexless$''ને બદલે
+``$\Setabs{\tuple{x,y}\in (\alpha\disjointsum\beta)^2}{x \rlexless y}$''
+લખવું જોઈએ.
 જોકે ટૂંકાણ માટે આગળ પણ આ રીતે જ સંકેત વાપરીશું.
-\sourcecorrection{OLREA-162}{મૂળમાં સંબંધની જોડીઓ
-$\alpha\disjointsum\beta$માંથી લીધી છે. પરંતુ તે ગણ
-ક્રમિત કરવામાં આવતા ઘટકોનો પ્રદેશ છે; તેમની વચ્ચેનો
-સંબંધ તેના કાર્તેઝીય ગુણાકારનો ઉપગણ હોવો જોઈએ.
-તેથી સંબંધની જોડીઓ માટે $D\times D$ લીધું છે.}
 
 નીચેનું પરિણામ અને
 \olref[ordinals][ordtype]{thmOrdinalRepresentation}
@@ -105,12 +98,6 @@ $f$ લો, જ્યાં $\gamma \in \alpha$ માટે $f(\gamma) =
 \tuple{\gamma, 0}$ અને $f(\alpha) = \tuple{0,
 1}$.
 \end{proof}
-\sourcecorrection{OLMD-128}{મૂળની આ પંક્તિમાં
-પહેલેથી ચિહ્નિત થયેલા બે ગણો વચ્ચે ફરી
-``$\disjointsum$'' લખાયું છે; તેથી તે મૂળ
-$\alpha\disjointsum1$ સમાન નથી. અહીં વ્યાખ્યા
-મુજબ બંને ચિહ્નિત ભાગોનો યોગગણ ``$\cup$''
-લખ્યો છે.}
 \noindent
 વધુમાં, સરવાળો કેટલીક પુનરાવર્તી શરતો સંતોષે છે તે
 બતાવવું સરળ છે:
@@ -129,7 +116,7 @@ $\alpha\disjointsum1$ સમાન નથી. અહીં વ્યાખ્ય
 \begin{align*}
 	\alpha \ordplus  0
 	& = \ordtype{(\alpha \times \{0\}) \cup (0 \times \{1\}), \rlexless} \\
-	&= \ordtype{(\alpha \times \{0\}) \cup \emptyset, \rlexless}\\
+	&= \ordtype{\alpha \times \{0\}, \rlexless}\\
 	&= \alpha\\
 	\alpha \ordplus (\beta \ordplus  1)
 	%&= \ordtype{(\alpha\times \{0\}) \cup (\ordtype{\beta \ordplus  1}\times \{1\}), \rlexless} \\
@@ -137,10 +124,6 @@ $\alpha\disjointsum1$ સમાન નથી. અહીં વ્યાખ્ય
 	&= \ordtype{(\alpha\times \{0\}) \cup (\beta \times \{1\}), \rlexless} \ordplus 1\\
 	&= (\alpha \ordplus  \beta) \ordplus  1
 \end{align*}
-\sourcecorrection{OLMD-129}{મૂળમાં $0\times\{1\}$
-ખાલી ગણ હોવા છતાં આગળની પંક્તિમાં તે
-``$\{0\}$'' બની જાય છે. અહીં તેને
-``$\emptyset$'' રાખ્યું છે.}
 હવે $\beta \neq \emptyset$ સીમા ક્રમવાચક સંખ્યા
 હોય. $\delta < \beta$ હોય તો
 $\delta\ordplus 1 < \beta$ પણ છે; તેથી
@@ -171,15 +154,9 @@ $\delta < \beta$ માટે $\gamma = \alpha \ordplus
 આપી શકાય. અથવા માત્ર પુનરાવર્તી સમીકરણો આપીને
 \emph{પુનરાવર્તનથી} વ્યાખ્યા આપી શકાય. જોકે યોગ્ય
 રીતે કરીએ, તો બંનેના પરિણામ સમાન છે. કારણ કે
-\olref[spine][recursion]{transrecursionfun} અને
-\olref[spine][recursion]{simplerecursionschema}
+\olref[ordinals][ordtype]{thmOrdinalRepresentation}
 આ પુનરાવર્તી સમીકરણો \emph{અનન્ય} ક્રમવાચક સંખ્યાઓ
 નક્કી કરે છે તેની ખાતરી આપે છે.
-\sourcecorrection{OLMD-130}{મૂળમાં પુનરાવર્તી
-સમીકરણોની અનન્યતા માટે ક્રમવાચક-રજૂઆત પ્રમેયનો
-સંદર્ભ છે. તે સુક્રમને અનન્ય ક્રમપ્રકાર આપે છે;
-અહીં પુનરાવર્તન માટેના અસ્તિત્વ અને અનન્યતાનાં
-પરિણામોનો યોગ્ય સંદર્ભ આપ્યો છે.}
 
 ઘણી રીતે ક્રમવાચક અંકગણિત પ્રાકૃતિક સંખ્યાઓના
 સરવાળાની જેમ વર્તે છે. દાખલા તરીકે, નીચેનું સાબિત

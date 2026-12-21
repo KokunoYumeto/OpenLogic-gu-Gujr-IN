@@ -1,3 +1,203 @@
+% ---------------------------------------------------------------------------
+% Names for cross-references.
+% The texts use \zcref and \zcpageref. These lines work with both versions of
+% sty/open-logic.sty. If it loads zref-clever, the names are declared below
+% and the \crefname lines in the files of this translation have no effect.
+% If it loads cleveref, \zcref is passed on to cleveref.
+\ifdefined\zcsetup
+\providecommand*\crefname[3]{}
+\providecommand*\Crefname[3]{}
+\providecommand*\crefformat[2]{}
+\providecommand*\Crefformat[2]{}
+\providecommand*\crefpairconjunction{}
+\providecommand*\crefmiddleconjunction{}
+\providecommand*\creflastconjunction{}
+\providecommand*\crefpairgroupconjunction{}
+\providecommand*\crefmiddlegroupconjunction{}
+\providecommand*\creflastgroupconjunction{}
+\providecommand*\crefrangeconjunction{}
+\zcDeclareLanguage[gender={m,f,n},variants={direct,oblique,vocative}]{gujarati}
+\zcsetup{cap=false,lang=gujarati}
+\zcLanguageSetup{gujarati}{
+  namesep={\nobreakspace},
+  pairsep={ અને },
+  listsep={, },
+  lastsep={ અને },
+  tpairsep={ અને },
+  tlistsep={, },
+  tlastsep={ અને },
+  rangesep={થી~},
+  type=axiom,
+    gender=f,
+    variant=direct,
+    name-sg={સ્વયંસિદ્ધિ},
+    name-pl={સ્વયંસિદ્ધિઓ},
+    Name-sg={સ્વયંસિદ્ધિ},
+    Name-pl={સ્વયંસિદ્ધિઓ},
+  type=case,
+    gender=m,
+    variant=direct,
+    name-sg={કિસ્સો},
+    name-pl={કિસ્સાઓ},
+    Name-sg={કિસ્સો},
+    Name-pl={કિસ્સાઓ},
+  type=appendix,
+    gender=n,
+    variant=direct,
+    name-sg={પરિશિષ્ટ},
+    name-pl={પરિશિષ્ટો},
+    Name-sg={પરિશિષ્ટ},
+    Name-pl={પરિશિષ્ટો},
+  type=chapter,
+    gender=n,
+    variant=direct,
+    name-sg={પ્રકરણ},
+    name-pl={પ્રકરણો},
+    Name-sg={પ્રકરણ},
+    Name-pl={પ્રકરણો},
+  type=conv,
+    gender=f,
+    variant=direct,
+    name-sg={સંકેત-પરંપરા},
+    name-pl={સંકેત-પરંપરાઓ},
+    Name-sg={સંકેત-પરંપરા},
+    Name-pl={સંકેત-પરંપરાઓ},
+  type=corollary,
+    gender=m,
+    variant=direct,
+    name-sg={ઉપસિદ્ધાંત},
+    name-pl={ઉપસિદ્ધાંતો},
+    Name-sg={ઉપસિદ્ધાંત},
+    Name-pl={ઉપસિદ્ધાંતો},
+  type=definition,
+    gender=f,
+    variant=direct,
+    name-sg={વ્યાખ્યા},
+    name-pl={વ્યાખ્યાઓ},
+    Name-sg={વ્યાખ્યા},
+    Name-pl={વ્યાખ્યાઓ},
+  type=equation,
+    gender=n,
+    variant=direct,
+    name-sg={સમીકરણ},
+    name-pl={સમીકરણો},
+    Name-sg={સમીકરણ},
+    Name-pl={સમીકરણો},
+    refbounds-first-sg={,(,),},
+    refbounds={(,,,)},
+  type=example,
+    gender=n,
+    variant=direct,
+    name-sg={ઉદાહરણ},
+    name-pl={ઉદાહરણો},
+    Name-sg={ઉદાહરણ},
+    Name-pl={ઉદાહરણો},
+  type=figure,
+    gender=f,
+    variant=direct,
+    name-sg={આકૃતિ},
+    name-pl={આકૃતિઓ},
+    Name-sg={આકૃતિ},
+    Name-pl={આકૃતિઓ},
+  type=lemma,
+    gender=n,
+    variant=direct,
+    name-sg={લેમા},
+    name-pl={લેમાઓ},
+    Name-sg={લેમા},
+    Name-pl={લેમાઓ},
+  type=note,
+    gender=f,
+    variant=direct,
+    name-sg={નોંધ},
+    name-pl={નોંધો},
+    Name-sg={નોંધ},
+    Name-pl={નોંધો},
+  type=page,
+    gender=n,
+    variant=direct,
+    name-sg={પૃષ્ઠ},
+    name-pl={પૃષ્ઠો},
+    Name-sg={પૃષ્ઠ},
+    Name-pl={પૃષ્ઠો},
+  type=part,
+    gender=m,
+    variant=direct,
+    name-sg={ભાગ},
+    name-pl={ભાગો},
+    Name-sg={ભાગ},
+    Name-pl={ભાગો},
+  type=problem,
+    gender=m,
+    variant=direct,
+    name-sg={સ્વાધ્યાય},
+    name-pl={સ્વાધ્યાયો},
+    Name-sg={સ્વાધ્યાય},
+    Name-pl={સ્વાધ્યાયો},
+  type=proposition,
+    gender=n,
+    variant=direct,
+    name-sg={વિધાન},
+    name-pl={વિધાનો},
+    Name-sg={વિધાન},
+    Name-pl={વિધાનો},
+  type=remark,
+    gender=f,
+    variant=direct,
+    name-sg={નોંધ},
+    name-pl={નોંધો},
+    Name-sg={નોંધ},
+    Name-pl={નોંધો},
+  type=section,
+    gender=m,
+    variant=direct,
+    name-sg={પેટાવિભાગ},
+    name-pl={પેટાવિભાગો},
+    Name-sg={પેટાવિભાગ},
+    Name-pl={પેટાવિભાગો},
+  type=table,
+    gender=n,
+    variant=direct,
+    name-sg={કોષ્ટક},
+    name-pl={કોષ્ટકો},
+    Name-sg={કોષ્ટક},
+    Name-pl={કોષ્ટકો},
+  type=theorem,
+    gender=n,
+    variant=direct,
+    name-sg={પ્રમેય},
+    name-pl={પ્રમેયો},
+    Name-sg={પ્રમેય},
+    Name-pl={પ્રમેયો},
+}
+
+% Keep the language-specific reference names for these types.
+\AddToHook{begindocument/end}[olp-locale-reference-names]{%
+ \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{case}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
+}
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter},rangetopair=false}
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section,paragraph=section,subparagraph=section}}}
+\else
+\makeatletter
+\DeclareRobustCommand*\zcref[2][]{%
+  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
+  \ifx\olzcreftype\olzcrefS \Cref{#2}%
+  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
+  \else \cref{#2}\fi\fi}
+\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
+\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
+\makeatother
+\AddToHook{begindocument/end}[olp-locale-reference-appendix]{%
+  \crefname{appendix}{પરિશિષ્ટ}{પરિશિષ્ટો}\Crefname{appendix}{પરિશિષ્ટ}{પરિશિષ્ટો}%
+  \crefname{subappendix}{પરિશિષ્ટ}{પરિશિષ્ટો}\Crefname{subappendix}{પરિશિષ્ટ}{પરિશિષ્ટો}%
+}
+\fi
+% ---------------------------------------------------------------------------
+
 % Active locale adapter for upstream drivers. Original edition definitions retain CC BY 4.0.
 \setlocalecaption{gujarati}{preface}{પ્રસ્તાવના}
 \setlocalecaption{gujarati}{contents}{વિષયસૂચિ}
@@ -29,3 +229,34 @@
 \usetikzlibrary{babel}
 \AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
 \expandafter\addto\csname extrasgujarati\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
+
+\ifdefined\zcsetup
+% Do not hyphenate across a colour change at a Gujarati theorem heading.
+\newcommand*{\OLGujaratiHeading}{\lefthyphenmin=63\relax\righthyphenmin=63\relax\hyphenpenalty=10000\relax}
+\AtBeginEnvironment{defn}{\OLGujaratiHeading}
+\AtBeginEnvironment{prop}{\OLGujaratiHeading}
+\AtBeginEnvironment{thm}{\OLGujaratiHeading}
+\AtBeginEnvironment{cor}{\OLGujaratiHeading}
+\AtBeginEnvironment{lem}{\OLGujaratiHeading}
+\AtBeginEnvironment{conv}{\OLGujaratiHeading}
+\AtBeginEnvironment{axiom}{\OLGujaratiHeading}
+
+\fi
+
+\renewcommand*{\ollicensetext}[3]{#2ની કૃતિ #1નો પરવાનો #3 છે.}
+\renewcommand*{\olshortlicensetext}[1]{#1ની કૃતિ \textit{\href{\OLTlinkname}{\jobname}}\ifgitinfo{} / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\renewcommand*{\oluselicensetext}{%
+  આ પુસ્તક \href{https://openlogicproject.org/}{\OLPname}ના
+  \textit{\href{\OLTlinkname}{\OLTname}} પર આધારિત છે. મૂળ પાઠ
+  \href{https://creativecommons.org/licenses/by/4.0/}{\licensename}
+  હેઠળ વપરાયો છે.}
+\renewcommand*{\olshortuselicensetext}[2]{#2ની કૃતિ \textit{#1} \href{https://openlogicproject.org/}{OLP} પર આધારિત છે / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\renewcommand*{\olremixedby}{પુનઃસંકલન \OLPauthor}
+\renewcommand*{\olacknowledgements}{%
+  Open Logic Project કૅલ્ગરી યુનિવર્સિટીની
+  \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute of Teaching and Learning}
+  અને આલ્બર્ટા સરકારના રોકાણથી શક્ય બનેલા Alberta Open Educational Resources
+  (ABOER) Initiativeના ઉદાર સહયોગ બદલ આભાર માને છે.}
+\renewcommand*{\olillustrations}{મુખપૃષ્ઠનાં ચિત્રો \href{http://mattleadbeater.com}{Matthew Leadbeater}નાં છે. તે \href{https://creativecommons.org/licenses/by-nc/4.0/}{ક્રિએટિવ કૉમન્સ એટ્રિબ્યુશન-નોનકમર્શિયલ ૪.૦ આંતરરાષ્ટ્રીય પરવાના} હેઠળ વપરાયાં છે.}
+\renewcommand*{\olcolophon}{અક્ષરાંકન \LaTeX{} વડે Open Logic Gujarati Sans અને TeX Gyreમાં કર્યું છે.}
+\renewcommand*{\olbookrevision}{\emph{\OLPbooktitle}ની આ આવૃત્તિ Open Logic Projectની \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9} આવૃત્તિ પરથી તૈયાર કરી છે. પુસ્તક \url{\OLPsourcelink} પરથી મફત ઉતારી શકાય છે.}

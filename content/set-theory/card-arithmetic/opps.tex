@@ -70,6 +70,38 @@ $\cardplus$ અને $\cardtimes$ અદલબદલીય અને સહય�
 $\cardplus$ અને $\cardtimes$ સહયોગી છે તે સાબિત કરો.
 \end{prob}
 
+\begin{prop}\ollabel{cardopsmonotone}
+ધારો કે $\cardfont{a}, \cardfont{b}, \cardfont{c}$ ગણાંકો છે.
+\begin{enumerate}
+  \item\ollabel{cardopsmonotone1} જો $\cardfont{b} \leq \cardfont{c}$,
+  તો $\cardfont{a} \cardplus \cardfont{b} \leq \cardfont{a}
+  \cardplus \cardfont{c}$ અને $\cardfont{a} \cardtimes \cardfont{b}
+  \leq \cardfont{a} \cardtimes \cardfont{c}$.
+  \item\ollabel{cardopsmonotone2} જો $2 \leq \cardfont{b} \leq
+  \cardfont{a}$, તો $\cardfont{a} \cardplus \cardfont{b} \leq
+  \cardfont{a} \cardtimes \cardfont{b}$.
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+\olref{cardopsmonotone1} માટે ધારો કે $\cardfont{b} \leq
+\cardfont{c}$. ગણાંકો ક્રમવાચક સંખ્યાઓ હોવાથી $\cardfont{b} \subseteq
+\cardfont{c}$. તેથી $\cardfont{a} \disjointsum \cardfont{b}
+\subseteq \cardfont{a} \disjointsum \cardfont{c}$ અને $\cardfont{a}
+\times \cardfont{b} \subseteq \cardfont{a} \times \cardfont{c}$.
+હવે \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}
+પરથી ઇચ્છેલું પરિણામ મળે છે.
+
+\olref{cardopsmonotone2} માટે ધારો કે $2 \leq \cardfont{b} \leq
+\cardfont{a}$. \olref{cardopsmonotone1} પરથી $\cardfont{a} \cardplus
+\cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a}$. વળી,
+$2 = \{0, 1\}$ હોવાથી $\cardfont{a} \disjointsum \cardfont{a} =
+\cardfont{a} \times 2$. આથી $\cardfont{a} \cardplus \cardfont{a} =
+\cardfont{a} \cardtimes 2$. છેલ્લે, ફરીથી \olref{cardopsmonotone1}
+વાપરતાં $\cardfont{a} \cardtimes 2 \leq \cardfont{a} \cardtimes
+\cardfont{b}$ મળે છે.
+\end{proof}
+
 \begin{prop}
 $A$ અનંત હોય જો અને માત્ર જો
 $\card{A} \cardplus 1 = 1 \cardplus \card{A} = \card{A}$.

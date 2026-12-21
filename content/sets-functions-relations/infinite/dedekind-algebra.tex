@@ -31,25 +31,19 @@
 શરત \olref{repeatedapplication}ને ગણસૈદ્ધાંતિક રીતે આ પ્રમાણે ફરી
 ઘડવામાં હતી:
 \begin{enumerate}
-	\item[3$'$.] પ્રાકૃતિક સંખ્યાઓ $0$ ધરાવતો એવો નાનામાં નાનો ગણ છે જે
+	\item[3$'$.] પ્રાકૃતિક સંખ્યાઓ એવો નાનામાં નાનો ગણ છે જે
 	\emph{અનુગામી ફલન હેઠળ સંવૃત} છે: એટલે કે, ગણના કોઈ પણ
 	!!{element} પર $s$ લગાડીએ તો ગણનો બીજો !!{element} મળે છે.
 \end{enumerate}
 પરંતુ આ વાત આપણે ધીમે ધીમે પૂરેપૂરી સ્પષ્ટ કરવી પડશે.
 
 \begin{defn}\ollabel{Closure}
-	દરેક ફલન $f \colon A \to A$ માટે ગણ $X \subseteq A$ એ
+દરેક ફલન $f$ માટે ગણ $X$ એ
 	$f$-\emph{સંવૃત} છે ત્યારે અને માત્ર ત્યારે જ્યારે $(\forall x \in X)f(x) \in X$.
-	હવે દરેક $o \in A$ માટે વ્યાખ્યા કરીએ:
-	$$\closureofunder{f}{o} = \bigcap\Setabs{X \subseteq A}{o \in X\text{ અને }X
+	હવે દરેક $o$ માટે વ્યાખ્યા કરીએ:
+	$$\closureofunder{f}{o} = \bigcap\Setabs{X}{o \in X\text{ અને }X
 \text{ એ $f$-સંવૃત છે}}$$
 \end{defn}
-\sourcecorrection{OLINF-001}{મૂળની \texttt{dedekind-algebra.tex},
-પંક્તિઓ 41--65માં સંવરણની વ્યાખ્યા કોઈ પણ $f$ અને $o$ માટે અપાઈ
-છે, પછીના લેમામાં $A$ને બાંધ્યા વિના $o\in A$ લખાયું છે, અને
-સાબિતીમાં $\ran{f}\cup\{o\}$ એ $f$-સંવૃત હોવાનો ઉપયોગ થાય છે.
-આ દલીલને જરૂરી અને પછીના બધા ઉપયોગો સાથે સુસંગત એવી ધારણા
-$f\colon A\to A$, $X\subseteq A$ અને $o\in A$ અહીં સ્પષ્ટ કરી છે.}
 
 આમ $\closureofunder{f}{o}$ એ એવા બધા $f$-સંવૃત ગણોનો છેદ છે
 જેમનો !!a{element}~$o$ છે. તેથી સહજ રીતે,
@@ -57,7 +51,7 @@ $\closureofunder{f}{o}$ એ !!a{element} તરીકે $o$ ધરાવતો
 \emph{નાનામાં નાનો} $f$-સંવૃત ગણ છે. આગળનું પરિણામ આ સહજ વિચારને
 ચોક્કસ બનાવે છે;
 \begin{lem}\ollabel{closureproperties}
-	દરેક ફલન $f \colon A \to A$ અને દરેક $o \in A$ માટે:
+	દરેક ફલન $f$ અને દરેક $o \in A$ માટે:
 	\begin{enumerate}
 		\item\ollabel{closurehaselem} $o \in \closureofunder{f}{o}$; અને
 		\item\ollabel{closureclosed} $\closureofunder{f}{o}$ એ $f$-સંવૃત છે; અને
@@ -100,8 +94,8 @@ $A = \closureofunder{f}{o}$ હોવાથી આપણું પહેલા�
 $A$ એ !!a{element} તરીકે $o$ ધરાવતો નાનામાં નાનો $f$-સંવૃત ગણ છે.
 ડેડેકિન્ડ બીજગણિત સ્પષ્ટપણે ડેડેકિન્ડ-અનંત છે; વ્યાખ્યાની કલમો
 \olref{ded:proper} અને \olref{ded:injection} જ જુઓ. પરંતુ વધુ રસપ્રદ
-હકીકત એ છે કે કોઈ પણ ડેડેકિન્ડ-અનંત ગણના યોગ્ય ઉપગણ પર ડેડેકિન્ડ બીજગણિત મેળવી
-શકાય છે.
+હકીકત એ છે કે કોઈ પણ ડેડેકિન્ડ-અનંત ગણને ડેડેકિન્ડ બીજગણિતમાં
+ફેરવી શકાય છે.
 
 \begin{thm}\ollabel{thm:DedekindInfiniteAlgebra}
 જો કોઈ ડેડેકિન્ડ-અનંત ગણ હોય, તો કોઈ ડેડેકિન્ડ બીજગણિત હોય છે.

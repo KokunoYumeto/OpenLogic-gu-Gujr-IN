@@ -87,7 +87,7 @@ $\eq[t_1][t_2]$. છેલ્લા બે કિસ્સામાં આપણ
     \]
     $i=1$, \dots,~$k$ માટે \olref{prop:valindep}થી
     $\Value{t_i}{M}[s_1]=\Value{t_i}{M}[s_2]$. તેથી આપણને
-    $\langle \Value{t_1}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
+    $\langle \Value{t_i}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
     \in \Assign{R}{M}$ પણ મળે છે, અને તેથી
     $\Sat{M}{\indfrm}[s_2]$.}
 \item
@@ -104,8 +104,7 @@ $\eq[t_1][t_2]$. છેલ્લા બે કિસ્સામાં આપણ
     તેથી $\Sat{M}{\eq[t_1][t_2]}[s_2]$.}
 \end{enumerate}
 
-હવે~$!A$ કરતાં ઓછી સંકુલતા ધરાવતા બધા !!{formula}s~$!B$ માટે અને
-$!B$ના મુક્ત ચલો પર સંમત થતી બધી ચલ-નિયુક્તિઓ $s_1$, $s_2$ માટે,
+હવે~$!A$ કરતાં ઓછી સંકુલતા ધરાવતા બધા !!{formula}s~$!B$ માટે
 $\Sat{M}{!B}[s_1]$ ત્યારે અને માત્ર ત્યારે જ્યારે $\Sat{M}{!B}[s_2]$
 એમ ધારો. અનુમાનાત્મક પગલું~$!A$ના મુખ્ય સંક્રિયકથી નક્કી થતા કિસ્સાઓ
 પ્રમાણે આગળ વધે છે. દરેક કિસ્સામાં આપણે !!{biconditional}ની માત્ર આગળની દિશા
@@ -182,7 +181,7 @@ $\Sat{M}{!B}[s_1]$ ત્યારે અને માત્ર ત્યાર�
       $\Sat{M}{!B}[\Subst{s_1}{m}{x}]$. આપણે બતાવવું છે કે દરેક
       $m \in \Domain{M}$ માટે $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$ પણ.
       તેથી મનસ્વી $m \in \Domain{M}$ લો અને
-      $s_1'=\Subst{s_1}{m}{x}$ તથા $s_2'=\Subst{s_2}{m}{x}$ વિચારો.
+      $s_1'=\Subst{s}{m}{x}$ તથા $s_2'=\Subst{s}{m}{x}$ વિચારો.
       આપણને $\Sat{M}{!B}[s_1']$ મળે છે. ~$!B$ના મુક્ત ચલો
       $x_1$, \dots, $x_n$ અને~$x$માંના છે. $s_1'$ અને~$s_2'$, અનુક્રમે
       $s_1$ અને~$s_2$નાં $x$-રૂપાંતરો છે અને પૂર્વધારણાથી
@@ -286,10 +285,10 @@ $!A \in \Gamma$ માટે $\Sat{M}{!A}$.
 
 \begin{prob}
 \DeclareRobustCommand{\VDash}{\mathrel{||}\joinrel\Relbar}
-ધારો કે $\Lang L$ !!{function}s વિનાની ભાષા છે. જરૂર હોય તો નવા અચળો ઉમેરી ભાષા વિસ્તારો. !!{structure}
+ધારો કે $\Lang L$ !!{function}s વિનાની ભાષા છે. !!{structure}
 ~$\Struct M$,~!!a{constant}~$c$ અને $a \in \Domain M$ આપેલાં હોય,
 ત્યારે $\Struct M[a/c]$ને~$\Struct M$ જેવી જ !!{structure} તરીકે
-વ્યાખ્યાયિત કરો, માત્ર $\Assign{c}{M[a/c]}=a$ રાખો (જો $c$ નવો હોય તો ભાષા વિસ્તારો).
+વ્યાખ્યાયિત કરો, માત્ર $\Assign{c}{M[a/c]}=a$ રાખો.
 !!{sentence}s~$!A$ માટે $\Struct M \VDash !A$ આ રીતે વ્યાખ્યાયિત કરો:
 \begin{enumerate}
 \tagitem{prvFalse}{%
@@ -344,7 +343,7 @@ $!A \in \Gamma$ માટે $\Sat{M}{!A}$.
     ન હોય.}}{}
 \end{enumerate}
 ~$!A$માંના બધા મુક્ત !!{variable}s $x_1$, \dots,~$x_n$,~$!A$માં ન
-આવતા પરસ્પર ભિન્ન અચળસંકેતો $c_1$, \dots,~$c_n$,~$a_1$, \dots,
+આવતા અચળસંકેતો $c_1$, \dots,~$c_n$,~$a_1$, \dots,
 $a_n \in \Domain M$ અને $s(x_i)=a_i$ હોય.
 
 આ બતાવો:
@@ -365,7 +364,7 @@ $\Sat{M'}{\lforall[x][!A(x,f(x))]}$.
 
 (આ પ્રશ્ન સ્કોલેમના પ્રમેય તરીકે જાણીતા પરિણામનો એક ખાસ કિસ્સો છે;
 $\lforall[x][!A(x,f(x))]$ને
-$\lforall[x][\lexists[y][!A(x,y)]]$નું \emph{સ્કોલેમીકરણ}
+$\lforall[x][\lexists[y][!A(x,y)]]$નું \emph{સ્કોલેમ સામાન્ય સ્વરૂપ}
 કહે છે.)
 \end{prob}
 
