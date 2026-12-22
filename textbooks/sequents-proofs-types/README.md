@@ -1,6 +1,6 @@
 # સિક્વન્ટો, સાબિતીઓ, પ્રકારો
 
-_સિક્વન્ટો, સાબિતીઓ, પ્રકારો_ એ Open Logic Project પર આધારિત, સાબિતી-સિદ્ધાંત પરના પાઠ્યપુસ્તક _[Sequents, Proofs, Types](https://builds.openlogicproject.org/textbooks/sequents-proofs-types/)_નો ગુજરાતી અનુવાદ છે. આ પુસ્તક પર હજી ઘણું કામ ચાલુ છે!
+_સિક્વન્ટો, સાબિતીઓ, પ્રકારો_ એ Open Logic Project પર આધારિત, સાબિતી-સિદ્ધાંત પરના પાઠ્યપુસ્તક [_Sequents, Proofs, Types_](https://builds.openlogicproject.org/textbooks/sequents-proofs-types/)નો ગુજરાતી અનુવાદ છે. આ પુસ્તક પર હજી ઘણું કામ ચાલુ છે!
 
 આ અનુવાદ કૃત્રિમ બુદ્ધિમત્તાએ કર્યો છે અને કોઈ માણસે તેની સમીક્ષા કરી નથી. આ પુસ્તકની પ્રસ્તાવના, પરિચય અને તેનાં પોતાનાં શીર્ષકોનો અનુવાદ Claude Opus 5.6એ (Anthropic, effort max) કર્યો છે. પ્રકરણો [Open Logic Projectના ગુજરાતી અનુવાદ](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN) (KokunoYumeto સંગ્રહ)માંથી લીધાં છે; તેમનો અનુવાદ કરનાર મોડેલોનાં નામ એ અનુવાદના READMEમાં છે.
 

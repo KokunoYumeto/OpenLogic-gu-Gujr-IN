@@ -3,12 +3,12 @@
 [![ગણો, તર્ક, સંગણન](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/latest/download/slc-gu.png)](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/latest/download/slc-screen-gu.pdf)
 
 _ગણો, તર્ક, સંગણન_ એ અધિતર્કના પ્રારંભિક પાઠ્યપુસ્તકનો, Richard Zachના
-_[Sets, Logic, Computation](https://slc.openlogicproject.org/)_નો, ગુજરાતી
+[_Sets, Logic, Computation_](https://slc.openlogicproject.org/)નો, ગુજરાતી
 અનુવાદ છે. તેમાં સહજ ગણસિદ્ધાંત, પ્રથમ-ક્રમ તર્કશાસ્ત્ર, સિક્વન્ટ કલન અને
 સ્વાભાવિક નિગમન, પૂર્ણતા, સઘનતા અને લેવેનહાઇમ–સ્કોલેમ પ્રમેયો, ટ્યુરિંગ
 મશીનો, તથા અટકવાની સમસ્યાની અને પ્રથમ-ક્રમ તર્કશાસ્ત્રની અનિર્ણેયતા આવે છે. તે
 સ્નાતક કક્ષાના એવા વિદ્યાર્થીઓ માટે છે જેમને ઔપચારિક તર્કશાસ્ત્રની થોડી પૂર્વજાણકારી
-છે, દાખલા તરીકે _[forall x](https://forallx.openlogicproject.org)_માં આવરી
+છે, દાખલા તરીકે [_forall x_](https://forallx.openlogicproject.org)માં આવરી
 લેવાયેલી સામગ્રીની.
 
 - [સ્ક્રીન આવૃત્તિ (PDF)](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/latest/download/slc-screen-gu.pdf)

@@ -1,6 +1,6 @@
 # જો આમ હોય તો?
 
-_જો આમ હોય તો?_ એ Open Logic Project પર આધારિત, અશાસ્ત્રીય તર્કશાસ્ત્રો પરના પાઠ્યપુસ્તકનો, Audrey Yap અને Richard Zachના _[What If?](https://builds.openlogicproject.org/textbooks/what-if/)_નો, ગુજરાતી અનુવાદ છે. આ પુસ્તક પર હજી કામ ચાલુ છે અને તે હજી પૂરું થયું નથી!
+_જો આમ હોય તો?_ એ Open Logic Project પર આધારિત, અશાસ્ત્રીય તર્કશાસ્ત્રો પરના પાઠ્યપુસ્તકનો, Audrey Yap અને Richard Zachના [_What If?_](https://builds.openlogicproject.org/textbooks/what-if/)નો, ગુજરાતી અનુવાદ છે. આ પુસ્તક પર હજી કામ ચાલુ છે અને તે હજી પૂરું થયું નથી!
 
 આ અનુવાદ કૃત્રિમ બુદ્ધિમત્તાએ કર્યો છે અને કોઈ માણસે તેની સમીક્ષા કરી નથી. આ પુસ્તકની પ્રસ્તાવના, પરિચય અને તેનાં પોતાનાં શીર્ષકોનો અનુવાદ Claude Opus 5.6એ (Anthropic, effort max) કર્યો છે. પ્રકરણો [Open Logic Projectના ગુજરાતી અનુવાદ](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN) (KokunoYumeto સંગ્રહ)માંથી લીધાં છે; તેમનો અનુવાદ કરનાર મોડેલોનાં નામ એ અનુવાદના READMEમાં છે.
 
