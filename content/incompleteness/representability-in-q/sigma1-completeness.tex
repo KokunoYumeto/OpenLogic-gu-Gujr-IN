@@ -28,7 +28,7 @@ $\lexists[x][!B(x)]$ આકારનું
 સંયોજકો અને સીમિત પરિમાણકો
 વડે રચાયેલું છે. આપણે બતાવીશું
 કે $!A$ એ $\Struct{N}$માં
-સાચું $\Sigma_1$ !!{sentence}
+સત્ય $\Sigma_1$ !!{sentence}
 હોય, તો $\Th{Q} \Proves !A$
 (\olref{thm:sigma1-completeness}).
 
@@ -53,7 +53,7 @@ $\bforall{x < t}{!A(x)}$
 \ollabel{defn:delta0-sigma1-pi1-frm}
 !!{formula}~$!B$ એ $\Delta_0$
 ત્યારે કહેવાય જ્યારે તે
-આણ્વિક !!{formula}sમાંથી
+પરમાણુરૂપ !!{formula}sમાંથી
 માત્ર વિધાનાત્મક સંયોજકો
 અને સીમિત પરિમાણીકરણ
 વડે રચાયેલું હોય.
@@ -311,7 +311,7 @@ $\Th{Q} \Proves
 
 \begin{lem}
 \ollabel{lem:delta0-completeness}
-$!A$ એ $\Struct{N}$માં સાચું
+$!A$ એ $\Struct{N}$માં સત્ય
 $\Delta_0$ !!{sentence} હોય,
 તો $\Th{Q} \Proves !A$.
 \end{lem}
@@ -331,9 +331,9 @@ $\Delta_0$ !!{sentence} હોય,
 
 \begin{enumerate}
 \item માનો કે $(!A \land !B)$
-$\Struct{N}$માં સાચું છે;
+$\Struct{N}$માં સત્ય છે;
 ત્યારે $!A$ અને~$!B$ બંને
-$\Struct{N}$માં સાચાં છે.
+$\Struct{N}$માં સત્ય છે.
 આગમન-પૂર્વધારણા પ્રમાણે
 $\Th{Q} \Proves !A$ અને
 $\Th{Q} \Proves !B$;
@@ -342,23 +342,23 @@ $\Th{Q} \Proves (!A \land !B)$.
 %
 \item માનો કે
 $\lnot (!A \land !B)$ એ
-$\Struct{N}$માં સાચું છે;
+$\Struct{N}$માં સત્ય છે;
 ત્યારે $\lnot !A$ અથવા
 $\lnot !B$ એ $\Struct{N}$માં
-સાચું છે. વ્યાપકતા ગુમાવ્યા
-વિના પહેલું સાચું છે એમ
+સત્ય છે. વ્યાપકતા ગુમાવ્યા
+વિના પહેલું સત્ય છે એમ
 ધારો. આગમન-પૂર્વધારણા પ્રમાણે
 $\Th{Q} \Proves \lnot !A$;
 તેથી તર્કથી $\Th{Q} \Proves
 \lnot (!A \land !B)$.
 %
 \item માનો કે $(!A \lor !B)$
-$\Struct{N}$માં સાચું છે;
+$\Struct{N}$માં સત્ય છે;
 ત્યારે $!A$ એ $\Struct{N}$માં
-સાચું છે અથવા~$!B$ એ
-$\Struct{N}$માં સાચું છે.
+સત્ય છે અથવા~$!B$ એ
+$\Struct{N}$માં સત્ય છે.
 વ્યાપકતા ગુમાવ્યા વિના પહેલું
-સાચું છે એમ ધારો.
+સત્ય છે એમ ધારો.
 આગમન-પૂર્વધારણા પ્રમાણે
 $\Th{Q} \Proves !A$;
 તેથી તર્કથી $\Th{Q} \Proves
@@ -366,10 +366,10 @@ $\Th{Q} \Proves !A$;
 %
 \item માનો કે
 $\lnot(!A \lor !B)$ એ
-$\Struct{N}$માં સાચું છે;
+$\Struct{N}$માં સત્ય છે;
 ત્યારે $\lnot !A$ અને
 $\lnot !B$ બંને $\Struct{N}$માં
-સાચાં છે. આગમન-પૂર્વધારણા
+સત્ય છે. આગમન-પૂર્વધારણા
 પ્રમાણે $\Th{Q} \Proves
 \lnot !A$ અને
 $\Th{Q} \Proves \lnot !B$.
@@ -379,12 +379,12 @@ $\Th{Q} \Proves
 %
 \item માનો કે
 $\bforall{x<t}{!A(x)}$
-$\Struct{N}$માં સાચું છે,
+$\Struct{N}$માં સત્ય છે,
 જ્યાં~$t$ બંધ પદ અને
 $k=\Value{t}{N}$. આગમન-પૂર્વધારણા તથા તર્ક પ્રમાણે
 દરેક $n < \Value{t}{N}$
 માટે $!A(\num n)$ એ
-$\Struct{N}$માં સાચું હોય,
+$\Struct{N}$માં સત્ય હોય,
 તો $\Th{Q} \Proves
 !A(\num 0) \land \dots \land !A(\num{k-1})$.
 \olref{lem:bounded-quant-equiv}
@@ -400,46 +400,40 @@ $\bexists{x < t}{!A(x)}$
 %
 \item માનો કે
 $\lnot \bforall{x<t}{!A(x)}$
-$\Struct{N}$માં સાચું છે,
+$\Struct{N}$માં સત્ય છે,
 જ્યાં~$t$ બંધ પદ છે.
 આ !!{sentence} એ
 !!{sentence}
-$\bexists{x<t}{\lnot !A(x)}$
-ની સમકક્ષ છે, અને સમકક્ષતા
-$\Th{Q}$માં નિગમ્ય છે;
+$\bexists{x<t}{\lnot !A(x)}$ની
+ સમકક્ષ છે, અને સમકક્ષતા $\Th{Q}$માં નિષ્પન્ન કરી શકાય એવી છે;
 તેથી સીમિત અસ્તિત્વવાચક
 પરિમાણકની દલીલ વાપરી શકીએ.
 %
 \item તેવી જ રીતે માનો કે
 $\lnot \bexists{x<t}!A(x)$
-$\Struct{N}$માં સાચું છે,
+$\Struct{N}$માં સત્ય છે,
 જ્યાં~$t$ બંધ પદ છે.
 આ !!{sentence} એ
 $\Th{Q}$માં
-$\bforall{x<t}{\lnot!A(x)}$
-ની સમકક્ષ છે; તેથી
+$\bforall{x<t}{\lnot!A(x)}$ની
+ સમકક્ષ છે; તેથી
 સીમિત સર્વવાચક પરિમાણકની
 દલીલ વાપરી શકીએ.
 %
 \item છેલ્લે માનો કે
 $\lnot !A$ એ $\Struct{N}$માં
-સાચું છે. હવે માત્ર બે
+સત્ય છે. હવે માત્ર બે
 કિસ્સા બાકી છે: $!A$
-આણ્વિક છે, અથવા કોઈ
+પરમાણુરૂપ છે, અથવા કોઈ
 $\Delta_0$ !!{sentence}~$!B$
 માટે
 $\lnot !A \ident \lnot\lnot !B$.
-જો $!A$ આણ્વિક હોય, તો
+જો $!A$ પરમાણુરૂપ હોય, તો
 \olref{lem:atomic-completeness}
 પ્રમાણે $\Th{Q} \Proves
 \lnot !A$. જો
 $\lnot !A \ident \lnot\lnot !B$,
-તો તર્કથી તે~$!B$ની
-$\Th{Q}$માં સાબિત કરી શકાય
-એવી સમકક્ષતા ધરાવે છે.
-તે $\Struct{N}$માં સાચું છે,
-કારણ કે $\lnot !A$ પણ
-$\Struct{N}$માં સાચું છે.
+તો તર્કથી તે $\Th{Q}$માં સાબિતીક્ષમ રીતે~$!B$ને સમકક્ષ છે, અને $!B$ એ $\Struct{N}$માં સત્ય છે, કારણ કે $\lnot !A$ એ $\Struct{N}$માં સત્ય છે.
 તેથી આગમન-પૂર્વધારણા પ્રમાણે
 $\Th{Q} \Proves \lnot !A$.
 \end{enumerate}
@@ -453,14 +447,14 @@ $\Th{Q} \Proves \lnot !A$.
 
 \begin{thm}
 \ollabel{thm:sigma1-completeness}
-$!A$ એ $\Struct{N}$માં સાચું
+$!A$ એ $\Struct{N}$માં સત્ય
 $\Sigma_1$ !!{sentence} હોય,
 તો $\Th{Q} \Proves !A$.
 \end{thm}
 
 \begin{proof}
 $\lexists{x}!A(x)$ એ
-$\Struct{N}$માં સાચું
+$\Struct{N}$માં સત્ય
 $\Sigma_1$ !!{sentence}
 હોય, તો કોઈ પ્રાકૃતિક
 સંખ્યા~$n$ અને ચલ-નિયુક્તિ~$s$

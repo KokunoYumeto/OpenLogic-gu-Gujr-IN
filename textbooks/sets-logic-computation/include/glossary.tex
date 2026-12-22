@@ -1,7 +1,7 @@
 \newglossaryentry{dtheorem}{
   name={નિગમન પ્રમેય},
   sort={032},
-  description={ધારણામાંથી વાક્યની ફલિતતા અને સાબિતીક્ષમતાને અનુરૂપ પ્રેરણની ફલિતતા અને સાબિતીક્ષમતા સાથે સાંકળે છે. અર્થવિચારી સ્વરૂપમાં (\olref[fol][syn][sem]{thm:sem-deduction}) તે કહે છે કે $\Gamma \cup \{!A\} \Entails !B$ ત્યારે અને માત્ર ત્યારે જ જ્યારે $\Gamma \Entails !A \lif !B$. સાબિતી-સૈદ્ધાંતિક સ્વરૂપમાં તે કહે છે કે $\Gamma \cup \{!A\} \Proves !B$ ત્યારે અને માત્ર ત્યારે જ જ્યારે $\Gamma \Proves !A \lif !B$}}
+  description={ધારણામાંથી વાક્યની ફલિતતા અને સાબિતીક્ષમતાને અનુરૂપ શરતી વિધાનની ફલિતતા અને સાબિતીક્ષમતા સાથે સાંકળે છે. અર્થવિચારી સ્વરૂપમાં (\olref[fol][syn][sem]{thm:sem-deduction}) તે કહે છે કે $\Gamma \cup \{!A\} \Entails !B$ ત્યારે અને માત્ર ત્યારે જ જ્યારે $\Gamma \Entails !A \lif !B$. સાબિતી-સૈદ્ધાંતિક સ્વરૂપમાં તે કહે છે કે $\Gamma \cup \{!A\} \Proves !B$ ત્યારે અને માત્ર ત્યારે જ જ્યારે $\Gamma \Proves !A \lif !B$}}
 
 \newglossaryentry{set-extensionality}{
   name={ઘટકો દ્વારા નિર્ધારિત સમાનતા (ગણો)},
@@ -73,7 +73,7 @@
   description={$A$ના એવા બધા ઘટકોનો ગણ જે $B$ના પણ ઘટકો ન હોય: $A\setminus B=\Setabs{x}{x\in A \text{ અને } x\notin B}$ (જુઓ \olref[sfr][set][uni]{sec})}}
 
 \newglossaryentry{disjoint}{
-  name={વિચ્છિન્ન ગણો},
+  name={અલગ ગણો},
   sort={0615},
   description={કોઈ સામાન્ય ઘટક ન ધરાવતા બે ગણો (જુઓ \olref[sfr][set][uni]{sec})}}
 
@@ -217,7 +217,7 @@
 \newglossaryentry{enumeration}{
   name={પરિગણના},
   sort={040},
-  description={ગણ $A$ના બધા ઘટકોની સંભવતઃ અનંત યાદી; ઔપચારિક રીતે, વ્યાપ્ત ફલન $f\colon \Nat\to A$ (જુઓ \olref[sfr][siz][enm]{sec})}}
+  description={ગણ $A$ના બધા ઘટકોની યાદી, જે અનંત પણ હોઈ શકે; ઔપચારિક રીતે, વ્યાપ્ત ફલન $f\colon \Nat\to A$ (જુઓ \olref[sfr][siz][enm]{sec})}}
 
 \newglossaryentry{equinumerous}{
   name={સામ્ય ગણો},
@@ -237,7 +237,7 @@
 \newglossaryentry{mos}{
   name={નિદર્શ},
   sort={033},
-  description={જે સંરચનામાં $\Gamma$નું દરેક વાક્ય સાચું છે તે $\Gamma$નું નિદર્શ છે (જુઓ \olref[fol][mat][exs]{sec})}}
+  description={જે સંરચનામાં $\Gamma$નું દરેક વાક્ય સત્ય છે તે $\Gamma$નું નિદર્શ છે (જુઓ \olref[fol][mat][exs]{sec})}}
 
 \newglossaryentry{closed}{
   name={બંધ},
@@ -318,10 +318,10 @@
   description={બે \glspl{variable assignment} $x$-રૂપાંતરો છે, $s \sim_x s'$, જો તે વધુમાં વધુ~$x$ને જે ફાળવે છે તેમાં જુદી પડતી હોય (જુઓ \olref[fol][syn][sat]{sec})}}
 
 \newglossaryentry{valid}{
-  name={પ્રમાણભૂત},
+  name={માન્ય},
   symbol={\ensuremath{\Entails !A}},
-  sort={048},
-  description={વાક્ય $!A$ \emph{પ્રમાણભૂત} છે ત્યારે અને માત્ર ત્યારે જ જ્યારે દરેક \gls{structure} $\Struct M$ માટે $\Sat{M}{!A}$ (જુઓ \olref[fol][syn][sem]{sec})}}
+  sort={0545},
+  description={વાક્ય $!A$ \emph{માન્ય} છે ત્યારે અને માત્ર ત્યારે જ જ્યારે દરેક \gls{structure} $\Struct M$ માટે $\Sat{M}{!A}$ (જુઓ \olref[fol][syn][sem]{sec})}}
 
 \newglossaryentry{entailment}{
   name={ફલિતતા},
@@ -379,7 +379,7 @@
 \newglossaryentry{halting problem}{
   name={અટકવાની સમસ્યા},
   sort={001},
-  description={(કોઈ પણ $e$, $n$ માટે) ટ્યુરિંગ મશીન~$M_e$~$n$ સ્ટ્રોકના ઇનપુટ માટે અટકે છે કે કેમ તે નક્કી કરવાની સમસ્યા (જુઓ \olref[tur][und][hal]{sec})}}
+  description={(કોઈ પણ $e$, $n$ માટે) ટ્યુરિંગ મશીન~$M_e$ એ~$n$ સ્ટ્રોકના ઇનપુટ માટે અટકે છે કે કેમ તે નક્કી કરવાની સમસ્યા (જુઓ \olref[tur][und][hal]{sec})}}
 
 \newglossaryentry{bound}{
   name={બદ્ધ},

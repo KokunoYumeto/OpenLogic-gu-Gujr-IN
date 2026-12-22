@@ -25,9 +25,9 @@ $\Struct M$ તથા~$s$ દ્વારા કરેલી નિયુક્�
 
 \begin{prop}[પ્રસ્તુત ઘટકો દ્વારા નિર્ધારણ]
   \ollabel{prop:extensionality}
-  $!A$ !!a{formula} હોય;~$\Struct M_1$ અને~$\Struct M_2$ એવી
-  !!{structure}s હોય કે $\Domain{M_1}=\Domain{M_2}$; અને~$s$ એ
-  $\Domain{M_1}=\Domain{M_2}$ પરની ચલ-નિયુક્તિ હોય. જો~$!A$માં આવતા
+  ધારો કે $!A$ !!a{formula} છે;~$\Struct M_1$ અને~$\Struct M_2$ એવી
+  !!{structure}s છે કે $\Domain{M_1}=\Domain{M_2}$; અને~$s$ એ
+  $\Domain{M_1}=\Domain{M_2}$ પરની ચલ-નિયુક્તિ છે. જો~$!A$માં આવતા
   દરેક !!{constant}~$c$, સંબંધસંકેત~$R$ અને !!{function}~$f$ માટે
   $\Assign{c}{M_1}=\Assign{c}{M_2}$,
   $\Assign{R}{M_1}=\Assign{R}{M_2}$ અને
@@ -39,7 +39,7 @@ $\Struct M$ તથા~$s$ દ્વારા કરેલી નિયુક્�
 \begin{proof}
   પહેલાં~$t$ પરના આગમન વડે સાબિત કરો કે દરેક પદ માટે
   $\Value{t}{M_1}[s]=\Value{t}{M_2}[s]$. પછી હમણાં સાબિત કરેલા દાવાનો
-  આગમનના પાયામાં (જ્યાં~$!A$ આણ્વિક છે) ઉપયોગ કરીને~$!A$ પરના
+  આગમનના પાયામાં (જ્યાં~$!A$ પરમાણુરૂપ છે) ઉપયોગ કરીને~$!A$ પરના
   આગમન વડે વિધાન સાબિત કરો.
 \end{proof}
 
@@ -49,8 +49,8 @@ $\Struct M$ તથા~$s$ દ્વારા કરેલી નિયુક્�
 
 \begin{cor}[!!^{sentence}s માટે પ્રસ્તુત ઘટકો દ્વારા નિર્ધારણ]
   \ollabel{cor:extensionality-sent}
-  $!A$ !!a{sentence} હોય અને~$\Struct{M_1}$, $\Struct{M_2}$
-  \olref{prop:extensionality}માં હોય તેવાં હોય. ત્યારે
+  ધારો કે $!A$ !!a{sentence} છે અને~$\Struct{M_1}$, $\Struct{M_2}$
+  \olref{prop:extensionality}માં છે તેવી છે. ત્યારે
   $\Sat{M_1}{!A}$ ત્યારે અને માત્ર ત્યારે જ્યારે $\Sat{M_2}{!A}$.
 \end{cor}
 
@@ -62,7 +62,7 @@ $\Struct M$ તથા~$s$ દ્વારા કરેલી નિયુક્�
 સંતોષે છે કે નહીં, માત્ર તેના ઉપપદોનાં મૂલ્યો પર આધાર રાખે છે.
 
 \begin{prop}\ollabel{prop:ext-terms}
-$\Struct M$ !!a{structure},~$t$ અને~$t'$ પદો અને~$s$ ચલ-નિયુક્તિ હોય.
+ધારો કે $\Struct M$ !!a{structure},~$t$ અને~$t'$ પદો અને~$s$ ચલ-નિયુક્તિ છે.
 ત્યારે $\Value{\Subst{t}{t'}{x}}{M}[s] =
 \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \end{prop}
@@ -103,9 +103,9 @@ $t$ પરના આગમન વડે.
 \end{enumerate}
 \end{proof}
 
-\begin{prop}\ollabel{prop:ext-formulas} $\Struct M$ !!a{structure},
+\begin{prop}\ollabel{prop:ext-formulas} ધારો કે $\Struct M$ !!a{structure},
 $!A$ !!a{formula},~$t'$ પદ
-અને~$s$ ચલ-નિયુક્તિ હોય. ત્યારે
+અને~$s$ ચલ-નિયુક્તિ છે. ત્યારે
 $\Sat{M}{\Subst{!A}{t'}{x}}[s]$ ત્યારે અને માત્ર ત્યારે જ્યારે
 $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \end{prop}

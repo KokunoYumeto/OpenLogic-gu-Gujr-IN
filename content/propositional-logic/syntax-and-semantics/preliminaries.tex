@@ -12,7 +12,7 @@
 
 \begin{thm}[\emph{!!{formula}s પર આગમનનો સિદ્ધાંત}]
   \ollabel{thm:induction}
-  કોઈ ગુણધર્મ~$P$ બધાં આણ્વિક !!{formula}s માટે હોય અને નીચેની
+  કોઈ ગુણધર્મ~$P$ બધાં પરમાણુરૂપ !!{formula}s માટે હોય અને નીચેની
   શરતો સંતોષતો હોય:
   \begin{enumerate}
     \tagitem{prvNot}{$!A$ માટે ગુણધર્મ હોય ત્યારે $\lnot !A$ માટે
@@ -32,7 +32,7 @@
 \begin{proof}
   ગુણધર્મ~$P$ ધરાવતાં બધાં !!{formula}sનો સંગ્રહ $S$ લો. સ્પષ્ટપણે
   $S \subseteq \Frm[L_0]$. $S$, \olref[fml]{defn:formulas}ની બધી
-  શરતો સંતોષે છે: તેમાં બધાં આણ્વિક !!{formula}s છે અને તે
+  શરતો સંતોષે છે: તેમાં બધાં પરમાણુરૂપ !!{formula}s છે અને તે
   !!{operator}s હેઠળ બંધ છે. $\Frm[L_0]$ આવો નાનામાં નાનો વર્ગ છે,
   તેથી $\Frm[L_0] \subseteq S$. આમ $\Frm[L_0]=S$, અને દરેક !!{formula}ને
   ગુણધર્મ~$P$ છે.
@@ -40,7 +40,7 @@
 
 \begin{prop}\ollabel{prop:balanced}
    $\Frm[L_0]$નું દરેક !!{formula} \emph{સંતુલિત} છે, એટલે તેમાં
-   ડાબાં અને જમણાં કૌંસની સંખ્યા સમાન છે.
+   ડાબા અને જમણા કૌંસની સંખ્યા સમાન છે.
 \end{prop}
 
 \begin{prob}
@@ -55,7 +55,7 @@
   \olref[pl][syn][pre]{prop:noinit} સાબિત કરો.
 \end{prob}
 
-\begin{prop}[અનન્ય વાચનીયતા]
+\begin{prop}[એકમાત્ર વાચનીયતા]
 $\Frm[L_0]$નું દરેક !!{formula}~$!A$ નીચેના પૈકી કોઈ એક સ્વરૂપમાં
 બરાબર એક જ રીતે વિભાજિત થઈને વાંચી શકાય છે:
 \begin{enumerate}
@@ -95,15 +95,15 @@ $(!B' \lif !C')$ તરીકે બે જુદાં વાંચન છે. 
 જો $!A$ અને $!B$ !!{formula}s હોય અને $\Obj p_i$ !!{propositional
 variable} હોય, તો $\Subst{!A}{!B}{\Obj p_i}$ એ $!A$માં $\Obj p_i$ની
 દરેક ઘટનાને $!B$ની ઘટનાથી બદલવાથી મળતું પરિણામ દર્શાવે છે;
-એવી જ રીતે, $\Obj p_1$, \dots,~$\Obj p_n$ને !!{formula}s $!B_1$,
-\dots,~$!B_n$થી એકસાથે કરેલું પ્રતિસ્થાપન
+એવી જ રીતે, $\Obj p_1$, \dots,~$\Obj p_n$ને બદલે !!{formula}s $!B_1$,
+\dots,~$!B_n$નું એકસાથે કરેલું પ્રતિસ્થાપન
 $\SSubst{!A}{\subst{!B_1}{\Obj p_1},\dots,\subst{!B_n}{\Obj p_n}}$થી
 દર્શાવાય છે.
 \end{defn}
 
 \begin{prob} નીચેનાં પાંચ !!{formula}sમાંના દરેક માટે નક્કી કરો કે
  તેને પ્રતિસ્થાપન \( \Subst{!A}{!B}{\Obj p_i} \) તરીકે લખી શકાય છે કે નહીં,
- જ્યાં \( !A \) અનુક્રમે (i) \( \Obj p_0 \); (ii) \( ( \lnot \Obj p_0 \land \Obj
+ જ્યાં \( !A \) (i) \( \Obj p_0 \); (ii) \( ( \lnot \Obj p_0 \land \Obj
  p_1) \); અને (iii) \( ( ( \lnot \Obj p_0 \lif \Obj p_1 ) \land \Obj
  p_2 ) \) છે. દરેક કિસ્સામાં સંબંધિત પ્રતિસ્થાપન જણાવો.
   \begin{enumerate}

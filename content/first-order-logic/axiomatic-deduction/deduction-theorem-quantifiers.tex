@@ -26,12 +26,12 @@
 !!{derivation}નું છેલ્લું પગલું~$!B$ કોઈ અનુમાન-નિયમ વડે પ્રમાણિત થાય
 છે. અનુમાન-નિયમ મોડસ પોનેન્સ હોય તો આપણે
 \olref[ded]{thm:deduction-thm}ની સાબિતીની જેમ આગળ વધીએ. અનુમાન-નિયમ
-\QR{} હોય તો $!B \ident !C \lif \lforall[x][!D(x)]$ છે અને
+\QR{} હોય તો આપણે જાણીએ છીએ કે $!B \ident !C \lif \lforall[x][!D(x)]$ છે અને
 !!{derivation}માં અગાઉ $!C \lif !D(a)$ સ્વરૂપનું !!a{formula} આવે છે,
 જ્યાં $a$ એ~$!C$, $!A$ કે~$\Gamma$માં આવતું નથી. તેથી
 \begin{align*}
   \Gamma \cup \{!A\} & \Proves !C \lif !D(a),\\
-  \intertext{અને આગમન-પૂર્વધારણા લાગુ પડે છે, એટલે આપણી પાસે}
+  \intertext{અને આગમન-પૂર્વધારણા લાગુ પડે છે, એટલે કે}
     \Gamma & \Proves !A \lif (!C \lif !D(a)).\\
   \intertext{નીચેના પરિણામથી}
   & \Proves (!A \lif (!C \lif !D(a))) \lif ((!A \land !C) \lif !D(a))\\
@@ -39,7 +39,7 @@
   \Gamma & \Proves (!A \land !C) \lif !D(a).\\
   \intertext{આઇગનચલ-શરત હજુ લાગુ પડતી હોવાથી, આ !!{derivation}માં \QR{} વડે પ્રમાણિત પગલું ઉમેરીને મળે છે}
     \Gamma & \Proves (!A \land !C) \lif \lforall[x][!D(x)].\\
-    \intertext{વળી, આપણી પાસે}
+    \intertext{વળી,}
     & \Proves ((!A \land !C) \lif \lforall[x][!D(x)]) \lif (!A \lif (!C \lif \lforall[x][!D(x)])),\\
     \intertext{તેથી મોડસ પોનેન્સ વડે}
     \Gamma & \Proves !A \lif (!C \lif \lforall[x][!D(x)]),

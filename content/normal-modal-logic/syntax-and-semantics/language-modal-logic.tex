@@ -32,11 +32,11 @@
 મૂળભૂત મોડલ ભાષાનાં \emph{!!^{formula}s} નીચે પ્રમાણે
 આગમનાત્મક રીતે વ્યાખ્યાયિત થાય છે:
 \begin{enumerate}
-\tagitem{prvFalse}{$\lfalse$ એ આણ્વિક !!{formula} છે.}{}
+\tagitem{prvFalse}{$\lfalse$ એ પરમાણુરૂપ !!{formula} છે.}{}
 
-\tagitem{prvTrue}{$\ltrue$ એ આણ્વિક !!{formula} છે.}{}
+\tagitem{prvTrue}{$\ltrue$ એ પરમાણુરૂપ !!{formula} છે.}{}
 
-\item દરેક !!{propositional variable} $\Obj p_i$ એ (આણ્વિક) !!{formula} છે.
+\item દરેક !!{propositional variable} $\Obj p_i$ એ (પરમાણુરૂપ) !!{formula} છે.
 
 \tagitem{prvNot}{જો $!A$ એ !!a{formula} હોય, તો $\lnot !A$ પણ
   !!a{formula} છે.}{}
@@ -71,31 +71,31 @@
 
 \tagitem{defTrue}{$\ltrue$ એ
   \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$, જ્યાં
-    $!A$ કોઈ નિશ્ચિત આણ્વિક !!{formula} છે}નું સંક્ષેપ છે.}{}
+    $!A$ કોઈ નિશ્ચિત પરમાણુરૂપ !!{formula} છે}નો સંક્ષેપ છે.}{}
 
 \tagitem{defFalse}{$\lfalse$ એ
   \iftag{prvTrue}{$\lnot\ltrue$}{$(!A \land \lnot !A)$, જ્યાં
-    $!A$ કોઈ નિશ્ચિત આણ્વિક !!{formula} છે}નું સંક્ષેપ છે.}{}
+    $!A$ કોઈ નિશ્ચિત પરમાણુરૂપ !!{formula} છે}નો સંક્ષેપ છે.}{}
 
-\tagitem{defNot}{$\lnot !A$ એ $!A \lif \lfalse$નું સંક્ષેપ છે.}{}
+\tagitem{defNot}{$\lnot !A$ એ $!A \lif \lfalse$નો સંક્ષેપ છે.}{}
 
 \tagitem{defOr}{$!A \lor !B$ એ
   \iftag{prvAnd}{$\lnot(\lnot !A \land \lnot !B)$}{$\lnot !A \lif
-    !B$}નું સંક્ષેપ છે.}{}
+    !B$}નો સંક્ષેપ છે.}{}
 
 \tagitem{defAnd}{$!A \land !B$ એ
   \iftag{prvOr}{$\lnot(\lnot !A \lor \lnot !B)$}{$\lnot (!A \lif
-    \lnot !B)$}નું સંક્ષેપ છે.}{}
+    \lnot !B)$}નો સંક્ષેપ છે.}{}
 
 \tagitem{defIf}{$!A \lif !B$ એ
-  \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}નું સંક્ષેપ છે.}{}
+  \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}નો સંક્ષેપ છે.}{}
 
 \tagitem{defIff}{$!A \liff !B$ એ $(!A \lif !B) \land (!B
-  \lif !A)$નું સંક્ષેપ છે.}{}
+  \lif !A)$નો સંક્ષેપ છે.}{}
 
-\tagitem{defBox}{$\Box !A$ એ $\lnot\Diamond\lnot !A$નું સંક્ષેપ છે. }{}
+\tagitem{defBox}{$\Box !A$ એ $\lnot\Diamond\lnot !A$નો સંક્ષેપ છે. }{}
 
-\tagitem{defDiamond}{$\Diamond !A$ એ $\lnot\Box\lnot !A$નું સંક્ષેપ છે.}{}
+\tagitem{defDiamond}{$\Diamond !A$ એ $\lnot\Box\lnot !A$નો સંક્ષેપ છે.}{}
 \end{tagenumerate}
 \end{defn}
 \end{tagblock}

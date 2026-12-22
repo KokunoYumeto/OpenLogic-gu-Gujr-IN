@@ -19,13 +19,13 @@
 સલામતી-ગુણધર્મ છે. કયા સાબિતી-સૈદ્ધાંતિક ગુણધર્મની વાત છે તેના આધારે,
 દાખલા તરીકે આપણે જાણવા માગીએ છીએ કે
 \begin{enumerate}
-\item દરેક !!{derivable}~$!A$ પ્રમાણભૂત છે;
+\item દરેક !!{derivable}~$!A$ માન્ય છે;
 \item જો $!A$ બીજા અમુક સૂત્રોના ગણ~$\Gamma$માંથી !!{derivable} હોય,
   તો તે તેમનું ફલિત પણ છે;
 \item જો !!{formula}sનો ગણ~$\Gamma$ અસુસંગત હોય, તો તે અસંતોષ્ય છે.
 \end{enumerate}
 આ !!a{derivation} તંત્રના મહત્ત્વના ગુણધર્મો છે. તેમાંનો કોઈ ગુણધર્મ
-સાચો ન હોય તો !!{derivation} તંત્રમાં ખામી છે---તે અતિશય બાબતોને
+સાચો ન હોય તો !!{derivation} તંત્રમાં ખામી છે---તે વધુ પડતી બાબતોને
 !!{derive} કરશે. તેથી !!a{derivation} તંત્રની યથાર્થતા સ્થાપવી અત્યંત
 મહત્ત્વની છે.
 \end{explain}
@@ -38,7 +38,7 @@
 \end{prop}
 
 \begin{proof}
-\iftag{FOL}{બધી સ્વયંસિદ્ધિઓ પ્રમાણભૂત છે તે ચકાસવું પડે. દાખલા તરીકે,
+\iftag{FOL}{બધી સ્વયંસિદ્ધિઓ માન્ય છે તે ચકાસવું પડે. દાખલા તરીકે,
   \olref[qua]{ax:q1}નો કિસ્સો આ પ્રમાણે છે: ધારો કે $t$ એ~$!A$માં
   $x$ માટે !!{free for} છે અને $\Sat{M}{\lforall[x][!A]}[s]$. ત્યારે
   સંતોષની વ્યાખ્યા મુજબ દરેક $\varAssign{s'}{s}{x}$ માટે
@@ -47,7 +47,7 @@
   \olref[syn][ext]{prop:ext-formulas} વડે
   $\Sat{M}{\Subst{!A}{t}{x}}[s]$. તેથી
   $\Sat{M}{(\lforall[x][!A] \lif \Subst{!A}{t}{x})}[s]$.}{દરેક
-  સ્વયંસિદ્ધિ પુનરુક્તિ છે તે ચકાસવા તેની સત્યતા-સારણી બનાવો.}
+  સ્વયંસિદ્ધિ પુનરુક્તિ છે તે ચકાસવા તેની સત્યાર્થતા સારણી બનાવો.}
 \end{proof}
 
 \begin{thm}[યથાર્થતા]
@@ -60,8 +60,8 @@ $\Gamma$માંથી $!A$ની !!{derivation}ની લંબાઈ પર �
 જો અનુમાન વડે પ્રમાણિત કોઈ પગલું ન હોય, તો !!{derivation}નાં બધાં
 !!{formula}s કાં તો સ્વયંસિદ્ધિઓના દૃષ્ટાંતો છે અથવા~$\Gamma$માં છે.
 અગાઉના વિધાન મુજબ બધી સ્વયંસિદ્ધિઓ
-\iftag{FOL}{પ્રમાણભૂત}{પુનરુક્તિઓ} છે; તેથી $!A$ સ્વયંસિદ્ધિ હોય તો
-$\Gamma \Entails !A$. જો $!A \in \Gamma$, તો સહજ રીતે
+\iftag{FOL}{માન્ય}{પુનરુક્તિઓ} છે; તેથી $!A$ સ્વયંસિદ્ધિ હોય તો
+$\Gamma \Entails !A$. જો $!A \in \Gamma$, તો તુચ્છ રીતે
 $\Gamma \Entails !A$.
 
 જો~$!A$ની !!{derivation}નું છેલ્લું પગલું મોડસ પોનેન્સ વડે પ્રમાણિત
@@ -78,7 +78,7 @@ $\Gamma \Entails !B$ અને $\Gamma \Entails !B \lif !A$. ત્યારે
 \iftag{FOL}{હવે ધારો કે છેલ્લું પગલું \QR{} વડે પ્રમાણિત થાય છે.
 ત્યારે એ પગલાનું સ્વરૂપ $!C \lif \lforall[x][!B(x)]$ છે અને અગાઉનું
 એક પગલું $!C \lif !B(c)$ છે, જ્યાં $c$ એ~$\Gamma$, $!C$ કે
-$\lforall[x][!B(x)]$માં આવતું નથી. આગમન-પૂર્વધારણા મુજબ
+$\lforall[x][!B(x)]$માં આવતો નથી. આગમન-પૂર્વધારણા મુજબ
 $\Gamma \Entails !C \lif !B(c)$. હવે
 \olref[syn][sem]{thm:sem-deduction} વડે
 $\Gamma \cup \{!C\} \Entails !B(c)$.
@@ -91,16 +91,16 @@ $s$ માટે $\Sat{M}{!B(x)}[s]$ બતાવવું પડશે
 (\olref[syn][ass]{prop:sat-quant}). $\Gamma \cup \{!C\}$ સંપૂર્ણપણે
 વાક્યોથી બને છે, તેથી \olref[syn][ass]{defn:sat} અને \olref[syn][ass]{defn:satisfaction} મુજબ દરેક
 $!D \in \Gamma$ માટે $\Sat{M}{!D}[s]$. હવે $\Struct{M'}$ને
-$\Struct{M}$ જેવું જ લો, માત્ર $\Assign{c}{M'} = s(x)$ રાખો. કારણ કે
-$c$ એ~$\Gamma$ કે~$!C$માં આવતું નથી,
+$\Struct{M}$ જેવી જ લો, માત્ર $\Assign{c}{M'} = s(x)$ રાખો. કારણ કે
+$c$ એ~$\Gamma$ કે~$!C$માં આવતો નથી,
 \olref[syn][ext]{cor:extensionality-sent} વડે
 $\Sat{M'}{\Gamma \cup \{!C\}}$. અને
 $\Gamma \cup \{!C\} \Entails !B(c)$ હોવાથી $\Sat{M'}{!B(c)}$.
 $!B(c)$ !!a{sentence} હોવાથી
 \olref[syn][ass]{prop:sentence-sat-true} વડે
 $\Sat{M'}{!B(c)}[s]$. વળી, \olref[syn][ext]{prop:ext-formulas} વડે $\Sat{M'}{!B(x)}[s]$ જો અને માત્ર જો $\Sat{M'}{!B(c)}[s]$ (યાદ કરો કે $!B(c)$ એ માત્ર $\Subst{!B(x)}{c}{x}$ છે). આમ $\Sat{M'}{!B(x)}[s]$. કારણ કે $c$
-એ~$!B(x)$માં આવતું નથી, \olref[syn][ext]{prop:extensionality} વડે
-$\Sat{M}{!B(x)}[s]$. પરંતુ $s$ કોઈપણ ચલ-નિયુક્તિ હતી, તેથી
+એ~$!B(x)$માં આવતો નથી, \olref[syn][ext]{prop:extensionality} વડે
+$\Sat{M}{!B(x)}[s]$. પરંતુ $s$ મનસ્વી ચલ-નિયુક્તિ હતી, તેથી
 $\Sat{M}{\lforall[x][!B(x)]}$. આમ
 $\Gamma \cup \{!C\} \Entails \lforall[x][!B(x)]$. હવે
 \olref[syn][sem]{thm:sem-deduction} વડે
@@ -118,7 +118,7 @@ $\lexists[x][!B(x)] \lif !C$ હોય તે કિસ્સો સ્વાધ
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-જો $\Proves !A$ હોય, તો $!A$ \iftag{FOL}{પ્રમાણભૂત}{પુનરુક્તિ} છે.
+જો $\Proves !A$ હોય, તો $!A$ \iftag{FOL}{માન્ય}{પુનરુક્તિ} છે.
 \end{cor}
 
 \begin{cor}
@@ -129,13 +129,13 @@ $\lexists[x][!B(x)] \lif !C$ હોય તે કિસ્સો સ્વાધ
 \begin{proof}
 પ્રતિપક્ષી વિધાન સાબિત કરીએ. ધારો કે $\Gamma$ સુસંગત નથી. ત્યારે
 $\Gamma \Proves \lfalse$, એટલે~$\Gamma$માંથી $\lfalse$ની
-!!a{derivation} છે. \olref{thm:soundness} મુજબ~$\Gamma$ને સંતોષતું
+!!a{derivation} છે. \olref{thm:soundness} મુજબ~$\Gamma$ને સંતોષતી
 કોઈપણ \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
 એ~$\lfalse$ને પણ સંતોષવું જોઈએ. પરંતુ
 \iftag{FOL}{દરેક !!{structure}~$\Struct{M}$ માટે
 $\Sat/{M}{\lfalse}$}{દરેક !!{valuation}~$\pAssign{v}$ માટે
 $\pSat/{v}{\lfalse}$}, તેથી કોઈ
-\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} એ~$\Gamma$ને સંતોષી શકતું નથી;
+\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} એ~$\Gamma$ને સંતોષી શકતી નથી;
 એટલે $\Gamma$ સંતોષ્ય નથી.
 \end{proof}
 

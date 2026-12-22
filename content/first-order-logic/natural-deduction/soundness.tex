@@ -13,13 +13,13 @@
 \olsection{યથાર્થતા}
 
 \begin{explain}
-સ્વાભાવિક નિગમન જેવી કોઈ !!^a{derivation} તંત્ર વાસ્તવમાં ફલિત ન થતી
+સ્વાભાવિક નિગમન જેવું કોઈ !!^a{derivation} તંત્ર વાસ્તવમાં ફલિત ન થતી
 બાબતોને !!{derive} ન કરી શકે, તો તે \emph{યથાર્થ} છે. તેથી યથાર્થતા
-એ !!{derivation} તંત્રો માટે બાંયધરીવાળો સુરક્ષા-ગુણધર્મ છે. કયો
+એ !!{derivation} તંત્રો માટે એક પ્રકારનો બાંયધરીવાળો સુરક્ષા-ગુણધર્મ છે. કયો
 સાબિતી-સૈદ્ધાંતિક ગુણધર્મ વિચારીએ છીએ તેના આધારે, દાખલા તરીકે, આપણે
 જાણવા માગીએ કે
 \begin{enumerate}
-\item દરેક !!{derivable} !!{sentence} \iftag{FOL}{પ્રમાણભૂત}{પુનરુક્તિ} છે;
+\item દરેક !!{derivable} !!{sentence} \iftag{FOL}{માન્ય}{પુનરુક્તિ} છે;
 \item કોઈ !!a{sentence} બીજાં અમુક વાક્યોમાંથી !!{derivable} હોય, તો તે
   તેમનું ફલિત પણ છે;
 \item !!{sentence}sનો કોઈ ગણ અસુસંગત હોય, તો તે અસંતોષ્ય છે.
@@ -159,7 +159,7 @@ $!A$ની કોઈ !!a{derivation}ને $\delta$ કહો. $\delta$માં
     \UnaryInfC{$!A$}
   \end{prooftree}
   આગમન-પૂર્વધારણા મુજબ $\Gamma \Entails \lfalse$. આપણે
-  $\Gamma \Entails !A$ બતાવવું છે. નહીં એમ માનો; તો કોઈ
+  $\Gamma \Entails !A$ બતાવવું છે. માનો કે એવું નથી; તો કોઈ
   $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ માટે
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ અને
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$. પરંતુ હંમેશાં
@@ -180,19 +180,19 @@ $!A$ની કોઈ !!a{derivation}ને $\delta$ કહો. $\delta$માં
   આગમન-પૂર્વધારણા મુજબ આધારવિધાન $!A(a)$ એ !!{undischarged}
   ધારણાઓ~$\Gamma$નું ફલિત છે. $\Sat{M}{\Gamma}$ હોય એવી કોઈ
   સંરચના~$\Struct{M}$ લો. આપણે $\Sat{M}{\lforall[x][!A(x)]}$ બતાવવું છે.
-  $\lforall[x][!A(x)]$ !!a{sentence} હોવાથી તેનો અર્થ દરેક
-  ચલ-નિયુક્તિ~$s$ માટે $\Sat{M}{!A(x)}[s]$ બતાવવો એવો થાય છે
+  $\lforall[x][!A(x)]$ !!a{sentence} હોવાથી તેનો અર્થ એ કે આપણે દરેક
+  ચલ-નિયુક્તિ~$s$ માટે $\Sat{M}{!A(x)}[s]$ બતાવવું પડશે
   (\olref[syn][ass]{prop:sat-quant}). $\Gamma$માં માત્ર વાક્યો હોવાથી
   \olref[syn][sat]{defn:satisfaction} મુજબ દરેક $!B \in \Gamma$ માટે
-  $\Sat{M}{!B}[s]$. $\Struct{M'}$ એ~$\Struct{M}$ જેવી જ હોય, ફક્ત
-  $\Assign{a}{M'} = s(x)$ હોય. $a$ એ~$\Gamma$માં આવતો નથી, તેથી
+  $\Sat{M}{!B}[s]$. ધારો કે $\Struct{M'}$ એ~$\Struct{M}$ જેવી જ છે, ફક્ત
+  $\Assign{a}{M'} = s(x)$ છે. $a$ એ~$\Gamma$માં આવતો નથી, તેથી
   \olref[syn][ext]{cor:extensionality-sent} મુજબ $\Sat{M'}{\Gamma}$.
   $\Gamma \Entails !A(a)$ હોવાથી $\Sat{M'}{!A(a)}$. $!A(a)$
   !!a{sentence} હોવાથી \olref[syn][ass]{prop:sentence-sat-true} મુજબ
   $\Sat{M'}{!A(a)}[s]$. \olref[syn][ext]{prop:ext-formulas} મુજબ
   $\Sat{M'}{!A(x)}[s]$ હોય જો અને માત્ર જો $\Sat{M'}{!A(a)}$ (યાદ કરો
   કે $!A(a)$ એ માત્ર $\Subst{!A(x)}{a}{x}$ છે). તેથી
-  $\Sat{M'}{!A(x)}[s]$. $a$ એ~$!A(x)$માં આવતું નથી, તેથી
+  $\Sat{M'}{!A(x)}[s]$. $a$ એ~$!A(x)$માં આવતો નથી, તેથી
   \olref[syn][ext]{prop:extensionality} મુજબ $\Sat{M}{!A(x)}[s]$.
   પરંતુ $s$ મનસ્વી ચલ-નિયુક્તિ હતી, તેથી
   $\Sat{M}{\lforall[x][!A(x)]}$.
@@ -224,9 +224,9 @@ $!A$ની કોઈ !!a{derivation}ને $\delta$ કહો. $\delta$માં
   ધારણાઓ~$\Gamma_1$માંથી અને $!B$ એ~$\delta_2$ની !!{undischarged}
   ધારણાઓ~$\Gamma_2$માંથી ફલિત થાય છે. $\delta$ની !!{undischarged}
   ધારણાઓ $\Gamma_1 \cup \Gamma_2$ છે, તેથી
-  $\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$ બતાવવું છે. કોઈ
+  $\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$ બતાવવું છે. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ હોય એવી કોઈ
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
-  લો જેને $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$.
+  લો.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1}$ હોવાથી
   $\Gamma_1 \Entails !A$ પ્રમાણે $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$;
   અને $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_2}$ હોવાથી
@@ -283,7 +283,7 @@ $!A$ની કોઈ !!a{derivation}ને $\delta$ કહો. $\delta$માં
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-જો $\Proves !A$ હોય, તો $!A$ \iftag{FOL}{પ્રમાણભૂત}{પુનરુક્તિ} છે.
+જો $\Proves !A$ હોય, તો $!A$ \iftag{FOL}{માન્ય}{પુનરુક્તિ} છે.
 \end{cor}
 
 \begin{cor}
@@ -297,7 +297,7 @@ $\Gamma \Proves \lfalse$, એટલે કે~$\Gamma$માંની !!{undisch
 ધારણાઓમાંથી $\lfalse$ની કોઈ !!a{derivation} છે. \olref{thm:soundness}
 મુજબ $\Gamma$ને સંતોષતી કોઈ પણ
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-એ $\lfalse$ને સંતોષવી જોઈએ. દરેક
+એ $\lfalse$ને સંતોષવું જ જોઈએ. દરેક
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
 માટે $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ હોવાથી કોઈ
 \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} એ~$\Gamma$ને સંતોષી શકતી નથી;

@@ -7,7 +7,7 @@
 
 ધારો કે આપણે $\alpha$ અને $\beta$ ઉમેરવા માગીએ છીએ.
 $\alpha$ની એક નકલ પછી તરત $\beta$ની એક નકલ
-મૂકી શકીએ. (\emph{નકલો} લેવી પડે, કારણ કે
+ફક્ત મૂકી દઈએ એટલું જ કરવાનું છે. (\emph{નકલો} લેવી પડે, કારણ કે
 \olref[ordinals][basic]{ordinalsaresubsets} મુજબ કાં તો
 $\alpha
 \subseteq \beta$ અથવા $\beta \subseteq \alpha$.)
@@ -15,7 +15,7 @@ $\alpha
 પગલાંમાંથી પસાર થઈએ, અને \emph{ત્યાર પછી}
 $\beta$-શ્રેણીમાંથી. મળતી શ્રેણી સુક્રમિત હશે; તેથી
 \olref[ordinals][ordtype]{thmOrdinalRepresentation}
-મુજબ તે એક (અનન્ય) ક્રમવાચક સંખ્યા સાથે ક્રમ-એકરૂપ
+મુજબ તે એક (અનન્ય) ક્રમવાચક સંખ્યા સાથે એકરૂપ
 છે. એ સંખ્યાને $\alpha$ અને $\beta$નો \emph{સરવાળો}
 ગણી શકાય.
 
@@ -24,7 +24,7 @@ $\beta$-શ્રેણીમાંથી. મળતી શ્રેણી સ�
 $0$ અને $1$ જેવા મનસ્વી ચિહ્નો વાપરીએ છીએ:
 
 \begin{defn}\ollabel{defdissum}
-$A$ અને $B$નો \emph{વિચ્છિન્ન સરવાળો} એ
+$A$ અને $B$નો \emph{અલગ સરવાળો} એ
 $A \disjointsum B = (A\times
 \{0\}) \cup (B \times \{1\})$ છે.
 \end{defn}
@@ -92,7 +92,7 @@ $\alpha \ordplus  1 = \ordsucc{\alpha}$.
 \begin{proof}
 $\ordsucc{\alpha} = \alpha \cup
 \{\alpha\}$થી $\alpha\disjointsum1 = (\alpha \times \{0\})
-\cup (\{0\} \times \{1\})$ સુધીની ક્રમ-એકરૂપતા
+\cup (\{0\} \times \{1\})$ સુધીની એકરૂપતા
 $f$ લો, જ્યાં $\gamma \in \alpha$ માટે $f(\gamma) =
 \tuple{\gamma, 0}$ અને $f(\alpha) = \tuple{0,
 1}$.
@@ -123,8 +123,8 @@ $f$ લો, જ્યાં $\gamma \in \alpha$ માટે $f(\gamma) =
 	&= \ordtype{(\alpha\times \{0\}) \cup (\beta \times \{1\}), \rlexless} \ordplus 1\\
 	&= (\alpha \ordplus  \beta) \ordplus  1
 \end{align*}
-હવે $\beta \neq \emptyset$ સીમા ક્રમવાચક સંખ્યા
-હોય. $\delta < \beta$ હોય તો
+હવે ધારો કે $\beta \neq \emptyset$ સીમા ક્રમવાચક સંખ્યા
+છે. $\delta < \beta$ હોય તો
 $\delta\ordplus 1 < \beta$ પણ છે; તેથી
 $\alpha \ordplus  \delta$ એ
 $\alpha \ordplus  \beta$નો ઉચિત આરંભિક ખંડ છે.
@@ -139,9 +139,9 @@ $\delta < \beta$ માટે $\gamma = \alpha \ordplus
 \supstrict_{\delta< \beta}(\alpha\ordplus \delta)$.
 \end{proof}
 
-અહીં એક નોંધપાત્ર વાત છે. ક્રમવાચક સરવાળો
+પરંતુ અહીં એક આશ્ચર્યજનક તથ્ય છે. ક્રમવાચક સરવાળો
 વ્યાખ્યાયિત કરવા આપણે \emph{તેના બદલે} સીધો
-અનંતાતીત પુનરાવર્તનનો પ્રમેય વાપરી શક્યા હોત,
+પરિમિતાતીત પુનરાવર્તનનો પ્રમેય વાપરી શક્યા હોત,
 અને \olref{ordadditionrecursion}માં આપેલાં પુનરાવર્તી
 સમીકરણો જ લઈ શક્યા હોત (જોકે
 ``$\beta \ordplus 1$''ને બદલે
@@ -151,7 +151,7 @@ $\delta < \beta$ માટે $\gamma = \alpha \ordplus
 બે જુદી રીતો છે. સુક્રમિત ગણ સ્પષ્ટપણે રચીને તેનો ક્રમપ્રકાર વિચારીએ, એ રીતે \emph{રચના કરીને} વ્યાખ્યા
 આપી શકાય. અથવા માત્ર પુનરાવર્તી સમીકરણો આપીને
 \emph{પુનરાવર્તનથી} વ્યાખ્યા આપી શકાય. જોકે યોગ્ય
-રીતે કરીએ, તો બંનેના પરિણામ સમાન છે. કારણ કે
+રીતે કરીએ, તો બંનેનું પરિણામ એક જ છે. કારણ કે
 \olref[ordinals][ordtype]{thmOrdinalRepresentation}
 આ પુનરાવર્તી સમીકરણો \emph{અનન્ય} ક્રમવાચક સંખ્યાઓ
 નક્કી કરે છે તેની ખાતરી આપે છે.
@@ -178,7 +178,7 @@ $\alpha, \beta, \gamma$ ક્રમવાચક સંખ્યાઓ હોય
 \begin{proof}
 અહીં \olref{ordaddition3} સાબિત કરીએ છીએ; બાકીનાં
 સ્વાધ્યાય તરીકે છોડીએ છીએ. $\gamma$ પર સરળ
-અનંતાતીત આગમનથી સાબિતી કરીએ, અને
+પરિમિતાતીત આગમનથી સાબિતી કરીએ, અને
 \olref{ordadditionrecursion} વાપરીએ. $\gamma = 0$
 હોય ત્યારે:
 \[

@@ -13,17 +13,17 @@
 પ્રથમ-ક્રમ ભાષાઓ માટેની !!{structure}sની વ્યાખ્યા આપ્યા પછી, આપણે
 વાક્યોના કેટલાક પાયાના અર્થવિચારી ગુણધર્મો અને વાક્યો વચ્ચેના સંબંધો
 વ્યાખ્યાયિત કરી શકીએ છીએ. એમાં સૌથી સરળ ખ્યાલ વાક્યના
-\emph{પ્રામાણ્ય}નો છે. કોઈ વાક્ય દરેક !!{structure}માં સંતોષાય તો તે
-પ્રમાણભૂત છે. પ્રમાણભૂત વાક્યો એવાં વાક્યો છે જે તેમાંના અતાર્કિક
-સંકેતોનું ગમે તે રીતે અર્થઘટન કરીએ તોપણ સંતોષાય છે. તેથી પ્રમાણભૂત
+\emph{માન્યતા}નો છે. કોઈ વાક્ય દરેક !!{structure}માં સંતોષાય તો તે
+માન્ય છે. માન્ય વાક્યો એવાં વાક્યો છે જે તેમાંના અતાર્કિક
+સંકેતોનું ગમે તે રીતે અર્થઘટન કરીએ તોપણ સંતોષાય છે. તેથી માન્ય
 વાક્યોને \emph{તાર્કિક સત્યો} પણ કહે છે---તે કોઈ પણ !!{structure}માં
 સત્ય, એટલે કે સંતોષાયેલાં, હોય છે; તેથી તેમની સત્યતા માત્ર તેમાં આવતા
 તાર્કિક સંકેતો અને તેમની વાક્યરચનાત્મક !!{structure} પર આધાર રાખે છે,
 અતાર્કિક સંકેતો કે તેમના અર્થઘટન પર નહીં.
 \end{explain}
 
-\begin{defn}[પ્રામાણ્ય]
-વાક્ય~$!A$ \emph{પ્રમાણભૂત}, $\Entails !A$, ત્યારે અને માત્ર ત્યારે
+\begin{defn}[માન્યતા]
+વાક્ય~$!A$ \emph{માન્ય}, $\Entails !A$, ત્યારે અને માત્ર ત્યારે
 જ્યારે દરેક !!{structure}~$\Struct M$ માટે $\Sat{M}{!A}$.
 \end{defn}
 
@@ -42,18 +42,18 @@ $\Struct M$ માટે $\Sat{M}{\Gamma}$. જો~$\Gamma$ સંતોષ્�
 \end{defn}
 
 \begin{prop}
-વાક્ય~$!A$ પ્રમાણભૂત ત્યારે અને માત્ર ત્યારે જ્યારે વાક્યોના દરેક
+વાક્ય~$!A$ માન્ય ત્યારે અને માત્ર ત્યારે જ્યારે વાક્યોના દરેક
 ગણ~$\Gamma$ માટે $\Gamma\Entails !A$.
 \end{prop}
 
 \begin{proof}
-આગળની દિશા માટે, $!A$ પ્રમાણભૂત હોય અને~$\Gamma$ વાક્યોનો ગણ હોય.
+આગળની દિશા માટે, ધારો કે $!A$ માન્ય છે અને~$\Gamma$ વાક્યોનો ગણ છે.
 $\Sat{M}{\Gamma}$ હોય એવી !!a{structure}~$\Struct M$ લો. $!A$
-પ્રમાણભૂત હોવાથી $\Sat{M}{!A}$, એટલે $\Gamma\Entails !A$.
+માન્ય હોવાથી $\Sat{M}{!A}$, એટલે $\Gamma\Entails !A$.
 
-ઊલટી દિશાના પ્રતિપક્ષી વિધાન માટે, $!A$ અપ્રમાણભૂત હોય; એટલે એવી
+ઊલટી દિશાના પ્રતિપક્ષી વિધાન માટે, ધારો કે $!A$ અમાન્ય છે; એટલે એવી
 !!a{structure}~$\Struct M$ છે કે $\Sat/{M}{!A}$. જ્યારે
-$\Gamma=\{\ltrue\}$, ત્યારે~$\ltrue$ પ્રમાણભૂત હોવાથી
+$\Gamma=\{\ltrue\}$, ત્યારે~$\ltrue$ માન્ય હોવાથી
 $\Sat{M}{\Gamma}$. તેથી એવી !!a{structure}~$\Struct M$ છે કે
 $\Sat{M}{\Gamma}$ પરંતુ $\Sat/{M}{!A}$; એટલે~$\Gamma$,~$!A$ને ફલિત
 કરતું નથી.
@@ -66,8 +66,7 @@ $\Gamma\cup\{\lnot !A\}$ અસંતોષ્ય છે.
 \end{prop}
 
 \begin{proof}
-આગળની દિશા માટે, ધારો કે $\Gamma\Entails !A$ અને, વિરુદ્ધતાની ખાતર,
-એવી !!a{structure}~$\Struct M$ છે કે
+આગળની દિશા માટે, ધારો કે $\Gamma\Entails !A$ અને, તેનાથી ઊલટું, એવી !!a{structure}~$\Struct M$ છે કે
 $\Sat{M}{\Gamma\cup\{\lnot !A\}}$. $\Sat{M}{\Gamma}$ અને
 $\Gamma\Entails !A$ હોવાથી $\Sat{M}{!A}$. વળી,
 $\Sat{M}{\Gamma\cup\{\lnot !A\}}$ હોવાથી $\Sat{M}{\lnot !A}$; એટલે
@@ -115,15 +114,13 @@ $\Gamma\Entails !A\lif !B$.
 \end{thm}
 
 \begin{proof}
-આગળની દિશા માટે, $\Gamma\cup\{!A\}\Entails !B$ હોય અને
-$\Sat{M}{\Gamma}$ હોય એવી !!a{structure}~$\Struct M$ લો. જો
+આગળની દિશા માટે, ધારો કે $\Gamma\cup\{!A\}\Entails !B$ છે, અને $\Sat{M}{\Gamma}$ હોય એવી !!a{structure}~$\Struct M$ લો. જો
 $\Sat{M}{!A}$, તો $\Sat{M}{\Gamma\cup\{!A\}}$; અને
 $\Gamma\cup\{!A\}$,~$!B$ને ફલિત કરતું હોવાથી આપણને
 $\Sat{M}{!B}$ મળે છે. તેથી $\Sat{M}{!A\lif !B}$, એટલે
 $\Gamma\Entails !A\lif !B$.
 
-ઊલટી દિશા માટે, $\Gamma\Entails !A\lif !B$ હોય અને
-$\Sat{M}{\Gamma\cup\{!A\}}$ હોય એવી !!a{structure}~$\Struct M$ લો.
+ઊલટી દિશા માટે, ધારો કે $\Gamma\Entails !A\lif !B$ છે, અને $\Sat{M}{\Gamma\cup\{!A\}}$ હોય એવી !!a{structure}~$\Struct M$ લો.
 ત્યારે $\Sat{M}{\Gamma}$, એટલે $\Sat{M}{!A\lif !B}$; અને
 $\Sat{M}{!A}$ હોવાથી $\Sat{M}{!B}$. આથી જ્યારે પણ
 $\Sat{M}{\Gamma\cup\{!A\}}$, ત્યારે $\Sat{M}{!B}$; એટલે
@@ -131,8 +128,7 @@ $\Gamma\cup\{!A\}\Entails !B$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:quant-terms}
-  $\Struct{M}$ !!a{structure}, એક મુક્ત ચલ~$x$ ધરાવતું~$!A(x)$
-  !!a{formula} અને~$t$ બંધ પદ હોય. ત્યારે:
+  ધારો કે $\Struct{M}$ એ !!a{structure} છે, $!A(x)$ એ એક મુક્ત ચલ~$x$ ધરાવતું !!a{formula} છે અને~$t$ બંધ પદ છે. ત્યારે:
   \begin{tagenumerate}{prvEx,prvAll}
     \tagitem{prvEx}{$!A(t)\Entails\lexists[x][!A(x)]$}{}
     \tagitem{prvAll}{$\lforall[x][!A(x)]\Entails !A(t)$}{}

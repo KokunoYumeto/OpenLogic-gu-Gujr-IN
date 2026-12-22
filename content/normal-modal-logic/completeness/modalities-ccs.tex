@@ -8,10 +8,10 @@
 
 \olfileid[gu]{nml}{com}{mod}
 
-\olsection{મોડલ સંચાલકો અને પૂર્ણ સુસંગત ગણો}
+\olsection{મોડલ કારકો અને પૂર્ણ સુસંગત ગણો}
 
 \begin{explain}
-જ્યારે આપણે કોઈ સામાન્ય મોડલ તર્કશાસ્ત્ર~$\Sigma$ના પૂર્ણ
+જ્યારે આપણે કોઈ પ્રસામાન્ય મોડલ તર્કશાસ્ત્ર~$\Sigma$ના પૂર્ણ
 $\Sigma$-સુસંગત ગણો~$\Delta$ને જગતો તરીકે લઈને
 નિદર્શ~$\mModel{M^\Sigma}$ રચીશું, ત્યારે આ ``જગતો'' વચ્ચે
 સુલભતા સંબંધ~$R^\Sigma$ પણ વ્યાખ્યાયિત કરવો પડશે. આપણે ઇચ્છીએ
@@ -19,9 +19,9 @@ $\Sigma$-સુસંગત ગણો~$\Delta$ને જગતો તરીક�
 વ્યાખ્યાયિત થાય કે $\mSat{M^\Sigma}{!A}[\Delta]$ જો અને માત્ર જો
 $!A \in \Delta$. તે કેવી રીતે કરવું?
 
-સુલભતા સંબંધ વ્યાખ્યાયિત કર્યા પછી જગત પર સત્યની વ્યાખ્યાથી
+સુલભતા સંબંધ વ્યાખ્યાયિત કર્યા પછી જગત પર સત્યની વ્યાખ્યાથી ખાતરી મળે છે કે
 \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ જો અને માત્ર જો
-  $R^\Sigma\Delta\Delta'$ હોય તેવા બધાં $\Delta'$ માટે
+  $R^\Sigma\Delta\Delta'$ હોય તેવા બધા $\Delta'$ માટે
   $\mSat{M^\Sigma}{!A}[\Delta']$}{$\mSat{M^\Sigma}{\Diamond!A}[\Delta]$
   જો અને માત્ર જો $R^\Sigma\Delta\Delta'$ હોય તેવા ઓછામાં ઓછા એક
   $\Delta'$ માટે $\mSat{M^\Sigma}{!A}[\Delta']$}.
@@ -44,14 +44,14 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ જો અને માત્ર જો $!A \in \D
   $\Box !A \in \Delta$ હોય, તો કોઈપણ $!A$ અને
   $R^\Sigma\Delta\Delta'$ હોય તેવા કોઈપણ $\Delta'$ માટે
   $!A \in \Delta'$. જો આપણે $R^\Sigma\Delta\Delta'$ જો અને માત્ર
-  જો $\Box!A \in \Delta$ હોય તેવા બધાં સૂત્રો માટે $!A \in \Delta'$
+  જો $\Box!A \in \Delta$ હોય તેવાં બધાં સૂત્રો માટે $!A \in \Delta'$
   એવું નક્કી કરીએ, તો આ વિધાન સાચું રહેશે. ``જો અને માત્ર જો''ની
   જમણી બાજુની શરત વધુ સંક્ષેપમાં આમ લખી શકાય:
   $\Setabs{!A}{\Box!A \in \Delta} \subseteq \Delta'$.}{જમણેથી
   ડાબી દિશા જુઓ: તે કહે છે કે જો $!A \in \Delta'$ હોય તો
   $\Diamond!A \in \Delta$, કોઈપણ $!A$ અને
   $R^\Sigma\Delta\Delta'$ હોય તેવા $\Delta'$ માટે. જો આપણે
-  $!A \in \Delta'$ હોય તેવા બધાં સૂત્રો માટે જ્યારે પણ $\Diamond!A \in \Delta$
+  $!A \in \Delta'$ હોય તેવાં બધાં સૂત્રો માટે જ્યારે પણ $\Diamond!A \in \Delta$
   હોય ત્યારે $R^\Sigma\Delta\Delta'$ માનીએ, તો આ વિધાન સાચું
   રહેશે. ``જો અને માત્ર જો''ની જમણી બાજુની શરત વધુ સંક્ષેપમાં આમ
   લખી શકાય: $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$.}
@@ -87,7 +87,7 @@ $\Box$થી શરૂ થતાં બધાં !!{formula}sમાંથી શ
 \[
 \Box\Box^{-1}\Gamma = \Setabs{\Box!B}{\Box!B \in \Gamma}
 \]
-એટલે કે આ~$\Gamma$નાં $\Box$થી શરૂ થતા બધાં !!{formula}sનો જ ગણ છે.
+એટલે કે આ~$\Gamma$નાં $\Box$થી શરૂ થતાં બધાં !!{formula}sનો જ ગણ છે.
 
 \begin{lem}\ollabel{lem:box1}
   જો $\Gamma \Proves[\Sigma] !A$ હોય, તો $\Box\Gamma
@@ -97,7 +97,7 @@ $\Box$થી શરૂ થતાં બધાં !!{formula}sમાંથી શ
 \begin{proof}
   જો $\Gamma \Proves[\Sigma] !A$ હોય, તો એવાં $!B_1$, \dots,
   $!B_k \in \Gamma$ છે કે $\Sigma \Proves !B_1 \lif (!B_2 \lif
-  \cdots (!B_n \lif !A)\cdots)$. $\Sigma$ સામાન્ય હોવાથી
+  \cdots (!B_n \lif !A)\cdots)$. $\Sigma$ પ્રસામાન્ય હોવાથી
   નિયમ~\RK{} મુજબ $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif
   \cdots (\Box!B_n \lif \Box!A)\cdots)$, જ્યાં સ્પષ્ટ રીતે
   $\Box!B_1$, \dots, $\Box!B_k \in \Box\Gamma$. તેથી વ્યાખ્યા મુજબ
@@ -199,10 +199,10 @@ $\Box$થી શરૂ થતાં બધાં !!{formula}sમાંથી શ
   તેથી જરૂરી મુજબ $\Box\lnot!A \notin \Gamma$.
 
   ``જો'' દિશા: $\Diamond\Delta \subseteq \Gamma$ ધારો.
-  પ્રતિપક્ષી દલીલ કરીએ: $!A \notin \Delta$ માનીને
+  પ્રતિપક્ષી વિધાન સાબિત કરીએ: $!A \notin \Delta$ માનીને
   $\Box!A \notin \Gamma$ બતાવીએ. જો $!A \notin \Delta$ હોય,
   તો મહત્તમતાથી $\lnot!A \in \Delta$ અને તેથી પૂર્વધારણાથી
-  $\Diamond\lnot!A \in \Gamma$. પરંતુ સામાન્ય મોડલ તર્કશાસ્ત્રમાં
+  $\Diamond\lnot!A \in \Gamma$. પરંતુ પ્રસામાન્ય મોડલ તર્કશાસ્ત્રમાં
   $\Diamond\lnot!A$ એ $\lnot\Box !A$ને સમકક્ષ છે; અને છેલ્લું
   સૂત્ર $\Gamma$માં હોય તો સુસંગતતાથી $\Box!A \notin\Gamma$,
   જેમ જોઈતું હતું.

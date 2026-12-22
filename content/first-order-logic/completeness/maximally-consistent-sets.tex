@@ -53,7 +53,7 @@
 માટે કાં તો $!A$ અથવા
 તેનો નિષેધ $\lnot !A$
 હોય છે. ખાસ કરીને
-આણ્વિક !!{sentence}s
+પરમાણુરૂપ !!{sentence}s
 માટે આ સાચું છે.
 આથી !!{constant}s વડે
 યોગ્ય રીતે વિસ્તૃત
@@ -63,14 +63,14 @@
 રચી શકાય છે જેમાં
 !!{predicate}sનું અર્થઘટન
 $\Gamma^*$માં કયાં
-આણ્વિક !!{sentence}s
+પરમાણુરૂપ !!{sentence}s
 છે તેના આધારે
 વ્યાખ્યાયિત થાય છે.
 પછી આ !!{structure}
 $\Gamma^*$નાં બધાં
 !!{sentence}sને
 (અને તેથી $\Gamma$નાં
-વાક્યોને પણ) સાચાં
+વાક્યોને પણ) સત્ય
 બનાવે છે તેમ બતાવી
 શકાય છે. આ છેલ્લી
 હકીકતની સાબિતી માટે
@@ -106,9 +106,8 @@ $!B \in \Gamma^*$,
 \end{prop}
 
 \begin{proof}
-આગળના બધા કિસ્સાઓમાં
-$\Gamma$ મહત્તમ સુસંગત
-છે એમ ધારો.
+નીચેની આખી સાબિતી માટે ધારો કે
+$\Gamma$ મહત્તમ સુસંગત છે.
 \begin{enumerate}
 \item જો $\Gamma \Proves !A$, તો $!A \in \Gamma$.
 
@@ -120,8 +119,7 @@ $\Gamma \cup \{!A\}$
 અસુસંગત છે; એટલે
 $\Gamma \cup \{!A\} \Proves
 \lfalse$. હવે
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-contr},prfND/{fol:ntd:prv:prop:provability-contr}},
-મુજબ $\Gamma$ અસુસંગત
+\tagrefs{prfSC/{fol:seq:prv:prop:provability-contr},prfND/{fol:ntd:prv:prop:provability-contr}} મુજબ $\Gamma$ અસુસંગત
 થાય છે. આ $\Gamma$
 સુસંગત છે એ
 ધારણાનો વિરોધાભાસ
@@ -144,8 +142,7 @@ $\Gamma \cup \{!A\}$
 અને $\Gamma \cup
 \{\lnot !A\} \Proves \lfalse$.
 હવે
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-exhaustive},prfND/{fol:ntd:prv:prop:provability-exhaustive}},
-મુજબ $\Gamma$ અસુસંગત
+\tagrefs{prfSC/{fol:seq:prv:prop:provability-exhaustive},prfND/{fol:ntd:prv:prop:provability-exhaustive}} મુજબ $\Gamma$ અસુસંગત
 થાય છે, જે વિરોધાભાસ છે.
 આવું !!a{sentence}~$!A$
 હોઈ શકે નહીં; એટલે
@@ -163,8 +160,7 @@ $(!A \land !B) \in \Gamma$
 ધારો. ત્યારે
 $\Gamma \Proves !A \land !B$.
 હવે
-\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-left},prfND/{fol:ntd:ppr:prop:provability-land-left}},
-મુજબ $\Gamma \Proves !A$
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-left},prfND/{fol:ntd:ppr:prop:provability-land-left}} મુજબ $\Gamma \Proves !A$
 અને $\Gamma \Proves !B$.
 \olref{prop:mcs-prov-in}થી
 $!A \in \Gamma$ અને
@@ -177,8 +173,7 @@ $!B \in \Gamma$ લો.
 ત્યારે $\Gamma \Proves !A$
 અને $\Gamma \Proves !B$.
 હવે
-\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-right},prfND/{fol:ntd:ppr:prop:provability-land-right}},
-મુજબ $\Gamma \Proves !A \land !B$.
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-right},prfND/{fol:ntd:ppr:prop:provability-land-right}} મુજબ $\Gamma \Proves !A \land !B$.
 \olref{prop:mcs-prov-in}થી
 $(!A \land
 !B) \in \Gamma$.}}
@@ -197,8 +192,7 @@ $(!A \lor !B) \in \Gamma$ જો અને માત્ર જો
 મહત્તમ સુસંગત હોવાથી
 $\Gamma \cup \{!A\} \Proves \lfalse$
 અને $\Gamma \cup \{!B\} \Proves \lfalse$.
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}},
-મુજબ $\Gamma \cup \{(!A \lor !B)\}$
+\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}} મુજબ $\Gamma \cup \{(!A \lor !B)\}$
 અસુસંગત છે. તેથી
 $(!A \lor !B) \notin \Gamma$,
 જેમ જોઈતું હતું.
@@ -209,8 +203,7 @@ $!B \in \Gamma$ ધારો.
 ત્યારે $\Gamma \Proves !A$
 અથવા $\Gamma \Proves !B$.
 હવે
-\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}},
-મુજબ $\Gamma \Proves !A \lor !B$.
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}} મુજબ $\Gamma \Proves !A \lor !B$.
 \olref{prop:mcs-prov-in}થી
 $(!A \lor !B) \in \Gamma$,
 જેમ જોઈતું હતું.}}
@@ -229,8 +222,7 @@ $!B \notin \Gamma$ ધારો.
 $\Gamma \Proves !A \lif !B$
 અને $\Gamma \Proves !A$.
 હવે
-\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-left},prfND/{fol:ntd:ppr:prop:provability-lif-left}},
-મુજબ $\Gamma \Proves !B$.
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-left},prfND/{fol:ntd:ppr:prop:provability-lif-left}} મુજબ $\Gamma \Proves !B$.
 પરંતુ પછી
 \olref{prop:mcs-prov-in}થી
 $!B \in \Gamma$,
@@ -245,8 +237,7 @@ $\lnot !A \in \Gamma$
 અને તેથી
 $\Gamma \Proves \lnot !A$.
 હવે
-\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}},
-મુજબ $\Gamma \Proves !A \lif !B$.
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}} મુજબ $\Gamma \Proves !A \lif !B$.
 ફરી \olref{prop:mcs-prov-in}થી
 $(!A \lif !B) \in \Gamma$
 મળે, જેમ જોઈતું હતું.
@@ -255,8 +246,7 @@ $(!A \lif !B) \in \Gamma$
 હોય તે કિસ્સો લો.
 ત્યારે $\Gamma \Proves !B$,
 અને
-\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}},
-મુજબ $\Gamma \Proves !A \lif !B$.
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}} મુજબ $\Gamma \Proves !A \lif !B$.
 \olref{prop:mcs-prov-in}થી
 $(!A \lif !B) \in \Gamma$.}}
 \end{enumerate}

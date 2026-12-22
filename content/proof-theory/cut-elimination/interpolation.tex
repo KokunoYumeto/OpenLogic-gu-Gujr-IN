@@ -20,7 +20,7 @@ $!A \Entails !C$ અને $!C \Entails !B$.
 $!A$ તથા~$!B$ બંનેમાં આવે.
 (અહીં કોઈ !!{function}s સામેલ નથી એમ ધારીએ છીએ.)
 આ મર્યાદા ન હોય તો~$!A$ અને~$!B$
-પોતે જ સરળતાથી અંતર્વેશક બની જાય.
+પોતે જ તુચ્છ રીતે અંતર્વેશક બની જાય.
 
 અંતર્વેશન પ્રમેય શાસ્ત્રીય પ્રથમ-ક્રમ
 તર્કશાસ્ત્ર માટે સાચું છે. તેને શોધાયેલો
@@ -55,7 +55,7 @@ $\Lang L(!A)$ એ~$!A$માંનાં
 $\Lang L(\Gamma) = \bigcup \Setabs{\Lang L(!A)}{!A \in
 \Gamma}$ માનો. આ સમગ્ર વિભાગમાં
 !!{function}s વિનાનાં !!{formula}s
-લેવાં છે.
+લીધાં છે એમ ધારીએ છીએ.
 
 \begin{thm}[ક્રેગનું અંતર્વેશન પ્રમેય]\ollabel{thm:interpolation}
 $!A$ની !!{language}ને~$\Lang L(!A)$
@@ -106,12 +106,12 @@ $\Log{G3c} \Proves !C,
   જો $n=0$, તો
   $\maeh{\Gamma_1}{\Gamma_2} \Sequent
   \maeh{\Delta_1}{\Delta_2}$
-સ્વયંસિદ્ધિ છે અને કોઈ આણ્વિક !!{formula}~$!A$ એ
+સ્વયંસિદ્ધિ છે અને કોઈ પરમાણુરૂપ !!{formula}~$!A$ એ
   $\Gamma_1, \Gamma_2$ તથા
   $\Delta_1, \Delta_2$ બંનેમાં આવે છે.
   ડાબે~$!A$ પહેલા કે બીજા ભાગમાં,
   અને જમણે પહેલા કે બીજા ભાગમાં છે,
-  તેના ચાર કિસ્સા છે.
+  તે પ્રમાણે ચાર કિસ્સા છે.
   \begin{enumerate}
     \item $!A \in \Gamma_1$ અને $!A \in \Delta_1$.
     એવું~$!C$ જોઈએ કે
@@ -239,7 +239,7 @@ $\Log{G3c} \Proves !C,
     \begin{align*}
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{અને} &
     !C_1, !A, \Gamma_2 & \Sequent \Delta_2
-    \intertext{આ બંને સાબિત થઈ શકે છે. બીજાં સિક્વન્ટ પર ફરી \RightR{\lnot} લગાવતાં આની !!{proof}s મળે છે:}
+    \intertext{આ બંને સાબિત થઈ શકે છે. બીજા સિક્વન્ટ પર ફરી \RightR{\lnot} લગાવતાં આની !!{proof}s મળે છે:}
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{અને} &
     !C_1, \Gamma_2 & \Sequent \Delta_2, \lnot !A
     \end{align*}
@@ -255,8 +255,8 @@ $\Log{G3c} \Proves !C,
     થાય છે અને મુખ્ય
     !!{formula}~$!A \lif !B$ છે.
     $!A \lif !B$ પહેલા કે બીજા
-    ભાગમાં છે તે પ્રમાણે બે કિસ્સા છે.
-    !!{proof}~$\pi$નો અંત આ રીતે થાય છે:
+    ભાગમાં છે તે પ્રમાણે ફરી બે કિસ્સા છે.
+    !!{proof}~$\pi$નો અંત બેમાંથી એક રીતે થાય છે:
     \[
     \AxiomC{}
     \RightLabel{$\pi_1$}
@@ -339,10 +339,10 @@ $\Log{G3c} \Proves !C,
     \[
     !A \lif !B, \Gamma_1 \fCenter \Delta_1, !C_1 \lor !C_2
     \]
-    આથી આ કિસ્સામાં
-    $!C_1 \lor !C_2$ અંતર્વેશક હોઈ શકે.
-    ખરેખર, બાકી સિક્વન્ટ (2) અને~(4)
-    વડે બીજું જરૂરી સિક્વન્ટ
+    આ સૂચવે છે કે આ કિસ્સામાં
+    $!C_1 \lor !C_2$ આપણો અંતર્વેશક હોઈ શકે.
+    અને ખરેખર, બાકીના સિક્વન્ટ (2) અને~(4)
+    વડે બીજો જરૂરી સિક્વન્ટ
     સાબિત કરી શકાય:
     \[
     \AxiomC{}
@@ -364,7 +364,7 @@ $\Log{G3c} \Proves !C,
     \intertext{કારણ કે}
     \Lang L(!A) & \subseteq \Lang L(!A \lif !B) &\text{અને}\\
     \Lang L(!B) & \subseteq \Lang L(!A \lif !B)
-    \intertext{તેથી બંને માટે}
+    \intertext{તેથી આ બંને મળે છે:}
     \Lang L(!C_1) & \subseteq
     \Lang L(\Gamma_1, \Delta_1, !A \lif !B) \cap \Lang L(\Gamma_2, \Delta_2) &\text{અને}\\
     \Lang L(!C_2) & \subseteq
@@ -398,14 +398,14 @@ $\Log{G3c} \Proves !C,
     \BinaryInf$!A \lif !B, !C_1, !C_2, \Gamma_2 \fCenter \Delta_2$
     \DisplayProof
     \]
-    આ વખતે પણ~$!C_1$ અને~$!C_2$માંથી
-    બનેલું એક જ !!{formula} ધરાવતો
-    સિક્વન્ટ જોઈએ, પણ તે પૂર્વાંગમાં
-    જોઈએ (કારણ કે હવે બીજો ભાગ છે).
+    ફરી આને~$!C_1$ અને~$!C_2$માંથી
+    બનેલું એક જ !!{formula} ધરાવતા
+    સિક્વન્ટમાં ફેરવવું છે, પણ આ વખતે તે !!{formula} પૂર્વાંગમાં
+    જોઈએ (કારણ કે હવે બીજા ભાગની વાત છે).
     $\LeftR{\land}$ લગાવતાં કામ થાય છે;
     $!C \ident (!C_1 \land !C_2)$
     અંતર્વેશક લેવો જોઈએ.
-    સદ્ભાગ્યે, બાકી સિક્વન્ટ (1) અને (3)
+    સદ્ભાગ્યે, બાકીના સિક્વન્ટ (1) અને (3)
     વડે બીજા ભાગ માટે અનુરૂપ સિક્વન્ટ
     સાબિત કરી શકાય:
     \[
@@ -533,8 +533,8 @@ $\Log{G3c} \Proves !C,
     L(\Gamma_1, \Delta_1,
     \lexists[x][!A(x)])
     \cap \Lang L(\Gamma_2, \Delta_2)$ હોય તો?
-    પહેલાં~$!C_1$માં~$b$ના
-    દરેક દૃષ્ટાંતને !!a{variable}~$y$થી બદલીને
+    પહેલાં તો~$!C_1$માં~$b$ની
+    દરેક ઘટનાને !!a{variable}~$y$થી બદલીને
     $!C_1 \ident \Subst{!C_1'}{b}{y}$
     લખી શકાય, જ્યાં~$!C_1'$માં~$b$
     આવતો નથી. વધુમાં, કાં તો
@@ -663,7 +663,7 @@ $\Gamma$ એ~$R$ને
 \Gamma, \Gamma'
 & \Entails \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff
 R'(x_1, \dots, x_n))]],
-  \intertext{અહીં $\Gamma'$ એ $\Gamma$માં $R$નાં બધાં સ્થાનોને
+  \intertext{અહીં $\Gamma'$ એ $\Gamma$માં $R$ની બધી ઘટનાઓને
   $R' \notin \Lang L$થી બદલીને મળ્યું છે. $\Gamma$ એ $R$ને
   \emph{સ્પષ્ટ રીતે વ્યાખ્યાયિત કરે છે} ત્યારે અને માત્ર ત્યારે જ
   જ્યારે એવું કોઈ~$!A(x_1, \dots, x_n)$ હોય જેમાં~$R$ ન હોય અને}
@@ -674,8 +674,8 @@ R'(x_1, \dots, x_n))]],
 સ્પષ્ટ છે કે જો~$\Gamma$ એ~$R$ને
 સ્પષ્ટ રીતે વ્યાખ્યાયિત કરે,
 તો ગૂઢ રીતે પણ કરે છે.
-વ્યસ્ત દિશા તરત સ્પષ્ટ નથી,
-પણ તે પણ સાચી છે:
+વ્યસ્ત દિશા સ્પષ્ટ નથી,
+તેમ છતાં તે સાચી છે:
 
 \begin{lem}[બેથનું વ્યાખ્યેયતા પ્રમેય]
   જો~$\Gamma$ એ~$R$ને ગૂઢ રીતે
@@ -695,7 +695,7 @@ R'(x_1, \dots, x_n))]],
     \Gamma, \Gamma' & 
     \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) 
     \liff R'(x_1, \dots, x_n))]]
-  \intertext{$c_1$, \dots,~$c_n$ એ $\Gamma$માં ન આવતા !!{constant}s હો. ઉલટાવી શકવાના લેમાથી મળે છે:}
+  \intertext{ધારો કે $c_1$, \dots,~$c_n$ એ $\Gamma$માં ન આવતા !!{constant}s છે. પ્રતિલોમન-લેમાથી મળે છે:}
     \Gamma, \Gamma', R(c_1,\dots,c_n) & \Sequent  R'(c_1, \dots, c_n)
   \intertext{માએહારાનું લેમા આના પર લગાવો:}
     \maeh{\Gamma, R(c_1,\dots,c_n)}{\Gamma'} & \Sequent
@@ -733,7 +733,7 @@ $\Gamma_1 \cup \Gamma_2$ સુસંગત છે.
 $\Gamma \Proves \lnot !A$.
 કારણ કે~$\Gamma_1$ અને~$\Gamma_2$
 એ~$\Gamma$ના સુસંગત વિસ્તારો છે,
-$\Gamma$ પણ સુસંગત છે.
+$\Gamma$ સુસંગત હોવો જ જોઈએ.
 એથી જો~$!A$ એ
 $\Lang L(\Gamma_1) \cap
 \Lang L(\Gamma_2)$નું
@@ -741,7 +741,7 @@ $\Lang L(\Gamma_1) \cap
 $\Gamma_1 \Entails !A$ અને
 $\Gamma_2 \Entails \lnot !A$
 બંને હોઈ શકે નહીં.
-વિરોધ માટે માનો કે એવું~$!A$ છે.
+આ જોવા માટે, માનો કે એવું~$!A$ હોય.
 જો $\Gamma_1 \Entails !A$, તો $\Gamma \Entails !A$.
 નહીં તો~$\Gamma$ની પૂર્ણતાથી
 $\Gamma \Entails \lnot !A$,
@@ -757,7 +757,7 @@ $\Gamma_2 \Entails !A$.
 $\Gamma_2$ અસુસંગત હોત.
 
 સાબિતી માટે એટલું જ જરૂરી છે કે
-સામાન્ય
+સહિયારી
 !!{language}~$\Lang L(\Gamma_1)
 \cap \Lang L(\Gamma_2)$માં
 એવું કોઈ !!a{sentence}~$!A$ ન હોય

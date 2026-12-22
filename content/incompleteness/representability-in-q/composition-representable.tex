@@ -61,7 +61,7 @@ $f(g(n)) = m$. $k = g(n)$ લો.
   \Th{Q} & \Proves !A_f(\num{k}, \num{m})
   \intertext{કારણ કે $!A_f$ એ~$f$ને નિરૂપે છે. તેથી}
   \Th{Q} & \Proves !A_g(\num{n}, \num{k}) \land !A_f(\num{k}, \num{m})
-  \intertext{અને પરિણામે}
+  \intertext{અને પરિણામે આ પણ:}
   \Th{Q} & \Proves \lexists[y][(!A_g(\num{n}, y) \land !A_f(y, \num{m}))],
 \end{align*}
 એટલે કે $\Th{Q} \Proves
@@ -83,7 +83,7 @@ $f(g(n)) = m$. $k = g(n)$ લો.
   \Th{Q} & \Proves \lforall[y][(!A_g(\num{n}, y) \lif \eq[y][\num{k}])]
   \intertext{કારણ કે $!A_g$ એ~$g$ને નિરૂપે છે, અને}
   \Th{Q} & \Proves \lforall[z][(!A_f(\num{k}, z) \lif \eq[z][\num{m}])]
-  \intertext{કારણ કે $!A_f$ એ~$f$ને નિરૂપે છે. થોડો તર્ક વાપરીને આ પણ બતાવી શકીએ:}
+  \intertext{કારણ કે $!A_f$ એ~$f$ને નિરૂપે છે. માત્ર થોડોક તર્ક વાપરીને આ પણ બતાવી શકીએ:}
   \Th{Q} & \Proves \lforall[z][(\lexists[y][(!A_g(\num{n}, y) \land
       !A_f(y, z))] \lif \eq[z][\num{m}])].
 \end{align*}
@@ -92,8 +92,7 @@ $f(g(n)) = m$. $k = g(n)$ લો.
 \end{proof}
 
 $f$ અને~$g_i$ની આર્ગ્યુમેન્ટ-સંખ્યા
-$1$ કરતાં વધુ હોય એવા જટિલ
-કિસ્સામાં પણ આ જ વિચાર કામ કરે છે.
+$1$ કરતાં વધુ હોય એવા વધુ જટિલ કિસ્સામાં પણ આ જ વિચાર કામ કરે છે.
 
 \begin{prop}
 \ollabel{prop:rep-composition}

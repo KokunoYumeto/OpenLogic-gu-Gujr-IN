@@ -43,12 +43,12 @@ $\lnot !A$ ઉમેરાય. પછી આ રચનાના બધા તબ
 અને $\Gamma^*=\bigcup_{n\geq 0}\Gamma_n$ લો.
 
 દરેક~$\Gamma_n$ સુસંગત છે: વ્યાખ્યા મુજબ~$\Gamma_0$ સુસંગત છે. જો
-$\Gamma_{n+1}=\Gamma_n\cup\{!A_n\}$ હોય, તો તેનું કારણ પાછળનો ગણ
-સુસંગત છે તે છે. જો તે સુસંગત ન હોય, તો
+$\Gamma_{n+1}=\Gamma_n\cup\{!A_n\}$ હોય, તો તે સુસંગત છે, કારણ કે પાછળનો ગણ
+સુસંગત છે. જો પાછળનો ગણ સુસંગત ન હોય, તો
 $\Gamma_{n+1}=\Gamma_n\cup\{\lnot !A_n\}$. આપણે ચકાસવું પડશે કે
 $\Gamma_n\cup\{\lnot !A_n\}$ સુસંગત છે. ધારો કે તે સુસંગત નથી. તો
 $\Gamma_n\cup\{!A_n\}$ અને $\Gamma_n\cup\{\lnot !A_n\}$ \emph{બંને}
-અસુસંગત છે. આનો અર્થ નીચેના પરિણામ મુજબ~$\Gamma_n$ અસુસંગત થાય:
+અસુસંગત છે. આનો અર્થ એ થાય કે
 \iftag{FOL}{%
   \tagrefs{prfAX/{fol:axd:prv:prop:provability-exhaustive},
     prfSC/{fol:seq:prv:prop:provability-exhaustive},
@@ -57,8 +57,8 @@ $\Gamma_n\cup\{!A_n\}$ અને $\Gamma_n\cup\{\lnot !A_n\}$ \emph{બંને
   \tagrefs{prfAX/{pl:axd:prv:prop:provability-exhaustive},
     prfSC/{pl:seq:prv:prop:provability-exhaustive},
     prfND/{pl:ntd:prv:prop:provability-exhaustive},
-    prfTab/{pl:tab:prv:prop:provability-exhaustive}}},
-જે આગમન-પૂર્વધારણાનો વિરોધાભાસ છે.
+    prfTab/{pl:tab:prv:prop:provability-exhaustive}}}
+મુજબ~$\Gamma_n$ અસુસંગત હોય, જે આગમન-પૂર્વધારણાનો વિરોધાભાસ છે.
 
 દરેક~$n$ અને દરેક $i<n$ માટે $\Gamma_i\subseteq\Gamma_n$. આ~$n$ પરના
 સરળ આગમનથી ફલિત થાય છે. $n=0$ માટે કોઈ $i<0$ નથી, તેથી દાવો આપોઆપ
@@ -66,9 +66,9 @@ $\Gamma_n\cup\{!A_n\}$ અને $\Gamma_n\cup\{\lnot !A_n\}$ \emph{બંને
 હોય, તો $\Gamma_i\subseteq\Gamma_{n+1}$ એવું બતાવીએ. રચના મુજબ
 $\Gamma_{n+1}=\Gamma_n\cup\{!A_n\}$ અથવા
 $=\Gamma_n\cup\{\lnot !A_n\}$ છે. તેથી
-$\Gamma_n\subseteq\Gamma_{n+1}$. જો $i<n+1$, તો આગમન-પૂર્વધારણા
-મુજબ $i<n$ હોય ત્યારે $\Gamma_i\subseteq\Gamma_n$, અને $i=n$ હોય
-ત્યારે સ્વાભાવિક રીતે $\Gamma_n\subseteq\Gamma_n$. હવે~$\subseteq$ની
+$\Gamma_n\subseteq\Gamma_{n+1}$. જો $i<n+1$, તો $\Gamma_i\subseteq\Gamma_n$: $i<n$ હોય ત્યારે
+આગમન-પૂર્વધારણા મુજબ, અને $i=n$ હોય ત્યારે
+$\Gamma_n\subseteq\Gamma_n$ એ દેખીતી હકીકત મુજબ. હવે~$\subseteq$ની
 પરંપરિતતા મુજબ $\Gamma_i\subseteq\Gamma_{n+1}$ મળે છે.
 
 આના પરથી~$\Gamma^*$ સુસંગત છે તેમ ફલિત થાય છે. તેનું કારણ આ છે:
@@ -91,8 +91,8 @@ $\in\Gamma_n$, એટલે $\Gamma'\subseteq\Gamma_n$; અને~$\Gamma_n$
 
 
 $\Frm[L]$નું દરેક !!{sentence}~$\Gamma^*$ને વ્યાખ્યાયિત કરવા વપરાયેલી
-યાદીમાં આવે છે. જો $!A_n\notin\Gamma^*$ હોય, તો તેનું કારણ
-$\Gamma_n\cup\{!A_n\}$ અસુસંગત હતું એ છે. પરંતુ પછી $\lnot !A_n\in
+યાદીમાં આવે છે. જો $!A_n\notin\Gamma^*$ હોય, તો તેનું કારણ એ છે કે
+$\Gamma_n\cup\{!A_n\}$ અસુસંગત હતો. પરંતુ પછી $\lnot !A_n\in
 \Gamma^*$; તેથી~$\Gamma^*$ !!{complete} છે.
 \end{proof}
 

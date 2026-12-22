@@ -12,17 +12,17 @@
 
 !!a{formula}~$!A$માં !!a{propositional variable}ની બધી ઘટનાઓને
 કોઈ બીજા !!{formula}થી બદલીને મળતું પરિણામ એ~$!A$નો
-\emph{દૃષ્ટાંત} છે. પ્રામાણ્ય અને !!{derivability} બંનેની ચર્ચામાં
+\emph{દૃષ્ટાંત} છે. માન્યતા અને !!{derivability} બંનેની ચર્ચામાં
 !!{formula}sના આવા દૃષ્ટાંતોનો વારંવાર ઉલ્લેખ આવશે. તેથી આ ખ્યાલની
 ચોક્કસ વ્યાખ્યા આપવી ઉપયોગી છે.
 
 \begin{defn}\ollabel{def:subst-inst}
-  ધારો કે $!A$ એ મોડલ !!{formula} છે જેમાંનાં બધા !!{propositional
-    variable}s $p_1$, \dots, $p_n$ પૈકીનાં છે, અને $!D_1$, \dots,
+  ધારો કે $!A$ એ મોડલ !!{formula} છે જેના બધા !!{propositional
+    variable}s $p_1$, \dots, $p_n$ પૈકીના છે, અને $!D_1$, \dots,
   $!D_n$ પણ મોડલ !!{formula}s છે. ત્યારે
   $\SSubst{!A}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}$ને
   $!A$માં દરેક $p_i$ માટે એકસાથે $!D_i$નું પ્રતિસ્થાપન
-  કરવાથી મળતું પરિણામ વ્યાખ્યાયિત કરીએ છીએ. ચોક્કસ રીતે,
+  કરવાથી મળતા પરિણામ તરીકે વ્યાખ્યાયિત કરીએ છીએ. ઔપચારિક રીતે,
   આ વ્યાખ્યા~$!A$ પર આગમન વડે અપાય છે:
   \begin{enumerate}
     \tagitem{prvFalse}{\indcase{!A}{\lfalse}{%
@@ -84,8 +84,8 @@
     \intertext{જ્યારે $\SSubst{!A}{\subst{!D_2}{p_1}, \subst{!D_1}{p_2}}$ આ છે:}
     \lnot\Box p_1 &
     \lif \Box(\lnot\Box p_1 \land \Diamond(p_2 \lif p_3))
-    \intertext{નોંધો કે એકસાથે પ્રતિસ્થાપન સામાન્ય રીતે
-      ક્રમિક પ્રતિસ્થાપન જેવું નથી. દાખલા તરીકે, ઉપરના
+    \intertext{નોંધો કે એકસાથે પ્રતિસ્થાપન અને ક્રમિક
+      પ્રતિસ્થાપન હંમેશાં એક જ હોતાં નથી. દાખલા તરીકે, ઉપરના
       $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$ને
       $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$ સાથે સરખાવો; તે આ છે:}
     \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ અર્થાત્,}\\

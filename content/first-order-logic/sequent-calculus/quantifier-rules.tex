@@ -66,7 +66,7 @@ $!A(t)$ એ~$\Subst{!A}{t}{x}$નું સંક્ષિપ્ત રૂપ �
 $\Atom{\Obj P}{t,x}$ હોઈ શકે. તેથી $\Gamma \Sequent \Delta,
 \Atom{\Obj P}{t,t}$ પરથી $\Gamma \Sequent \Delta,
 \lexists[x][\Atom{\Obj P}{t,x}]$નું અનુમાન કરવું એ
-\RightR{\lexists}નો યોગ્ય ઉપયોગ છે---આધારવિધાનમાં આવતાં $t$નાં એક કે વધુ,
+\RightR{\lexists}નો યોગ્ય ઉપયોગ છે---આધાર-સિક્વન્ટમાં આવતાં $t$નાં એક કે વધુ,
 પરંતુ અનિવાર્યપણે બધાં જ નહીં, સ્થાનોને બદ્ધ !!{variable}~$x$થી
 ``બદલી'' શકાય છે. જોકે, \RightR{\lforall} અને~\LeftR{\lexists}માંની
 આઇગનચલ-શરતો માગે છે કે !!{constant}~$a$ એ~$!A$માં ન આવે. તેથી
@@ -79,8 +79,8 @@ $\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$નું
 \RightR{\lexists} અને \LeftR{\lforall}માં પદ~$t$ પર કોઈ પ્રતિબંધ નથી.
 બીજી બાજુ, \LeftR{\lexists} અને \RightR{\lforall} નિયમોમાં
 આઇગનચલ-શરત માગે છે કે !!{constant}~$a$ ઉપરના સિક્વન્ટમાં $!A(a)$ની બહાર
-ક્યાંય ન આવે. તંત્ર યથાર્થ રહે---એટલે કે માત્ર પ્રમાણભૂત સિક્વન્ટો જ
-!!{derive}s કરે---તેની ખાતરી માટે આ જરૂરી છે. આ શરત વિના નીચેનું માન્ય હોત:
+ક્યાંય ન આવે. તંત્ર યથાર્થ રહે---એટલે કે માત્ર માન્ય સિક્વન્ટો જ
+!!{derive}s કરે---તેની ખાતરી માટે આ જરૂરી છે. આ શરત વિના નીચેનાની છૂટ હોત:
 \begin{prooftree}
   \Axiom$!A(a) \fCenter !A(a)$
   \RightLabel{*\LeftR{\lexists}}
@@ -95,7 +95,7 @@ $\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$નું
   \RightLabel{\LeftR{\lexists}}
   \UnaryInf$\lexists[x][!A(x)] \fCenter \lforall[x][!A(x)]$
 \end{prooftree}
-પરંતુ $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ પ્રમાણભૂત નથી.
+પરંતુ $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ માન્ય નથી.
 \end{explain}
 
 \end{document}

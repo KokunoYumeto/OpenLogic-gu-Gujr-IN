@@ -7,7 +7,7 @@
 \begin{document}
 
 \olfileid[gu]{mod}{mar}{stm}
-\olsection{અંકગણિતના પ્રમાણભૂત નિદર્શો}
+\olsection{અંકગણિતનાં પ્રમાણભૂત નિદર્શો}
 
 અંકગણિતની ભાષા~$\Lang{L_A}$નો હેતુ દેખીતી રીતે સંખ્યાઓ વિશે,
 ખાસ કરીને પ્રાકૃતિક સંખ્યાઓ વિશે વાત કરવાનો છે. તેથી ``આ'' પ્રમાણભૂત
@@ -53,7 +53,7 @@ $\Domain{N}$ની સંખ્યાઓને જેમ અલગ ઓળખી 
 \end{explain}
 
 \begin{prob}
-બતાવો કે \olref[mod][mar][stm]{prop:standard-domain}નું વિપરીત અસત્ય છે;
+બતાવો કે \olref[mod][mar][stm]{prop:standard-domain}નું વ્યસ્ત અસત્ય છે;
 એટલે એવી !!a{structure}~$\Struct{M}$નું ઉદાહરણ આપો કે
 $\Domain{M}=\Setabs{\Value{\num{n}}{M}}{n\in\Nat}$ હોય, પરંતુ
 $\Struct{N}$ને એકરૂપ ન હોય.
@@ -80,7 +80,7 @@ $g$ એકરૂપતા છે એ પણ ચકાસવાનું છે.
 \begin{enumerate}
 \item $\Assign{\Obj{0}}{N}=0$ હોવાથી
   $g(\Assign{\Obj{0}}{N})=g(0)$. $g$ની વ્યાખ્યાથી
-  $g(0)=\Value{\num{0}}{M}$. પરંતુ $\num{0}$ એ માત્ર $\Obj{0}$ છે,
+  $g(0)=\Value{\num{0}}{M}$. પરંતુ $\num{0}$ એ $\Obj{0}$ જ છે,
   અને જે પદ !!a{constant} હોય તેનું મૂલ્ય !!{structure} એ
   !!{constant}ને જે મૂલ્ય આપે છે તે હોય છે, એટલે
   $\Value{\Obj{0}}{M}=\Assign{\Obj{0}}{M}$. તેથી ઇચ્છ્યા મુજબ
@@ -111,7 +111,7 @@ $g$ એકરૂપતા છે એ પણ ચકાસવાનું છે.
   $\tuple{\Value{\num{n}}{M},\Value{\num{m}}{M}}\in\Assign{<}{M}$,
   એટલે $\tuple{g(n),g(m)}\in\Assign{<}{M}$. જો $n\not<m$, તો
   $\Th{Q}\Proves\lnot\num{n}<\num{m}$ અને પરિણામે
-  $\Sat/{M}{\num{n}<\num{m}}$. તેથી પહેલાની જેમ
+  $\Sat/{M}{\num{n}<\num{m}}$. તેથી પહેલાંની જેમ
   $\tuple{g(n),g(m)}\notin\Assign{<}{M}$. બંનેને સાથે લેતાં,
   $\tuple{n,m}\in\Assign{<}{N}$ ત્યારે અને માત્ર ત્યારે જ્યારે
   $\tuple{g(n),g(m)}\in\Assign{<}{M}$.
@@ -144,13 +144,13 @@ $h(0)=h(\Assign{\Obj{0}}{N})=\Assign{\Obj{0}}{M}$, તેથી $g(0)=h(0)$.
 
 હવે $n+1$નો કિસ્સો વિચારો. આપણને
 \begin{align*}
-  g(n+1) & = \Value{\num{n+1}}{M} \text{$g$ની વ્યાખ્યાથી}\\
-  & = \Value{\num{n}'}{M} \text{$\num{n+1}\ident\num{n}'$ હોવાથી}\\
+  g(n+1) & = \Value{\num{n+1}}{M} \text{ $g$ની વ્યાખ્યાથી}\\
+  & = \Value{\num{n}'}{M} \text{ $\num{n+1}\ident\num{n}'$ હોવાથી}\\
   & = \Assign{\prime}{M}(\Value{\num{n}}{M})
-    \text{$\Value{t'}{M}$ની વ્યાખ્યાથી}\\
-  & = \Assign{\prime}{M}(g(n)) \text{$g$ની વ્યાખ્યાથી}\\
-  & = \Assign{\prime}{M}(h(n)) \text{આગમન-પૂર્વધારણાથી}\\
-  & = h(\Assign{\prime}{N}(n)) \text{$h$ એકરૂપતા હોવાથી}\\
+    \text{ $\Value{t'}{M}$ની વ્યાખ્યાથી}\\
+  & = \Assign{\prime}{M}(g(n)) \text{ $g$ની વ્યાખ્યાથી}\\
+  & = \Assign{\prime}{M}(h(n)) \text{ આગમન-પૂર્વધારણાથી}\\
+  & = h(\Assign{\prime}{N}(n)) \text{ $h$ એકરૂપતા હોવાથી}\\
   & = h(n+1)
 \end{align*}
 મળે છે.
