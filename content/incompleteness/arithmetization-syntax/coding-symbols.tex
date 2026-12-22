@@ -55,9 +55,9 @@ $s$ એ~$\Lang L$નો સંકેત હોય તો
 \item $s$ એ~$i$મો ચલ~$\Obj v_i$ હોય, તો $\scode s = \tuple{1, i}$.
 \item $s$ એ~$i$મો !!{constant}~$\Obj c_i$ હોય, તો
   $\scode s = \tuple{2, i}$.
-\item $s$ એ~$i$મો $n$-સ્થાનિક !!{function}~$\Obj f_i^n$ હોય, તો
+\item $s$ એ~$i$મો $n$-સ્થાની !!{function}~$\Obj f_i^n$ હોય, તો
   $\scode s = \tuple{3, n, i}$.
-\item $s$ એ~$i$મો $n$-સ્થાનિક !!{predicate}~$\Obj P_i^n$ હોય, તો
+\item $s$ એ~$i$મો $n$-સ્થાની !!{predicate}~$\Obj P_i^n$ હોય, તો
   $\scode s = \tuple{4, n, i}$.
 \end{enumerate}
 \end{defn}
@@ -67,13 +67,12 @@ $s$ એ~$\Lang L$નો સંકેત હોય તો
 \begin{enumerate}
 \item $\fn{Fn}(x, n)$ ત્યારે અને માત્ર ત્યારે,
   જ્યારે કોઈ~$i$ માટે~$x$ એ~$\Obj f^n_i$નો
-  કોડ હોય; એટલે~$x$ એ $n$-સ્થાનિક
-  !!{function}નો કોડ હોય.
+  કોડ હોય; એટલે~$x$ એ $n$-સ્થાની !!{function}નો કોડ હોય.
 \item $\fn{Pred}(x, n)$ ત્યારે અને માત્ર ત્યારે,
   જ્યારે કોઈ~$i$ માટે~$x$ એ~$\Obj P^n_i$નો
   કોડ હોય અથવા~$x$ એ~$\eq$નો
   કોડ અને~$n = 2$ હોય; એટલે~$x$
-  એ $n$-સ્થાનિક !!{predicate}નો કોડ હોય.
+  એ $n$-સ્થાની !!{predicate}નો કોડ હોય.
 \end{enumerate}
 \end{prop}
 
@@ -84,11 +83,10 @@ $\tuple{\scode{s_0}, \dots, \scode{s_{n-1}}}$ છે.
 \end{defn}
 
 \begin{explain}
-\emph{કોડો} અને \emph{ગડેલ-સંખ્યાઓ}
-અલગ વસ્તુઓ છે. દાખલા તરીકે, ચલ~$\Obj v_5$
+નોંધો કે \emph{કોડો} અને \emph{ગડેલ-સંખ્યાઓ} અલગ વસ્તુઓ છે. દાખલા તરીકે, ચલ~$\Obj v_5$
 નો કોડ~$\scode{\Obj
   v_5} = \tuple{1, 5} = 2^2\cdot 3^6$ છે.
-પરંતુ પદ તરીકે વિચારેલું ચલ~$\Obj v_5$
+પરંતુ પદ તરીકે વિચારેલો ચલ~$\Obj v_5$
 લંબાઈ~$1$ ધરાવતી સંકેતોની શ્રેણી પણ
 છે. \emph{પદ}~$\Obj v_5$ની
 \emph{ગડેલ-સંખ્યા}~$\Gn{\Obj v_5}$ એ

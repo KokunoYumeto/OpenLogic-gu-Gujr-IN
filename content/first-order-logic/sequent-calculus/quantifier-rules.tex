@@ -25,8 +25,8 @@
 \end{defish}
 
 \LeftR{\lforall}માં $t$ બંધ પદ (એટલે કે ચલ વિનાનું પદ) છે.
-\RightR{\lforall}માં $a$ એવું !!a{constant} છે જે
-\RightR{\lforall} નિયમના નીચલા સિક્વન્ટમાં ક્યાંય ન આવવું જોઈએ.
+\RightR{\lforall}માં $a$ એવો !!a{constant} છે જે
+\RightR{\lforall} નિયમના નીચલા સિક્વન્ટમાં ક્યાંય ન આવવો જોઈએ.
 \RightR{\forall} અનુમાનમાં $a$ને \emph{આઇગનચલ} કહીએ
 છીએ.\footnote{ઉપરના નિયમમાં $a$ !!a{constant} હોવા છતાં આપણે
 ``આઇગનચલ'' શબ્દ વાપરીએ છીએ. તેનાં ઐતિહાસિક કારણો છે.}
@@ -45,12 +45,12 @@
 \DisplayProof
 \end{defish}
 
-અહીં ફરીથી $t$ બંધ પદ છે, અને $a$ એવું !!a{constant} છે જે
-\LeftR{\lexists} નિયમના નીચલા સિક્વન્ટમાં આવતું નથી. \LeftR{\lexists}
+અહીં ફરીથી $t$ બંધ પદ છે, અને $a$ એવો !!a{constant} છે જે
+\LeftR{\lexists} નિયમના નીચલા સિક્વન્ટમાં આવતો નથી. \LeftR{\lexists}
 અનુમાનમાં $a$ને \emph{આઇગનચલ} કહીએ છીએ.
 
 \RightR{\lforall} અથવા \LeftR{\lexists} અનુમાનના નીચલા સિક્વન્ટમાં
-આઇગનચલ ન આવવું જોઈએ, એ શરતને \emph{આઇગનચલ-શરત} કહે છે.
+આઇગનચલ ન આવવો જોઈએ, એ શરતને \emph{આઇગનચલ-શરત} કહે છે.
 
 \begin{explain}
 યાદ કરો કે જ્યારે $!A$ એવું !!a{formula} હોય જેમાં !!{variable}~$x$
@@ -79,7 +79,7 @@ $\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$નું
 \RightR{\lexists} અને \LeftR{\lforall}માં પદ~$t$ પર કોઈ પ્રતિબંધ નથી.
 બીજી બાજુ, \LeftR{\lexists} અને \RightR{\lforall} નિયમોમાં
 આઇગનચલ-શરત માગે છે કે !!{constant}~$a$ ઉપરના સિક્વન્ટમાં $!A(a)$ની બહાર
-ક્યાંય ન આવે. તંત્ર યથાર્થ રહે---એટલે કે માત્ર પ્રામાણ્ય સિક્વન્ટો જ
+ક્યાંય ન આવે. તંત્ર યથાર્થ રહે---એટલે કે માત્ર પ્રમાણભૂત સિક્વન્ટો જ
 !!{derive}s કરે---તેની ખાતરી માટે આ જરૂરી છે. આ શરત વિના નીચેનું માન્ય હોત:
 \begin{prooftree}
   \Axiom$!A(a) \fCenter !A(a)$
@@ -95,7 +95,7 @@ $\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$નું
   \RightLabel{\LeftR{\lexists}}
   \UnaryInf$\lexists[x][!A(x)] \fCenter \lforall[x][!A(x)]$
 \end{prooftree}
-પરંતુ $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ પ્રામાણ્ય નથી.
+પરંતુ $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ પ્રમાણભૂત નથી.
 \end{explain}
 
 \end{document}

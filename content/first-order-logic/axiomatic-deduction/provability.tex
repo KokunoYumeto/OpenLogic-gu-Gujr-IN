@@ -199,15 +199,15 @@ $\Gamma \Proves \lforall[x][!A]$ મળે. \end{proof}
 
 \begin{thm}\ollabel{thm:WeakGen} (\emph{અચળો પર નબળું સર્વત્રીકરણ})
 જો $\Gamma \Proves !A$ અને $c$ એ $\Gamma$માં
-ન આવતું !!a{constant} હોય, તો $!A$માં
-ન આવતું કોઈ ચલ $x$ એવું મળે કે
+ન આવતો !!a{constant} હોય, તો $!A$માં
+ન આવતો કોઈ ચલ $x$ એવો મળે કે
 $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$;
-આ સાબિતીમાં $c$ આવતું નથી.
+આ સાબિતીમાં $c$ આવતો નથી.
 \end{thm}
 
 \begin{proof} $!A_1,\ldots,!A_n$ એ $\Gamma$માંથી
 $!A$ની સાબિતી માનો, જેથી $!A=!A_n$.
-$!A_1,\ldots,!A_n$માં ન આવતું
+$!A_1,\ldots,!A_n$માં ન આવતો
 ચલ $x$ પસંદ કરો અને
 નવી શ્રેણી લો:
 $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$
@@ -228,7 +228,7 @@ $\Subst{(!A_j \lif !A_i)}{x}{c}
 પર MP લગાવી $\Subst{!A_i}{x}{c}$ મળે.
 \end{itemize}
 નવી શ્રેણીમાં !!{constant} $c$
-હવે આવતું નથી તે સ્પષ્ટ છે.
+હવે આવતો નથી તે સ્પષ્ટ છે.
 હવે $\Gamma$નાં જે !!{formula}s
 $\Subst{!A}{x}{c}$ની !!{derivation}માં
 આવે તેમનો ગણ $\Gamma'$ લો.
@@ -290,7 +290,7 @@ $\Subst{}{y}{c}$ પ્રતિસ્થાપનથી
 જગ્યાએ મૂકવા !!{free for}
 હોય, તો $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[y][\Subst{!A}{y}{c}]$;
-અને સાબિતીમાં $c$ આવતું નથી.
+અને સાબિતીમાં $c$ આવતો નથી.
 \end{lem}
 
 \begin{proof}
@@ -334,7 +334,7 @@ $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
 \begin{thm}[અચળો પર પ્રબળ સર્વત્રીકરણ]
 \ollabel{thm:StrongGen} 
 જો $\Gamma \Proves !A$, !!{constant}
-$c$ એ $\Gamma$માં આવતું ન હોય,
+$c$ એ $\Gamma$માં આવતો ન હોય,
 અને $x$ એ $!A$માં મુક્ત
 ન હોય છતાં $!A$માં
 $c$ની જગ્યાએ મૂકવા
@@ -346,7 +346,7 @@ $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$.
 કારણ કે $\Gamma \Proves !A$
 અને $c$ એ $\Gamma$માં
 નથી, નબળા સર્વત્રીકરણથી
-$!A$માં ન આવતું
+$!A$માં ન આવતો
 !!a{variable} $y$ મળે કે
 $\Gamma \Proves \lforall[y][\Subst{!A}{y}{c}]$.
 $y$ એ $!A$માં બિલકુલ

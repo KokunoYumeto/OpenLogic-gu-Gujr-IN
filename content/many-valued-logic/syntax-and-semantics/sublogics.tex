@@ -10,7 +10,7 @@
 
 \olsection{$\LogCL$ના ઉપતર્કશાસ્ત્રો તરીકે બહુમૂલ્ય તર્કશાસ્ત્રો}
 
-સામાન્ય બહુમૂલ્ય તર્કશાસ્ત્રોની વ્યાખ્યા એવી શ્રેણિકો વડે થાય છે જેમાં
+બધાં સામાન્ય બહુમૂલ્ય તર્કશાસ્ત્રોની વ્યાખ્યા એવી શ્રેણિકો વડે થાય છે જેમાં
 $\{\True, \False\}$માંથી લેવાયેલા આર્ગ્યુમેન્ટ માટે સત્યતાફલનનું
 મૂલ્ય શાસ્ત્રીય સત્યતાફલનના મૂલ્ય સાથે મળે છે. ચોક્કસ કહીએ તો, આ
 તર્કશાસ્ત્રોમાં $x \in \{\True, \False\}$ હોય ત્યારે
@@ -34,7 +34,7 @@ $\{\True,\False\}$ પર મર્યાદિત કરીએ તો તે �
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y) = \tf{\lif}[\LogCL](x,y)$,
     જો $x, y \in \{\True, \False\}$ હોય.
   \end{enumerate}
-  ત્યારે~$V$માંનું કોઈ પણ સત્યમૂલ્ય-નિયુક્તિ $\pAssign v$, જેના માટે
+  ત્યારે~$V$માંની કોઈ પણ સત્યમૂલ્ય-નિયુક્તિ $\pAssign v$, જેના માટે
   $\pAssign v(p) \in \{\True,\False\}$ હોય, તે હેઠળ
   $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$.
 \end{prop}
@@ -79,7 +79,7 @@ $!A \ident (!B \lor !C)$ અને $!A \ident (!B \lif !C)$ના
 
 \begin{proof}
   આપણે વિરુદ્ધવિધાન સાબિત કરીએ. ધારો કે $\Gamma \Entails/[\LogCL] !B$.
-  ત્યારે એવું કોઈ !!{valuation}~$\pAssign v\colon \PVar \to
+  ત્યારે એવી કોઈ !!{valuation}~$\pAssign v\colon \PVar \to
   \{\True, \False\}$ છે કે દરેક $!A \in \Gamma$ માટે
   $\pValue v[\LogCL](!A) = \True$ અને
   $\pValue v[\LogCL](!B) = \False$. કારણ કે $\True,

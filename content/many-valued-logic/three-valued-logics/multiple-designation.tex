@@ -62,13 +62,13 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
 \begin{proof}
   \olref[syn][sub]{prop:mvl-cl} અનુસાર, જો $\Entails[\LogLP] !A$
   હોય, તો $\Entails[\LogCL] !A$. વિપરીત દિશા માટે બતાવીએ કે
-  જો એવું કોઈ !!a{valuation}~$\pAssign v\colon \PVar \to \{\False, \True,
-  \Undef\}$ હોય કે $\pValue v(!A)[\LogKs] = \False$, તો એવું
+  જો એવી કોઈ !!a{valuation}~$\pAssign v\colon \PVar \to \{\False, \True,
+  \Undef\}$ હોય કે $\pValue v(!A)[\LogKs] = \False$, તો એવી
   !!a{valuation}~$\pAssign {v'}\colon \PVar \to \{\False, \True\}$
   હોય કે $\pValue {v'}(!A)[\LogCL] = \False$. આથી $\LogLP$ માટે
   પરિણામ મળે છે, કારણ કે $\LogKs$ અને $\LogLP$નાં લાક્ષણિક
   સત્યતાફલનો સરખાં છે અને $\LogLP$નું એકમાત્ર અનિર્દિષ્ટ
-  સત્યમૂલ્ય $\False$ છે (આ જ $\LogLP$ અને~$\LogKs$ વચ્ચેનો ભેદ છે).
+  સત્યમૂલ્ય $\False$ છે (આ જ $\LogLP$ અને~$\LogKs$ વચ્ચેનો એકમાત્ર ભેદ છે).
   તેથી જો $\Entails/[\LogLP] !A$, તો કોઈ !!{valuation}~$\pAssign v$
   માટે $\pValue v(!A)[\LogLP] = \pValue
   v[\LogKs](!A) = \False$. આપણે જે દાવો સાબિત કરીએ છીએ તે મુજબ
@@ -192,7 +192,7 @@ $\LogLuk[3]$માં $\Undef$ને નિર્દિષ્ટ ગણીએ �
   \end{enumerate}
 \end{prob}
 
-નિર્દિષ્ટ મૂલ્યો બદલવાથી જુદી સત્યતાસારણીઓ ક્યારેક સમાન
+માત્ર નિર્દિષ્ટ મૂલ્યો બદલવાથી જુદી સત્યતાસારણીઓ ક્યારેક સમાન
 તર્કશાસ્ત્ર, એટલે સમાન ફલિતતા-સંબંધ, આપી શકે છે. દાખલા તરીકે,
 ગડેલ તર્કશાસ્ત્રમાં $\{\True\}$ને બદલે
 $V^+ = \{\True, \Undef\}$ લઈએ ત્યારે એવું થાય છે.
@@ -219,7 +219,7 @@ $V^+ = \{\True, \Undef\}$ લઈએ ત્યારે એવું થાય �
   $\pValue {v'}(!A)[\LogCL] = \False$ છે તે બતાવો
   (અને તેથી $\pValue v(!A)[\LogGod] \in \{\True,\Undef\}$ ત્યારે
   અને માત્ર ત્યારે જ્યારે $\pValue {v'}(!A)[\LogCL] = \True$).
-  આથી વિધાન કેવી રીતે સ્થાપિત થાય છે તે સમજાવો.
+  આથી વિધાન શા માટે સ્થાપિત થાય છે તે સમજાવો.
 \end{prob}
 
 \end{document}
