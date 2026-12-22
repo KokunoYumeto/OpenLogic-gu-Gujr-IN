@@ -1,0 +1,35 @@
+% ગુજરાતી પાઠના ફૉન્ટ (XeLaTeX). fonts/FONT_DERIVATION.md જુઓ.
+\PassOptionsToPackage{provide=*}{babel}
+\usepackage[no-math]{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{TeX Gyre Heros}
+\setmonofont{TeX Gyre Cursor}
+% so that text copied from the PDF, or searched in it, is the text as written
+\XeTeXgenerateactualtext=1
+\AddToHook{package/babel/after}{%
+\babelprovide[import,onchar=ids fonts]{english}
+\babelfont[english]{rm}{TeX Gyre Pagella}
+\babelfont[english]{sf}{TeX Gyre Heros}
+\babelfont[english]{tt}{TeX Gyre Cursor}
+\babelprovide[import,onchar=ids fonts]{gujarati}
+\babelfont[gujarati]{rm}[Path=\olpath/locale/\ollangid/fonts/,Script=Gujarati,
+  BoldFont=OLPGujaratiSans-Bold.ttf,
+  ItalicFont=OLPGujaratiSans-Regular.ttf,ItalicFeatures={FakeSlant=.15},
+  BoldItalicFont=OLPGujaratiSans-Bold.ttf,BoldItalicFeatures={FakeSlant=.15}]{OLPGujaratiSans-Regular.ttf}
+\babelfont[gujarati]{sf}[Path=\olpath/locale/\ollangid/fonts/,Script=Gujarati,
+  BoldFont=OLPGujaratiSans-Bold.ttf,
+  ItalicFont=OLPGujaratiSans-Regular.ttf,ItalicFeatures={FakeSlant=.15},
+  BoldItalicFont=OLPGujaratiSans-Bold.ttf,BoldItalicFeatures={FakeSlant=.15}]{OLPGujaratiSans-Regular.ttf}
+\babelfont[gujarati]{tt}[Path=\olpath/locale/\ollangid/fonts/,Script=Gujarati,
+  BoldFont=OLPGujaratiSans-Bold.ttf,
+  ItalicFont=OLPGujaratiSans-Regular.ttf,ItalicFeatures={FakeSlant=.15},
+  BoldItalicFont=OLPGujaratiSans-Bold.ttf,BoldItalicFeatures={FakeSlant=.15}]{OLPGujaratiSans-Regular.ttf}
+}
+% ö, ü, é વગેરે: તૈયાર અક્ષર તરીકે આપતાં ગુજરાતી લિપિની ગોઠવણીમાં ચિહ્ન અક્ષરની બાજુમાં ખસી જાય છે;
+% અક્ષર અને ચિહ્ન અલગ આપતાં યોગ્ય સ્થાને બેસે છે.
+\makeatletter
+\def\olp@accent#1{\@tfor\olp@letter:=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\do{%
+    \expandafter\let\csname\expandafter\string\csname TU\endcsname\string#1-\olp@letter\endcsname\relax}%
+  \expandafter\def\csname\expandafter\string\csname TU\endcsname\string#1-\string\i\endcsname{#1i}}
+\@tfor\olp@letters:=\`\'\^\~\"\=\.\u\v\H\r\c\d\k\do{\expandafter\olp@accent\olp@letters}
+\makeatother

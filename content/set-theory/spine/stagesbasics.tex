@@ -10,14 +10,14 @@
 વ્યાખ્યાથી કરીએ:\footnote{``potent'' માટે કોઈ પ્રમાણભૂત પરિભાષા નથી;
 \citet{ButtonLT1}એ આ નામ વાપર્યું છે.}
 \begin{defn}
-	ગણ $A$ \emph{ઉપગણ-સંવૃત} છે જો અને માત્ર જો
+	ગણ $A$ \emph{ઉપગણ-બંધ} છે જો અને માત્ર જો
 	$\forall x((\exists y \in A)x \subseteq y \lif x \in A)$.
 \end{defn}
 \begin{lem}\ollabel{Valphabasicprops}
 દરેક ક્રમવાચક સંખ્યા $\alpha$ માટે:
 \begin{enumerate}
 	\item\ollabel{Valphatrans} દરેક $V_\alpha$ પરંપરિત છે.
-	\item\ollabel{Valphapotent} દરેક $V_\alpha$ ઉપગણ-સંવૃત છે.
+	\item\ollabel{Valphapotent} દરેક $V_\alpha$ ઉપગણ-બંધ છે.
 	\item\ollabel{Valphacum} જો $\gamma \in \alpha$, તો $V_\gamma
 	\in V_\alpha$ (અને તેથી \olref{Valphatrans} મુજબ
 	$V_\gamma \subseteq V_\alpha$ પણ).
@@ -25,14 +25,14 @@
 \end{lem}
 
 \begin{proof}
-આ પરિણામો (એકસાથે) અનંતાતીત અનુમાનથી સાબિત કરીએ. અનુમાન માટે
+આ પરિણામો (એકસાથે) અનંતાતીત આગમનથી સાબિત કરીએ. આગમન માટે
 ધારો કે દરેક ક્રમવાચક સંખ્યા $\beta < \alpha$ માટે
 \olref{Valphatrans}--\olref{Valphacum} સાચાં છે.
 
 $\alpha = \emptyset$નો કિસ્સો સીધો છે.
 
 ધારો કે $\alpha = \ordsucc{\beta}$. \olref{Valphacum} માટે,
-જો $\gamma \in \alpha$ હોય, તો અનુમાનની ધારણા મુજબ
+જો $\gamma \in \alpha$ હોય, તો આગમન-પૂર્વધારણા મુજબ
 $V_\gamma \subseteq V_\beta$, તેથી
 $V_\gamma \in \Pow{V_\beta} = V_\alpha$. \olref{Valphapotent}
 માટે ધારો કે $A \subseteq B \in V_\alpha$, એટલે કે $A
@@ -40,18 +40,17 @@ $V_\gamma \in \Pow{V_\beta} = V_\alpha$. \olref{Valphapotent}
 તેથી $A \in
 V_\alpha$. \olref{Valphatrans} માટે ધ્યાન આપો કે $x \in A \in
 V_\alpha$ હોય તો $A \subseteq V_\beta$, એટલે $x \in V_\beta$.
-અનુમાનની ધારણા મુજબ $V_\beta$ પરંપરિત હોવાથી $x
+આગમન-પૂર્વધારણા મુજબ $V_\beta$ પરંપરિત હોવાથી $x
 \subseteq V_\beta$, અને તેથી $x
 \in V_\alpha$.
 
 ધારો કે $\alpha$ સીમા ક્રમવાચક સંખ્યા છે. \olref{Valphacum}
 માટે જો $\gamma \in \alpha$ હોય, તો
-$\gamma \in \ordsucc{\gamma} \in \alpha$; તેથી અનુમાનની ધારણા
-મુજબ $V_\gamma \in V_{\ordsucc{\gamma}}$, અને તેથી
+$\gamma \in \ordsucc{\gamma} \in \alpha$; તેથી ધારણા મુજબ $V_\gamma \in V_{\ordsucc{\gamma}}$, અને તેથી
 $V_\gamma \in \bigcup_{\beta \in \alpha} V_\beta = V_\alpha$.
 \olref{Valphatrans} અને \olref{Valphapotent} માટે માત્ર
-એટલું ધ્યાનમાં લો કે પરંપરિત ગણોનો યોગ પરંપરિત છે અને
-ઉપગણ-સંવૃત ગણોનો યોગ ઉપગણ-સંવૃત છે.
+એટલું ધ્યાનમાં લો કે પરંપરિત ગણોનો યોગગણ પરંપરિત છે અને
+ઉપગણ-બંધ ગણોનો યોગગણ ઉપગણ-બંધ છે.
 \end{proof}
 
 \begin{lem}\ollabel{Valphanotref}
@@ -59,14 +58,14 @@ $V_\gamma \in \bigcup_{\beta \in \alpha} V_\beta = V_\alpha$.
 \end{lem}
 
 \begin{proof}
-અનંતાતીત અનુમાનથી સાબિત કરીએ. સ્પષ્ટ છે કે
+અનંતાતીત આગમનથી સાબિત કરીએ. સ્પષ્ટ છે કે
 $V_\emptyset \notin V_\emptyset$.
 
 જો $V_{\ordsucc{\alpha}} \in V_{\ordsucc{\alpha}} = \Pow{V_\alpha}$,
 તો $V_{\ordsucc{\alpha}} \subseteq V_\alpha$; અને
 \olref{Valphabasicprops} મુજબ $V_\alpha
 \in V_{\ordsucc{\alpha}}$ હોવાથી
-$V_\alpha \in V_\alpha$. આમ તેનું પ્રતિવિધાન મળે છે: જો
+$V_\alpha \in V_\alpha$. ઊલટું: જો
 $V_\alpha \notin V_\alpha$ હોય, તો
 $V_{\ordsucc{\alpha}} \notin V_{\ordsucc{\alpha}}$.
 
@@ -76,7 +75,7 @@ $V_\alpha \in V_\alpha = \bigcup_{\beta \in
 \alpha$ માટે $V_\alpha \in V_\beta$; પણ ત્યારે
 $V_\beta \in V_\alpha$ પણ છે, જેથી
 \olref{Valphabasicprops}નો બે વાર ઉપયોગ કરતાં $V_\beta \in
-V_\beta$ મળે છે. આમ પ્રતિવિધાન પ્રમાણે, જો બધા $\beta \in \alpha$
+V_\beta$ મળે છે. ઊલટું, જો બધા $\beta \in \alpha$
 માટે $V_\beta
 \notin V_\beta$ હોય, તો $V_\alpha \notin
 V_\alpha$.

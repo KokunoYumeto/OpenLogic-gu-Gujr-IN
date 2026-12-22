@@ -8,10 +8,10 @@
 
 \olfileid[gu]{int}{sc}{tru}
 
-\olsection{સત્યતા સહાયક પ્રમેય}
+\olsection{સત્યતા લેમા}
 
-નીચેનું સહાયક પ્રમેય કૅનોનિકલ નિદર્શમાં સત્ય હોવાને
-કયા !!{formula}s અભાજ્ય ગણ~$\Delta(\sigma)$ના !!{element}s
+નીચેનું લેમા કૅનોનિકલ નિદર્શમાં સંતોષને
+કયા !!{formula}s અભાજ્ય ગણ~$\Delta$ના !!{element}s
 છે તેની સાથે જોડે છે.
 
 \begin{lem}\ollabel{lem:truth}
@@ -29,15 +29,13 @@
       \item \indcase{!A}{p}{$\mSat{{}}{}$ની વ્યાખ્યા મુજબ
         $\mSat{M(\Delta)}{\indfrm}[\sigma]$ ત્યારે અને માત્ર
         ત્યારે જ જ્યારે $\sigma \in V(p)$, એટલે
-        $p\in\Delta(\sigma)$. અભાજ્ય ગણની નિષ્પત્તિ-બંધતા
-        અને ધારણા-નિયમથી આ $\Delta(\sigma)\Proves p$ને
-        સમકક્ષ છે.}
+        $\Delta(\sigma) \Proves \indfrm$.}
       \item \indcase!{!A}{\lnot !B}{}
       \item \indcase{!A}{!B \land
         !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ ત્યારે અને
         માત્ર ત્યારે જ જ્યારે
         $\mSat{M(\Delta)}{!B}[\sigma]$ અને
-        $\mSat{M(\Delta)}{!C}[\sigma]$. આગમનની ધારણાથી
+        $\mSat{M(\Delta)}{!C}[\sigma]$. આગમન-પૂર્વધારણાથી
         $\mSat{M(\Delta)}{!B}[\sigma]$ ત્યારે અને માત્ર
         ત્યારે જ જ્યારે $\Delta(\sigma) \Proves
         !B$; $!C$ માટે પણ એ જ રીતે. હવે
@@ -49,7 +47,7 @@
         !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ ત્યારે અને
         માત્ર ત્યારે જ જ્યારે
         $\mSat{M(\Delta)}{!B}[\sigma]$ અથવા
-        $\mSat{M(\Delta)}{!C}[\sigma]$. આગમનની ધારણાથી
+        $\mSat{M(\Delta)}{!C}[\sigma]$. આગમન-પૂર્વધારણાથી
         આ ત્યારે અને માત્ર ત્યારે જ જ્યારે
         $\Delta(\sigma) \Proves !B$ અથવા
         $\Delta(\sigma) \Proves !C$. હવે આ શરત
@@ -65,8 +63,7 @@
         $\tuple{!B_n, !C_n}$ હોવાથી
         $\Delta(\sigma.n) = (\Delta(\sigma) \cup
         \{!B\})^*$, અને $\Delta(\sigma.n) \Proves !B$
-        પરંતુ $\Delta(\sigma.n) \Proves/ !C$. આગમનની
-        ધારણાથી $\mSat{M(\Delta)}{!B}[\sigma.n]$
+        પરંતુ $\Delta(\sigma.n) \Proves/ !C$. આગમન-પૂર્વધારણાથી $\mSat{M(\Delta)}{!B}[\sigma.n]$
         અને $\mSat/{M(\Delta)}{!C}[\sigma.n]$.
         $R\sigma(\sigma.n)$ હોવાથી આનો અર્થ
         $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ થાય છે.
@@ -78,7 +75,7 @@
         $\Delta(\sigma') \Proves !C$. બીજા શબ્દોમાં,
         $R\sigma\sigma'$ ધરાવતા દરેક $\sigma'$ માટે
         $\Delta(\sigma') \Proves/ !B$ અથવા
-        $\Delta(\sigma') \Proves !C$. આગમનની ધારણાથી
+        $\Delta(\sigma') \Proves !C$. આગમન-પૂર્વધારણાથી
         $R\sigma\sigma'$ હોય ત્યારે
         $\mSat/{M(\Delta)}{!B}[\sigma']$ અથવા
         $\mSat{M(\Delta)}{!C}[\sigma']$;

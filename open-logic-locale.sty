@@ -1,23 +1,64 @@
-% ---------------------------------------------------------------------------
-% Names for cross-references.
-% The texts use \zcref and \zcpageref. These lines work with both versions of
-% sty/open-logic.sty. If it loads zref-clever, the names are declared below
-% and the \crefname lines in the files of this translation have no effect.
-% If it loads cleveref, \zcref is passed on to cleveref.
-\ifdefined\zcsetup
-\providecommand*\crefname[3]{}
-\providecommand*\Crefname[3]{}
-\providecommand*\crefformat[2]{}
-\providecommand*\Crefformat[2]{}
-\providecommand*\crefpairconjunction{}
-\providecommand*\crefmiddleconjunction{}
-\providecommand*\creflastconjunction{}
-\providecommand*\crefpairgroupconjunction{}
-\providecommand*\crefmiddlegroupconjunction{}
-\providecommand*\creflastgroupconjunction{}
-\providecommand*\crefrangeconjunction{}
+% ગુજરાતી અનુવાદનાં સ્થાયી લખાણો
+
+\setlocalecaption{gujarati}{photocredits}{ફોટોગ્રાફનો શ્રેય}
+\setlocalecaption{gujarati}{history}{ઐતિહાસિક નોંધો}
+\setlocalecaption{gujarati}{reading}{વધુ વાંચન}
+\setlocalecaption{gujarati}{appendix}{પરિશિષ્ટ}
+\setlocalecaption{gujarati}{appendices}{પરિશિષ્ટો}
+
+\setlocalecaption{gujarati}{theorem}{પ્રમેય}
+\setlocalecaption{gujarati}{example}{ઉદાહરણ}
+\setlocalecaption{gujarati}{definition}{વ્યાખ્યા}
+\setlocalecaption{gujarati}{lemma}{લેમા}
+\setlocalecaption{gujarati}{proposition}{વિધાન}
+\setlocalecaption{gujarati}{corollary}{ઉપસિદ્ધાંત}
+\setlocalecaption{gujarati}{problem}{સ્વાધ્યાય}
+\setlocalecaption{gujarati}{problems}{સ્વાધ્યાયો}
+\setlocalecaption{gujarati}{remark}{નોંધ}
+\setlocalecaption{gujarati}{axiom}{સ્વયંસિદ્ધિ}
+\setlocalecaption{gujarati}{note}{નોંધ}
+\setlocalecaption{gujarati}{case}{કિસ્સો}
+\setlocalecaption{gujarati}{convention}{સંકેત-પરંપરા}
+
+\setlocalecaption{gujarati}{OLP}{Open Logic Project}
+\setlocalecaption{gujarati}{OLT}{ધ ઓપન લોજિક ટેક્સ્ટ}
+\setlocalecaption{gujarati}{OLTlink}{https://github.com/OpenLogicProject/OpenLogic}
+\setlocalecaption{gujarati}{license}{ક્રિએટિવ કૉમન્સ એટ્રિબ્યુશન 4.0 આંતરરાષ્ટ્રીય પરવાનો}
+\setlocalecaption{gujarati}{instigator}{પ્રારંભકર્તા}
+\setlocalecaption{gujarati}{editorialboard}{સંપાદકમંડળ}
+\setlocalecaption{gujarati}{contributors}{યોગદાનકર્તાઓ}
+
+\setlocalecaption{gujarati}{preface}{પ્રસ્તાવના}
+\setlocalecaption{gujarati}{contents}{વિષયસૂચિ}
+\setlocalecaption{gujarati}{chapter}{પ્રકરણ}
+\setlocalecaption{gujarati}{part}{ભાગ}
+\setlocalecaption{gujarati}{figure}{આકૃતિ}
+\setlocalecaption{gujarati}{table}{કોષ્ટક}
+\setlocalecaption{gujarati}{listfigure}{આકૃતિઓની સૂચિ}
+\setlocalecaption{gujarati}{listtable}{કોષ્ટકોની સૂચિ}
+\setlocalecaption{gujarati}{proof}{સાબિતી}
+\setlocalecaption{gujarati}{abstract}{સારાંશ}
+\setlocalecaption{gujarati}{bib}{સંદર્ભગ્રંથો}
+\setlocalecaption{gujarati}{ref}{સંદર્ભગ્રંથો}
+\setlocalecaption{gujarati}{index}{અનુક્રમણિકા}
+\setlocalecaption{gujarati}{glossary}{પરિભાષાકોશ}
+\setlocalecaption{gujarati}{page}{પૃષ્ઠ}
+
+% babel sets the fixed texts of a language that it loads from its locale files
+% inside a language switch. The address of the source has to stay without it.
+\babelensure[exclude=\OLTlinkname]{gujarati}
+
+% Names for cross-references. The texts use \zcref and \zcpageref.
+% Examples, lemmas, propositions, corollaries and definitions share the theorem
+% counter, and exercises restart in every chapter. Without this line, lists of
+% references to several chapters come out in the wrong order.
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter}}
+% In an appendix, a section keeps the name of a section, and a paragraph that of a paragraph.
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section,paragraph=paragraph,subparagraph=paragraph}}}
 \zcDeclareLanguage[gender={m,f,n},variants={direct,oblique,vocative}]{gujarati}
 \zcsetup{cap=false,lang=gujarati}
+% A range in the text (\zcref[range]) stays a range when it has only two members (Pedro Lima's settings, 20 Dec 2026).
+\zcsetup{rangetopair=false}
 \zcLanguageSetup{gujarati}{
   namesep={\nobreakspace},
   pairsep={ અને },
@@ -151,10 +192,10 @@
   type=section,
     gender=m,
     variant=direct,
-    name-sg={પેટાવિભાગ},
-    name-pl={પેટાવિભાગો},
-    Name-sg={પેટાવિભાગ},
-    Name-pl={પેટાવિભાગો},
+    name-sg={વિભાગ},
+    name-pl={વિભાગો},
+    Name-sg={વિભાગ},
+    Name-pl={વિભાગો},
   type=table,
     gender=n,
     variant=direct,
@@ -170,8 +211,7 @@
     Name-sg={પ્રમેય},
     Name-pl={પ્રમેયો},
 }
-
-% Keep the language-specific reference names for these types.
+% keep the names declared here for the types that the style files set up without a name
 \AddToHook{begindocument/end}[olp-locale-reference-names]{%
  \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
  \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
@@ -179,84 +219,40 @@
  \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
  \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
 }
-\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter},rangetopair=false}
-\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section,paragraph=section,subparagraph=section}}}
-\else
-\makeatletter
-\DeclareRobustCommand*\zcref[2][]{%
-  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
-  \ifx\olzcreftype\olzcrefS \Cref{#2}%
-  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
-  \else \cref{#2}\fi\fi}
-\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
-\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
-\makeatother
-\AddToHook{begindocument/end}[olp-locale-reference-appendix]{%
-  \crefname{appendix}{પરિશિષ્ટ}{પરિશિષ્ટો}\Crefname{appendix}{પરિશિષ્ટ}{પરિશિષ્ટો}%
-  \crefname{subappendix}{પરિશિષ્ટ}{પરિશિષ્ટો}\Crefname{subappendix}{પરિશિષ્ટ}{પરિશિષ્ટો}%
-}
-\fi
-% ---------------------------------------------------------------------------
 
-% Active locale adapter for upstream drivers. Original edition definitions retain CC BY 4.0.
-\setlocalecaption{gujarati}{preface}{પ્રસ્તાવના}
-\setlocalecaption{gujarati}{contents}{વિષયસૂચિ}
-\setlocalecaption{gujarati}{chapter}{પ્રકરણ}
-\setlocalecaption{gujarati}{part}{ભાગ}
-\setlocalecaption{gujarati}{appendix}{પરિશિષ્ટ}
-\setlocalecaption{gujarati}{appendices}{પરિશિષ્ટો}
-\setlocalecaption{gujarati}{figure}{આકૃતિ}
-\setlocalecaption{gujarati}{table}{કોષ્ટક}
-\setlocalecaption{gujarati}{proof}{સાબિતી}
-\setlocalecaption{gujarati}{bib}{સંદર્ભગ્રંથો}
-\setlocalecaption{gujarati}{ref}{સંદર્ભગ્રંથો}
-\setlocalecaption{gujarati}{index}{અનુક્રમણિકા}
-\setlocalecaption{gujarati}{listfigure}{આકૃતિઓની સૂચિ}
-\setlocalecaption{gujarati}{listtable}{કોષ્ટકોની સૂચિ}
-\setlocalecaption{gujarati}{glossary}{પરિભાષાકોશ}
-\setlocalecaption{gujarati}{photocredits}{ફોટોગ્રાફનો શ્રેય}
-\setlocalecaption{gujarati}{history}{ઐતિહાસિક નોંધો}
-\setlocalecaption{gujarati}{reading}{વધુ વાંચન}
-\setlocalecaption{gujarati}{instigator}{પ્રારંભકર્તા}
-\setlocalecaption{gujarati}{editorialboard}{સંપાદકમંડળ}
-\setlocalecaption{gujarati}{contributors}{યોગદાનકર્તાઓ}
-\setlocalecaption{gujarati}{OLP}{Open Logic Project}
-\setlocalecaption{gujarati}{OLT}{ધ ઓપન લોજિક ટેક્સ્ટ}
-\setlocalecaption{gujarati}{OLTlink}{https://github.com/OpenLogicProject/OpenLogic}
-\setlocalecaption{gujarati}{license}{CC BY 4.0}
+% પરવાના, મુખપૃષ્ઠ અને પુસ્તકનાં આરંભનાં પાનાંનાં લખાણો
+\renewcommand*{\ollicensetext}[3]
+  {#2ની કૃતિ \textit{#1} નીચેના પરવાના હેઠળ પ્રકાશિત છે: #3.}
+\renewcommand*{\olshortlicensetext}[1]
+  {\textit{\href{\OLTlinkname}{\jobname}}
+  \ifgitinfo\ 
+  રચના: #1 /
+  \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
+\renewcommand*{\oluselicensetext}
+  {આ પુસ્તક \href{http://openlogicproject.org/}{\OLPname}ના
+  \textit{\href{\OLTlinkname}{\OLTname}} પર આધારિત છે, જે આ પરવાના હેઠળ
+  વપરાયો છે: \href{http://creativecommons.org/licenses/by/4.0/}{\licensename}.}
+\renewcommand*{\olshortuselicensetext}[2]
+  {\textit{#1}, રચના: #2,
+  \href{http://openlogicproject.org/}{OLP} પર આધારિત /
+  \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
 
-% Keep the repository URL directly expandable in footer hyperlinks.
-\usetikzlibrary{babel}
-\AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-\expandafter\addto\csname extrasgujarati\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-
-\ifdefined\zcsetup
-% Do not hyphenate across a colour change at a Gujarati theorem heading.
-\newcommand*{\OLGujaratiHeading}{\lefthyphenmin=63\relax\righthyphenmin=63\relax\hyphenpenalty=10000\relax}
-\AtBeginEnvironment{defn}{\OLGujaratiHeading}
-\AtBeginEnvironment{prop}{\OLGujaratiHeading}
-\AtBeginEnvironment{thm}{\OLGujaratiHeading}
-\AtBeginEnvironment{cor}{\OLGujaratiHeading}
-\AtBeginEnvironment{lem}{\OLGujaratiHeading}
-\AtBeginEnvironment{conv}{\OLGujaratiHeading}
-\AtBeginEnvironment{axiom}{\OLGujaratiHeading}
-
-\fi
-
-\renewcommand*{\ollicensetext}[3]{#2ની કૃતિ #1નો પરવાનો #3 છે.}
-\renewcommand*{\olshortlicensetext}[1]{#1ની કૃતિ \textit{\href{\OLTlinkname}{\jobname}}\ifgitinfo{} / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
-\renewcommand*{\oluselicensetext}{%
-  આ પુસ્તક \href{https://openlogicproject.org/}{\OLPname}ના
-  \textit{\href{\OLTlinkname}{\OLTname}} પર આધારિત છે. મૂળ પાઠ
-  \href{https://creativecommons.org/licenses/by/4.0/}{\licensename}
-  હેઠળ વપરાયો છે.}
-\renewcommand*{\olshortuselicensetext}[2]{#2ની કૃતિ \textit{#1} \href{https://openlogicproject.org/}{OLP} પર આધારિત છે / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
-\renewcommand*{\olremixedby}{પુનઃસંકલન \OLPauthor}
-\renewcommand*{\olacknowledgements}{%
-  Open Logic Project કૅલ્ગરી યુનિવર્સિટીની
-  \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute of Teaching and Learning}
-  અને આલ્બર્ટા સરકારના રોકાણથી શક્ય બનેલા Alberta Open Educational Resources
-  (ABOER) Initiativeના ઉદાર સહયોગ બદલ આભાર માને છે.}
-\renewcommand*{\olillustrations}{મુખપૃષ્ઠનાં ચિત્રો \href{http://mattleadbeater.com}{Matthew Leadbeater}નાં છે. તે \href{https://creativecommons.org/licenses/by-nc/4.0/}{ક્રિએટિવ કૉમન્સ એટ્રિબ્યુશન-નોનકમર્શિયલ ૪.૦ આંતરરાષ્ટ્રીય પરવાના} હેઠળ વપરાયાં છે.}
-\renewcommand*{\olcolophon}{અક્ષરાંકન \LaTeX{} વડે Open Logic Gujarati Sans અને TeX Gyreમાં કર્યું છે.}
-\renewcommand*{\olbookrevision}{\emph{\OLPbooktitle}ની આ આવૃત્તિ Open Logic Projectની \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9} આવૃત્તિ પરથી તૈયાર કરી છે. પુસ્તક \url{\OLPsourcelink} પરથી મફત ઉતારી શકાય છે.}
+\renewcommand*{\olremixedby}
+  {પુનઃસંકલન: \OLPauthor}
+\renewcommand*{\olacknowledgements}
+  {Open Logic Project કૅલ્ગરી યુનિવર્સિટીની
+  \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute of Teaching
+  and Learning} અને આલ્બર્ટા સરકારના રોકાણથી શક્ય બનેલા Alberta Open
+  Educational Resources (ABOER) Initiativeના ઉદાર સહયોગ બદલ આભાર માને છે.}
+\renewcommand*{\olillustrations}
+  {મુખપૃષ્ઠનાં ચિત્રો \href{http://mattleadbeater.com}{Matthew
+  Leadbeater}નાં છે. તે
+  \href{https://creativecommons.org/licenses/by-nc/4.0/}{ક્રિએટિવ કૉમન્સ
+  એટ્રિબ્યુશન-નોનકમર્શિયલ 4.0 આંતરરાષ્ટ્રીય પરવાના} હેઠળ વપરાયાં છે.}
+\renewcommand*{\olcolophon}
+  {અક્ષરાંકન \LaTeX{} વડે Open Logic Gujarati Sans અને TeX Gyreમાં કર્યું
+  છે.}
+\renewcommand*{\olbookrevision}
+  {\emph{\OLPbooktitle}નું આ સંસ્કરણ ગુજરાતી અનુવાદની આવૃત્તિ
+  \gitAbbrevHash{} (\gitAuthorDate) પરથી તૈયાર થયું છે. મફત ડાઉનલોડ:\\[.5ex]
+  \url{\OLPsourcelink}}

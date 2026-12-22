@@ -8,11 +8,11 @@
 
 \olfileid[gu]{nml}{prf}{prk}
 
-\olsection{\Log{K}માં પ્રમાણો}
+\olsection{\Log{K}માં સાબિતીઓ}
 
-સૌથી નાના મોડલ તંત્રમાં પ્રમાણોનો અભ્યાસ કરવા માટે આપણે બતાવીએ છીએ કે
-\olref[syn][sch]{tab:valid-invalidSchemas}ની ડાબી બાજુનાં પ્રામાણ્ય
-!!{formula}s માટે \Log{K}-પ્રમાણો આપી શકાય છે.
+સૌથી નાના મોડલ તંત્રમાં સાબિતીઓનો અભ્યાસ કરવા માટે આપણે બતાવીએ છીએ કે
+\olref[syn][sch]{tab:valid-invalidSchemas}ની ડાબી બાજુનાં માન્ય
+!!{formula}s માટે \Log{K}-સાબિતીઓ આપી શકાય છે.
 
 \begin{prop}
   $\Log{K} \Proves \Box!A \lif \Box (!B\lif !A)$
@@ -35,12 +35,12 @@
 \begin{proof}
 \begin{derivation}
   1. & $(!A \land !B) \lif !A$ & \Taut \\
-  2. & $\Box((!A \land !B) \lif !A)$ & \Nec, 1 \\
+  2. & $\Box((!A \land !B) \lif !A)$ & \Nec \\
   3. & $\Box((!A \land !B) \lif !A) \lif (\Box(!A \land !B) \lif \Box!A)$
   & \Ax{K} \\
   4. & $\Box(!A \land !B) \lif \Box!A$ & \MP, 2, 3 \\
   5. & $(!A \land !B) \lif !B$ & \Taut \\
-  6. & $\Box((!A \land !B) \lif !B)$ & \Nec, 5 \\
+  6. & $\Box((!A \land !B) \lif !B)$ & \Nec \\
   7. & $\Box((!A \land !B) \lif !B) \lif (\Box(!A \land !B) \lif \Box!B)$
   & \Ax{K} \\
   8. & $\Box(!A \land !B) \lif \Box!B$ & \MP, 6, 7 \\

@@ -10,11 +10,11 @@
 
 \olsection{\Log{K} માટેના નિયમો}
 
-સામાન્ય વિધાનસંબંધી સંયોજકો માટેના નિયમો સામાન્ય સિક્વન્ટ
+સામાન્ય વિધાનાત્મક સંયોજકો માટેના નિયમો સામાન્ય સિક્વન્ટ
 કલન~$\Log{LK}$ના નિયમો જેવા જ છે. સ્વયંસિદ્ધિઓ પણ એ જ છે:
 $!A \Sequent !A$ સ્વરૂપનું કોઈપણ સિક્વન્ટ સ્વયંસિદ્ધિ ગણાય છે.
 
-મોડલ સંક્રિયક\iftag{prvBox}{\iftag{prvDiamond}{ો~$\Box$
+મોડલ કારક\iftag{prvBox}{\iftag{prvDiamond}{ો~$\Box$
 અને}{~$\Box$}}{}\iftag{prvDiamond}{~$\Diamond$}{} માટે નીચેના
 વધારાના \iftag{notprvBox,notprvDiamond}{નિયમ}{નિયમો} છે:
 \[
@@ -47,10 +47,9 @@ $!A \Sequent !A$ સ્વરૂપનું કોઈપણ સિક્વન�
 }{}}{}\iftag{prvDiamond}{$\Diamond\Delta$ એટલે~$\Delta$ના દરેક
 !!{formula} પહેલાં $\Diamond$ મૂકવાથી~$\Delta$માંથી મળતી
 !!{formula}sની
-શ્રેણી}{}. \iftag{notprvDiamond}{$\Box$ નિયમના પૂર્વપક્ષની
-જમણી બાજુએ માત્ર દર્શાવેલું !!{formula}~$!A$ હોવું જોઈએ. }{}%
-\iftag{notprvBox}{$\Diamond$ નિયમના પૂર્વપક્ષની ડાબી
-બાજુએ માત્ર દર્શાવેલું !!{formula}~$!A$ હોવું જોઈએ. }{}%
+શ્રેણી}{}. \iftag{notprvDiamond}{$\Box$ નિયમના આધારવિધાનની
+જમણી બાજુએ વધુમાં વધુ એક !!{formula}~$!A$ હોવું જોઈએ. }{}%
+\iftag{notprvBox}{$\Diamond$ નિયમના આધારવિધાનની ડાબી બાજુએ વધુમાં વધુ એક !!{formula}~$!A$ હોવું જોઈએ. }{}%
 \iftag{prvBox}{$\Gamma$\iftag{prvDiamond}{~અને~}{}}{}\iftag{prvDiamond}{$\Delta$}{}
 ખાલી હોઈ શકે; ત્યારે નિષ્કર્ષ સિક્વન્ટનો અનુરૂપ ભાગ
 \iftag{prvBox}{$\Box\Gamma$\iftag{prvDiamond}{~અને~}{}}{}\iftag{prvDiamond}{$\Diamond\Delta$}{}
@@ -91,7 +90,7 @@ $!A \Sequent !A$ સ્વરૂપનું કોઈપણ સિક્વન�
 $\Diamond!A \lif \lnot\Diamond\lnot !A$ બંને}{}}{$\Diamond!A \lif
 \lnot\Diamond\lnot !A$}~$\Log{K}$માં માન્ય નથી.
 
-જો પૂર્વપક્ષમાં~$!A$ ઉપરાંત બાજુનાં સૂત્રો રાખીએ અને
+જો આધારવિધાનમાં~$!A$ ઉપરાંત બાજુનાં સૂત્રો રાખીએ અને
 \iftag{prvBox}{$\Box$ નિયમને જમણી બાજુ માત્ર~$!A$ પર
 $\Box$ મૂકવા દઈએ\iftag{prvDiamond}{ અથવા }{}}{}\iftag{prvDiamond}{$\Diamond$
 નિયમને ડાબી બાજુ માત્ર~$!A$ પર $\Diamond$ મૂકવા દઈએ}{}

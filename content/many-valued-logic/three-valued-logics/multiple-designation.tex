@@ -8,7 +8,7 @@
 
 \olfileid[gu]{mvl}{thr}{mul}
 
-\olsection{માત્ર $\True$ જ નિર્દિષ્ટ નહિ}
+\olsection{માત્ર $\True$ જ નિર્દિષ્ટ નહીં}
 
 અત્યાર સુધી જોયેલા બધાં તર્કશાસ્ત્રોમાં નિર્દિષ્ટ સત્યમૂલ્યોનો ગણ
 $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સત્યમૂલ્ય~$\True$
@@ -24,7 +24,7 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
     પ્રમાણભૂત વિધાનાત્મક ભાષા~$\Lang L_0$.
   \item સત્યમૂલ્યોનો ગણ $V = \{\True, \Undef, \False\}$.
   \item $\True$ અને $\Undef$ નિર્દિષ્ટ છે; એટલે $V^+ = \{\True, \Undef\}$.
-  \item સત્યવિધેયો પ્રબળ ક્લીની તર્કશાસ્ત્ર જેવા જ છે.
+  \item સત્યતાફલનો પ્રબળ ક્લીની તર્કશાસ્ત્ર જેવા જ છે.
 \end{enumerate}
 \end{defn}
 
@@ -32,12 +32,12 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
 હાલ્ડેનનું \emph{નિરર્થકતાનું તર્કશાસ્ત્ર}~$\LogHal$ નીચેની શ્રેણિક વડે
 વ્યાખ્યાયિત થાય છે:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ અને $1$-સ્થાનીય
+  \item $\lnot$, $\land$, $\lor$, $\lif$ અને $1$-સ્થાની
     સંયોજક~$+$ ધરાવતી પ્રમાણભૂત
     વિધાનાત્મક ભાષા~$\Lang L_0$.
   \item સત્યમૂલ્યોનો ગણ $V = \{\True, \Undef, \False\}$.
   \item $\True$ અને $\Undef$ નિર્દિષ્ટ છે; એટલે $V^+ = \{\True, \Undef\}$.
-  \item સત્યવિધેયો દુર્બળ ક્લીની તર્કશાસ્ત્ર જેવા છે, અને ઉપરાંત
+  \item સત્યતાફલનો દુર્બળ ક્લીની તર્કશાસ્ત્ર જેવા છે, અને ઉપરાંત
   ``નિરર્થક છે'' કારક આ પ્રમાણે છે:
   \begin{center}
     \begin{tabular}{c|c}
@@ -67,7 +67,7 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
   !!a{valuation}~$\pAssign {v'}\colon \PVar \to \{\False, \True\}$
   હોય કે $\pValue {v'}(!A)[\LogCL] = \False$. આથી $\LogLP$ માટે
   પરિણામ મળે છે, કારણ કે $\LogKs$ અને $\LogLP$નાં લાક્ષણિક
-  સત્યવિધેયો સરખાં છે અને $\LogLP$નું એકમાત્ર અનિર્દિષ્ટ
+  સત્યતાફલનો સરખાં છે અને $\LogLP$નું એકમાત્ર અનિર્દિષ્ટ
   સત્યમૂલ્ય $\False$ છે (આ જ $\LogLP$ અને~$\LogKs$ વચ્ચેનો ભેદ છે).
   તેથી જો $\Entails/[\LogLP] !A$, તો કોઈ !!{valuation}~$\pAssign v$
   માટે $\pValue v(!A)[\LogLP] = \pValue
@@ -98,12 +98,12 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
     \begin{enumerate}
       \item ધારો કે $\pValue v(\lnot!B)[\LogKs] = \False$.
       $\tf{\lnot}[\LogKs]$ની વ્યાખ્યા મુજબ
-      $\pValue v(!B)[\LogKs] = \True$. આગમન પરિકલ્પનાના
+      $\pValue v(!B)[\LogKs] = \True$. આગમન-પૂર્વધારણાના
       કિસ્સા~(b)થી $\pValue {v'}(!B)[\LogCL] = \True$ મળે છે;
       તેથી $\pValue {v'}(\lnot !B)[\LogCL] = \False$.
       \item ધારો કે $\pValue v(\lnot!B)[\LogKs] = \True$.
       $\tf{\lnot}[\LogKs]$ની વ્યાખ્યા મુજબ
-      $\pValue v(!B)[\LogKs] = \False$. આગમન પરિકલ્પનાના
+      $\pValue v(!B)[\LogKs] = \False$. આગમન-પૂર્વધારણાના
       કિસ્સા~(a)થી $\pValue {v'}(!B)[\LogCL] = \False$ મળે છે;
       તેથી $\pValue {v'}(\lnot !B)[\LogCL] = \True$.
     \end{enumerate}
@@ -113,22 +113,22 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
       \item ધારો કે $\pValue v(!B \land !C)[\LogKs] = \False$.
       $\tf{\land}[\LogKs]$ની વ્યાખ્યા મુજબ
       $\pValue v(!B)[\LogKs] = \False$ અથવા
-      $\pValue v(!B)[\LogKs] = \False$. આગમન પરિકલ્પનાના
+      $\pValue v(!B)[\LogKs] = \False$. આગમન-પૂર્વધારણાના
       કિસ્સા~(a)થી $\pValue {v'}(!B)[\LogCL] = \False$
       અથવા $\pValue {v'}(!C)[\LogCL] = \False$ મળે છે; તેથી
       $\pValue {v'}(!B \land !C)[\LogCL] = \False$.
       \item ધારો કે $\pValue v(!B \land !C)[\LogKs] = \True$.
       $\tf{\land}[\LogKs]$ની વ્યાખ્યા મુજબ
       $\pValue v(!B)[\LogKs] = \True$ અને
-      $\pValue v(!B)[\LogKs] = \True$. આગમન પરિકલ્પનાના
+      $\pValue v(!B)[\LogKs] = \True$. આગમન-પૂર્વધારણાના
       કિસ્સા~(b)થી $\pValue {v'}(!B)[\LogCL] = \True$
       અને $\pValue {v'}(!C)[\LogCL] = \True$ મળે છે; તેથી
       $\pValue {v'}(!B \land !C)[\LogCL] = \True$.
     \end{enumerate}
   \end{enumerate}
 
-  બીજા બે કિસ્સા સમાન રીતે સાબિત થાય છે; તેમને અભ્યાસપ્રશ્ન તરીકે
-  રાખ્યા છે. વિકલ્પે, ઉપરનો પુરાવો માત્ર $\lnot$ અને~$\land$
+  બીજા બે કિસ્સા સમાન રીતે સાબિત થાય છે; તેમને સ્વાધ્યાય તરીકે
+  રાખ્યા છે. વિકલ્પે, ઉપરની સાબિતી માત્ર $\lnot$ અને~$\land$
   ધરાવતા બધાં !!{formula}s માટે પરિણામ સ્થાપિત કરે છે. હવે
   $\LogKs$ અને $\LogCL$ બંનેમાં કોઈ પણ $\pAssign v$ માટે
   $\pValue v(!B \lor
@@ -139,7 +139,7 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
 \end{proof}
 
 \begin{prob}
-  \olref[mvl][thr][mul]{prop:LP-taut-CL}નો પુરાવો પૂર્ણ કરો; એટલે
+  \olref[mvl][thr][mul]{prop:LP-taut-CL}ની સાબિતી પૂર્ણ કરો; એટલે
   $!A \ident (!B \lor !C)$ અને $!A \ident (!B \lif !C)$ના
   કિસ્સાઓમાં (a) અને~(b) સ્થાપિત કરો.
 \end{prob}
@@ -178,7 +178,7 @@ $\LogLuk[3]$માં $\Undef$ને નિર્દિષ્ટ ગણીએ �
     ધરાવતી પ્રમાણભૂત વિધાનાત્મક ભાષા~$\Lang L_0$.
     \item સત્યમૂલ્યોનો ગણ $V = \{\True, \Undef, \False\}$.
     \item $\True$ અને $\Undef$ નિર્દિષ્ટ છે; એટલે $V^+ = \{\True, \Undef\}$.
-    \item સત્યવિધેયો લુકાશેવિચ તર્કશાસ્ત્ર~$\LogLuk[3]$ જેવા જ છે.
+    \item સત્યતાફલનો લુકાશેવિચ તર્કશાસ્ત્ર~$\LogLuk[3]$ જેવા જ છે.
   \end{enumerate}
 \end{defn}
 
@@ -194,21 +194,21 @@ $\LogLuk[3]$માં $\Undef$ને નિર્દિષ્ટ ગણીએ �
 
 નિર્દિષ્ટ મૂલ્યો બદલવાથી જુદી સત્યતાસારણીઓ ક્યારેક સમાન
 તર્કશાસ્ત્ર, એટલે સમાન ફલિતતા-સંબંધ, આપી શકે છે. દાખલા તરીકે,
-ગોડેલ તર્કશાસ્ત્રમાં $\{\True\}$ને બદલે
+ગડેલ તર્કશાસ્ત્રમાં $\{\True\}$ને બદલે
 $V^+ = \{\True, \Undef\}$ લઈએ ત્યારે એવું થાય છે.
 
 \begin{prop}\ollabel{prop:gl-udes}
   $V = \{\False, \Undef,\True\}$, $V^+=\{\True,
-  \Undef\}$ અને $3$-મૂલ્ય ગોડેલ તર્કશાસ્ત્રનાં સત્યવિધેયો ધરાવતી
+  \Undef\}$ અને $3$-મૂલ્ય ગડેલ તર્કશાસ્ત્રનાં સત્યતાફલનો ધરાવતી
   શ્રેણિક શાસ્ત્રીય તર્કશાસ્ત્ર વ્યાખ્યાયિત કરે છે.
 \end{prop}
 
 \begin{proof}
-  અભ્યાસપ્રશ્ન.
+  સ્વાધ્યાય.
 \end{proof}
 
 \begin{prob}
-  ગોડેલ તર્કશાસ્ત્રની જેમ વ્યાખ્યાયિત પરંતુ
+  ગડેલ તર્કશાસ્ત્રની જેમ વ્યાખ્યાયિત પરંતુ
   $V^+=\{\True,\Undef\}$ ધરાવતા તર્કશાસ્ત્ર~$\Log L$ માટે,
   જો $\Gamma \Entails/[\Log L] !B$ તો
   $\Gamma \Entails/[\LogCL] !B$ છે તે બતાવી

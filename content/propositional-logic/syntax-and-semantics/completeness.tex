@@ -8,7 +8,7 @@
 
 \olfileid[gu]{pl}{prp}{com}
 
-\olsection{પ્રતિજ્ઞાપન તર્કશાસ્ત્રની પૂર્ણતા}
+\olsection{વિધાનાત્મક તર્કશાસ્ત્રની પૂર્ણતા}
 
 \begin{defn}
 \ollabel{def:MaxCon}
@@ -17,7 +17,7 @@
 $\Gamma \subseteq \Delta$ હોય ત્યારે $\Gamma = \Delta$ થાય.
 \end{defn}
 
-\begin{lem}[સત્ય સહાયક પ્રમેય]
+\begin{lem}[સત્યતા લેમા]
   \ollabel{lem:truth}
 $\Gamma$ મહત્તમ સુસંગત હોય, તો:
 \begin{enumerate}
@@ -44,8 +44,8 @@ $\Gamma$ મહત્તમ સુસંગત હોય, તો:
   જો $!A \notin \Gamma$ હોય, તો \olref{lem:truth-1}
   પ્રમાણે $\lnot !A \in \Gamma$ થાય.
   આમ $\Gamma \Proves !A$ અને $\Gamma \Proves \lnot !A$,
-  જે સુસંગતતા સાથે વિરોધાભાસ આપે છે.
-\item કસરત.
+  જે વિરોધાભાસ છે.
+\item સ્વાધ્યાય.
 \end{enumerate}
 \end{proof}
 
@@ -65,7 +65,7 @@ $\Gamma$ મહત્તમ સુસંગત હોય, તો:
 
 \begin{proof}
 ભાષાનાં બધાં !!{formula}ની સંપૂર્ણ સૂચિ $!A_0$, $!A_1$,
-\dots લો. !!{formula}ના ગણોનો વધતો ક્રમ
+\dots લો. !!{formula}ના ગણોની વધતી શ્રેણી
 $\Gamma_0$, $\Gamma_1$, \dots નીચે મુજબ પુનરાવર્તનથી વ્યાખ્યાયિત કરીએ:
 \begin{align*}
 \Gamma_0 & = \Gamma\\
@@ -112,19 +112,19 @@ $\Gamma \cup \{\lnot !A\}$ સુસંગત છે.
 \begin{prop}[સઘનતા પ્રમેય]
 \ollabel{prop:compactness}
 $\Gamma$ સંતોષ્ય છે જો અને ફક્ત જો $\Gamma$નો દરેક
-\emph{સાંત} ઉપગણ~$\Gamma_0$ સંતોષ્ય હોય.
+\emph{સાન્ત} ઉપગણ~$\Gamma_0$ સંતોષ્ય હોય.
 \end{prop}
 
 \begin{proof}
 $\Gamma$ અસંતોષ્ય છે જો અને ફક્ત જો તે અસુસંગત હોય;
-જો અને ફક્ત જો $\Gamma$નો કોઈ સાંત ઉપગણ~$\Gamma_0$
-અસુસંગત હોય; જો અને ફક્ત જો $\Gamma$નો કોઈ સાંત
+જો અને ફક્ત જો $\Gamma$નો કોઈ સાન્ત ઉપગણ~$\Gamma_0$
+અસુસંગત હોય; જો અને ફક્ત જો $\Gamma$નો કોઈ સાન્ત
 ઉપગણ~$\Gamma_0$ અસંતોષ્ય હોય.
 \end{proof}
 
 \begin{cor}
 $\Gamma \Entails !A$ જો અને ફક્ત જો $\Gamma$ના
-કોઈ સાંત ઉપગણ~$\Gamma_0$ માટે $\Gamma_0 \Entails !A$.
+કોઈ સાન્ત ઉપગણ~$\Gamma_0$ માટે $\Gamma_0 \Entails !A$.
 \end{cor}
 
 \end{document}

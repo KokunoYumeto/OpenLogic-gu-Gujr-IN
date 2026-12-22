@@ -21,15 +21,15 @@
 
 \begin{defn}[ચલ-નિયુક્તિ]
 !!a{structure}~$\Struct{M}$ માટેની \emph{ચલ-નિયુક્તિ}~$s$ એવું
-વિધેય છે જે દરેક
+ફલન છે જે દરેક
 \begin{enumerate}
 \item વસ્તુ-!!{variable}~$\Obj{v_i}$ને~$\Domain M$નો ઘટક આપે છે,
   એટલે $s(\Obj{v_i}) \in \Domain{M}$;
 \item $n$-સ્થાની સંબંધ-ચલ~$\Obj{V_i^n}$ને~$\Domain{M}$ પરનો
   $n$-સ્થાની સંબંધ આપે છે, એટલે
   $s(\Obj{V_i^n}) \subseteq \Domain{M}^n$;
-\item $n$-સ્થાની વિધેય-ચલ~$\Obj{u_i^n}$ને $\Domain{M}$માંથી
-  $\Domain{M}$માં જતું $n$-સ્થાની વિધેય આપે છે, એટલે
+\item $n$-સ્થાની ફલન-ચલ~$\Obj{u_i^n}$ને $\Domain{M}$માંથી
+  $\Domain{M}$માં જતું $n$-સ્થાની ફલન આપે છે, એટલે
   $s(\Obj{u_i^n})\colon \Domain{M}^n \to \Domain{M}$;
 \end{enumerate}
 \end{defn}
@@ -37,7 +37,7 @@
 \begin{explain}
 !!^a{structure} દરેક !!{constant} અને !!{function}ને !!a{value}
 આપે છે અને દ્વિતીય-ક્રમ ચલ-નિયુક્તિ દરેક વસ્તુ-ચલને વસ્તુ અને
-દરેક વિધેય-ચલને વિધેય આપે છે. બંને સાથે મળીને આપણને દરેક
+દરેક ફલન-ચલને ફલન આપે છે. બંને સાથે મળીને આપણને દરેક
 પદનું મૂલ્ય નક્કી કરવા દે છે.
 \end{explain}
 
@@ -79,7 +79,7 @@ $\varAssign{s'}{s}{x}$ લખીએ છીએ. (દ્વિતીય-ક્ર�
     M & \text{જો } y \ident X\\
     s(y) & \text{અન્યથા}.
   \end{cases}\]
-  જો~$u$ એ $n$-સ્થાની વિધેય-!!{variable} હોય અને $f\colon \Domain{M}^n
+  જો~$u$ એ $n$-સ્થાની ફલન-!!{variable} હોય અને $f\colon \Domain{M}^n
   \to \Domain{M}$ હોય, તો~$\Subst{s}{f}{u}$ નીચે મુજબ વ્યાખ્યાયિત
   !!{variable} નિયુક્તિ છે:
   \[\Subst{s}{f}{y} = \begin{cases}
@@ -132,7 +132,7 @@ $\varAssign{s'}{s}{x}$ લખીએ છીએ. (દ્વિતીય-ક્ર�
 જે~$P$ના અર્થઘટનમાં આવે છે તે~$R$ના અર્થઘટનમાં આવતું નથી અને
 ઊલટું પણ એમ જ છે. કોઈ !!a{structure}માં !!a{predicate}~$P$નું અર્થઘટન
   $\Assign{P}{M}$ વડે મળે છે. પરંતુ~$X$ અને~$Y$ જેવા દ્વિતીય-ક્રમ
-  !!{variable}sનું અર્થઘટન !!{structure} પોતે નહિ, પરંતુ
+  !!{variable}sનું અર્થઘટન !!{structure} પોતે નહીં, પરંતુ
   !!a{variable} નિયુક્તિ આપે છે. આ દ્વિતીય-ક્રમ !!{formula},
   !!a{sentence} નથી (તેમાં મુક્ત !!{variable}s~$X$ અને~$Y$ છે), તેથી
   તેનો સંતોષ !!a{structure}~$\Struct{M}$ અને તેની સાથેની
@@ -145,7 +145,7 @@ $s(Y)$ના !!{element}s ન હોય અને ઊલટું પણ એમ 
   દાખલા તરીકે,
   $\Domain{M} = \{1, 2, 3\}$ લો. અહીં કોઈ !!{predicate}s,
   !!{function}s કે !!{constant}s આવતાં નથી, એટલે
-  $\Struct{M}$નું વ્યાપકક્ષેત્ર જ સંબંધિત છે. હવે
+  $\Struct{M}$નો પ્રદેશ જ સંબંધિત છે. હવે
   $s_1(X) = \{1, 2\}$ અને $s_1(Y) = \{3\}$ માટે
   $\Sat{M}{\lforall[z][(\Atom{X}{z}
       \liff \lnot \Atom{Y}{z})]}[s_1]$ મળે છે.

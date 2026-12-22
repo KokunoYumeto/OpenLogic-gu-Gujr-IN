@@ -11,17 +11,17 @@
 \olsection{પુનરુક્તિના પ્રતિસ્થાપન દૃષ્ટાંતો}
 
 \begin{explain}
-મોડલ-મુક્ત સૂત્ર દરેક સત્યમૂલ્ય-નિમણૂક હેઠળ સત્ય હોય
+મોડલ-મુક્ત સૂત્ર દરેક સત્યમૂલ્ય-નિયુક્તિ હેઠળ સત્ય હોય
 તો તે પુનરુક્તિ છે. સ્પષ્ટ છે કે દરેક પુનરુક્તિ દરેક
-નિદર્શનના દરેક જગતમાં સત્ય છે. પરંતુ $\Box$
+નિદર્શના દરેક જગતમાં સત્ય છે. પરંતુ $\Box$
 અને~$\Diamond$ ધરાવતા !!{formula}s માટે પુનરુક્તિનો
 ખ્યાલ વ્યાખ્યાયિત નથી. તો શું, દાખલા તરીકે,
-$\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ્ધાંતનો
+$\Box p \lor \lnot \Box p$---વર્જિત મધ્યના સિદ્ધાંતનો
 એક દૃષ્ટાંત---માન્ય છે? \emph{પુનરુક્તિનો પ્રતિસ્થાપન દૃષ્ટાંત}
 એ ખ્યાલ ઉપયોગી છે: તે (બિનમોડલ) પુનરુક્તિનો
 પ્રતિસ્થાપન દૃષ્ટાંત હોય એવું !!a{formula}. દરેક
 આવો દૃષ્ટાંત માન્ય છે તે નવાઈની વાત નથી, છતાં
-તેનું પ્રમાણ જરૂરી છે.
+તેની સાબિતી જરૂરી છે.
 \end{explain}
 
 \begin{defn}
@@ -36,8 +36,8 @@ $\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ�
 \begin{lem}\ollabel{lem:valid-taut}
   માનો કે $!A$ એ મોડલ-મુક્ત !!{formula} છે જેનાં !!{propositional
   variable}s $p_1$, \dots, $p_n$ છે, અને $!D_1$, \dots,
-  $!D_n$ મોડલ !!{formula}s છે. તો કોઈપણ નિમણૂક $\pAssign{v}$,
-  કોઈપણ નિદર્શન $\mModel{M} = \tuple{W, R, V}$ અને એવા કોઈપણ
+  $!D_n$ મોડલ !!{formula}s છે. તો કોઈપણ નિયુક્તિ $\pAssign{v}$,
+  કોઈપણ નિદર્શ $\mModel{M} = \tuple{W, R, V}$ અને એવા કોઈપણ
   $w \in W$ માટે કે જ્યાં $\pAssign{v}(p_i) = \True$ ત્યારે અને માત્ર
   ત્યારે જ જ્યારે $\mSat{M}{!D_i}[w]$ હોય, નીચેનું સાચું છે:
   $\pSat{v}{!A}$ ત્યારે અને માત્ર ત્યારે જ જ્યારે
@@ -69,7 +69,7 @@ $\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ�
         &\qquad \text{$\pSat{v}{}$ની વ્યાખ્યા મુજબ};\\
         \Leftrightarrow {} & \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{આગમન-ધારણા મુજબ}\\
+        &\qquad \text{આગમન-પૂર્વધારણા મુજબ}\\
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -85,7 +85,7 @@ $\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ�
             \subst{!D_n}{p_n}}}[w] \text{ અને } \\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{આગમન-ધારણા મુજબ}\\
+        &\qquad \text{આગમન-પૂર્વધારણા મુજબ}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \land !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -100,7 +100,7 @@ $\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ�
             \subst{!D_n}{p_n}}}[w] \text{ અથવા }\\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{આગમન-ધારણા મુજબ}\\
+        &\qquad \text{આગમન-પૂર્વધારણા મુજબ}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \lor !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -116,7 +116,7 @@ $\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ�
             \subst{!D_n}{p_n}}}[w] \text{ અથવા }\\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{આગમન-ધારણા મુજબ}\\
+        &\qquad \text{આગમન-પૂર્વધારણા મુજબ}\\
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \lif !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -137,7 +137,7 @@ $\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ�
             \subst{!D_n}{p_n}}}[w] \text{ અને }\\
         & \qquad \mSat/{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad\text{આગમન-ધારણા મુજબ}\\
+        &\qquad\text{આગમન-પૂર્વધારણા મુજબ}\\
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{(!B \liff !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
@@ -151,11 +151,11 @@ $\Box p \lor \lnot \Box p$---મધ્યના નિષેધના સિદ�
 \end{prop}
 
 \begin{proof}
-  પ્રતિધનાત્મક રીતે, માનો કે કોઈ નિદર્શન $\mModel{M}$ અને
+  પ્રતિપક્ષી રીતે, માનો કે કોઈ નિદર્શ $\mModel{M}$ અને
   જગત~$w$ માટે એવું $!A$ છે કે
   $\mSat/{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
   \subst{!D_n}{p_n}}}[w]$.
-  એવી નિમણૂક $\pAssign{v}$ વ્યાખ્યાયિત કરો કે $\pAssign{v}(p_i) =
+  એવી નિયુક્તિ $\pAssign{v}$ વ્યાખ્યાયિત કરો કે $\pAssign{v}(p_i) =
   \True$ ત્યારે અને માત્ર ત્યારે જ જ્યારે $\mSat{M}{!D_i}[w]$
   હોય (અને $q \notin \{p_1, \dots, p_n \}$ માટે $\pAssign{v}$
   ગમે તે સત્યમૂલ્યો આપે). તો \olref{lem:valid-taut} મુજબ

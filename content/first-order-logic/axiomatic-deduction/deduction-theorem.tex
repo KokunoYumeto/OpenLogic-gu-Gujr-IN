@@ -37,12 +37,12 @@ $\Gamma \Proves !A$ તથા $!A \Proves !B$, તો $\Gamma \Proves !B$ એવ
   \begin{derivation}
     1. & $!A$ & પૂર્વ.\\
     2. & $!A \lif !B$ & પૂર્વ.\\
-    3. & $!B$ & 1, 2, \MP
+    3. & $!B$ & 1, 2, MP
   \end{derivation}
   \olref[ptn]{prop:transitivity} વડે $\Gamma \Proves !B$.
 \end{proof}
 
-આ સંદર્ભમાં આપણે વાપરીશું તે સૌથી મહત્વનું પરિણામ નિગમન પ્રમેય છે:
+આ સંદર્ભમાં આપણે વાપરીશું તે સૌથી મહત્ત્વનું પરિણામ નિગમન પ્રમેય છે:
 
 \begin{thm}[નિગમન પ્રમેય]
 \ollabel{thm:deduction-thm} $\Gamma \cup \{!A\} \Proves !B$ જો અને
@@ -57,30 +57,28 @@ $\Gamma \cup \{!A\} \Proves !A$. તેથી \olref{prop:mp} વડે
 $\Gamma \cup \{!A\} \Proves !B$.
 
 ``માત્ર જો'' દિશા માટે આપણે~$\Gamma \cup \{!A\}$માંથી $!B$ની
-!!{derivation}ની લંબાઈ પર ગણિતીય અનુમાન કરીએ છીએ.
+!!{derivation}ની લંબાઈ પર ગાણિતિક આગમન કરીએ છીએ.
 
-આધાર-કિસ્સામાં આપણે લંબાઈ~$1$ની દરેક !!{derivation} માટે દાવો સાબિત
+આગમનના આધાર માટે આપણે લંબાઈ~$1$ની દરેક !!{derivation} માટે દાવો સાબિત
 કરીએ છીએ. $\Gamma \cup \{!A\}$માંથી $!B$ની લંબાઈ~$1$ની
 !!^a{derivation} માત્ર~$!B$થી બને છે; અને તે યોગ્ય હોય તો $!B$ કાં તો
-$\Gamma \cup \{!A\}$માં છે અથવા સ્વયંસિદ્ધિ છે. જો $!B \in \Gamma$
+$\in \Gamma \cup \{!A\}$ છે અથવા સ્વયંસિદ્ધિ છે. જો $!B \in \Gamma$
 અથવા સ્વયંસિદ્ધિ હોય, તો $\Gamma \Proves !B$. વળી,
 \olref[prp]{ax:lif1} વડે $\Gamma \Proves !B \lif (!A \lif !B)$ થાય,
 અને \olref{prop:mp}થી $\Gamma \Proves !A \lif !B$ મળે. જો
 $!B \in \{!A\}$, તો $\Gamma \Proves !A \lif !B$, કારણ કે છેલ્લું
-!!{formula}~$!A \lif !B$ એ $!A \lif !A$ જ છે અને તેને આપણે
+!!{sentence}~$!A \lif !B$ એ $!A \lif !A$ જ છે અને તેને આપણે
 \olref[pro]{ex:identity}માં નિષ્પન્ન કર્યું છે.
 
-અનુમાનના પગલામાં ધારો કે~$\Gamma \cup \{!A\}$માંથી $!B$ની
+આગમનના પગલામાં ધારો કે~$\Gamma \cup \{!A\}$માંથી $!B$ની
 !!a{derivation}નું છેલ્લું પગલું~$!B$ મોડસ પોનેન્સ વડે પ્રમાણિત થાય છે.
-\iftag{FOL}{પરિમાણક-નિયમોના વધારાના કિસ્સાઓની સાબિતી
-\olref[ddq]{thm:deduction-thm-q}માં છે.}{}
-(જો તે મોડસ પોનેન્સ\iftag{FOL}{ અથવા \QR}{} વડે પ્રમાણિત ન થતું હોય, તો $!B \in \Gamma$,
-$!B \ident !A$, અથવા $!B$ સ્વયંસિદ્ધિ છે અને આધાર-કિસ્સાનું એ જ તર્ક
+(જો તે મોડસ પોનેન્સ વડે પ્રમાણિત ન થતું હોય, તો $!B \in \Gamma$,
+$!B \ident !A$, અથવા $!B$ સ્વયંસિદ્ધિ છે અને આગમનના આધારનું એ જ તર્ક
 લાગુ પડે છે.) ત્યારે કોઈ !!{formula}~$!C$ માટે !!{derivation}નાં અગાઉનાં
 પગલાં $!C \lif !B$ અને $!C$ છે; એટલે
 $\Gamma \cup \{!A\} \Proves !C \lif !B$ અને
 $\Gamma \cup \{!A\} \Proves !C$. તેમની !!{derivation}s ટૂંકી હોવાથી
-તેમને અનુમાનની પૂર્વધારણા લાગુ પડે છે. તેથી આપણી પાસે બંને છે:
+તેમને આગમન-પૂર્વધારણા લાગુ પડે છે. તેથી આપણી પાસે બંને છે:
 \begin{align*}
   & \Gamma \Proves !A \lif (!C \lif !B); \\
   & \Gamma \Proves !A \lif !C.
@@ -99,7 +97,7 @@ $\Gamma \cup \{!A\} \Proves !C$. તેમની !!{derivation}s ટૂંકી
 કરાઈ હતી.
 
 નીચેનાં !!{derivability} વિશેનાં કેટલાંક ઉપયોગી તથ્યો છે; તેમની
-સાબિતી પ્રશ્ન તરીકે રાખીએ છીએ.
+સાબિતી સ્વાધ્યાય તરીકે રાખીએ છીએ.
 
 \begin{prop}
   \ollabel{prop:derivfacts}

@@ -3,27 +3,27 @@
 \begin{document}
 	
 \olfileid[gu]{sth}{replacement}{finiteaxiomatizability}
-\olsection{પરિશિષ્ટ: સીમિત સ્વયંસિદ્ધીકરણ}
+\olsection{પરિશિષ્ટ: સાન્ત સ્વયંસિદ્ધીકરણ}
 પ્રતિસ્થાપનમાંથી કેટલાંક પરિણામો મેળવી આ પ્રકરણ પૂરું
 કરીએ. પહેલું પરિણામ \citet{Montague1961}નું છે; ધ્યાન
 આપો કે આ $\ZF$ની \emph{અંદર} અપાતી સાબિતી નહીં,
 પણ $\ZF$ \emph{વિશે}ની સાબિતી છે:
 \begin{thm}\ollabel{zfnotfinitely}
-	$\ZF$નું સીમિત સ્વયંસિદ્ધીકરણ શક્ય નથી. વધુ સામાન્ય રીતે:
-	જો $\Th{T}$ સીમિત હોય અને $\Th{T} \Proves \ZF$ હોય,
+	$\ZF$નું સાન્ત સ્વયંસિદ્ધીકરણ શક્ય નથી. વધુ સામાન્ય રીતે:
+	જો $\Th{T}$ સાન્ત હોય અને $\Th{T} \Proves \ZF$ હોય,
 	તો $\Th{T}$ અસુસંગત છે.
 	
 	(અહીં આપણે અપ્રગટ રીતે માત્ર એવાં પ્રથમ-ક્રમનાં
-	વિધાનો લઈએ છીએ જેમની એકમાત્ર અતાર્કિક મૂળભૂત
+	વાક્યો લઈએ છીએ જેમની એકમાત્ર અતાર્કિક મૂળભૂત
 	સંજ્ઞા $\in$ છે; અને $\Th{T} \Proves \ZF$નો
 	અર્થ દરેક $\phi \in \ZF$ માટે
 	$\Th{T} \Proves \phi$ એવો કરીએ છીએ.)
 \end{thm}
 \begin{proof}
-	$\Th{T} \Proves \ZF$ થાય એવો સીમિત $\Th{T}$
+	$\Th{T} \Proves \ZF$ થાય એવો સાન્ત $\Th{T}$
 	નક્કી કરો. તેથી $\Th{T}$ પ્રતિબિંબન, એટલે કે
 	\olref[sth][replacement][ref]{reflectionschema}, સાબિત
-	કરે છે. $\Th{T}$ સીમિત હોવાથી તેને એક જ સંયોજન
+	કરે છે. $\Th{T}$ સાન્ત હોવાથી તેને એક જ સંયોજન
 $\theta$ તરીકે ફરી લખી શકીએ. આ સૂત્ર વડે પ્રતિબિંબન કરતાં
 $\Th{T} \Proves \exists \beta(\theta \liff \theta^{V_\beta})$ મળે છે.
 સ્પષ્ટપણે $\Th{T} \Proves \theta$ હોવાથી,
@@ -33,15 +33,15 @@ $\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$ મળે છે.
 	\[
 		\theta^X \land X\text{ પરંપરિત છે} \land (\forall Y \in X)(Y\text{ પરંપરિત છે}\lif \lnot \theta^{Y})
 	\]
-	આશરે તેનો અર્થ એ છે કે $X$ એ $\theta$નો પરંપરિત
-	નિદર્શ છે અને આ બાબતમાં $\in$-લઘુતમ છે. હવે
+	આશરે તેનો અર્થ એ છે કે $X$ એ $\theta$નું પરંપરિત
+	નિદર્શ છે અને આ બાબતમાં $\in$-ન્યૂનતમ છે. હવે
 $\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$
 	યાદ રાખીને, $\ZF$માં અને તેથી $\Th{T}$માં
 	સ્તરાંકો વિશેનાં મૂળભૂત તથ્યો વડે મળે છે:
 	\begin{equation}
 		\Th{T} \Proves \exists M \psi(M). \tag{*}\label{Mpsi}
 	\end{equation}
-	$\psi(X)$ના પહેલા સંયોજકનો ઉપયોગ કરીએ તો,
+	$\psi(X)$ના પહેલા સંયોજ્યનો ઉપયોગ કરીએ તો,
 	જ્યારે પણ $\Th{T} \Proves \sigma$ હોય, ત્યારે
 	$\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$
 	થાય છે. તેથી \eqref{Mpsi} મુજબ:
@@ -55,21 +55,21 @@ $\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$
 		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\text{ પરંપરિત છે} \land \theta^N))
 	\end{align*}
 	આથી $\Th{T}$ અસુસંગત છે.\footnote{આ ``મૂળભૂત
-	દલીલ''માં પરંપરિત ગણો માટે નિરપેક્ષતાનાં અમુક
-	તથ્યો સાબિત કરવાનાં આવે છે.}
+	તર્ક''માં પરંપરિત ગણો માટે અમુક
+	``નિરપેક્ષતાનાં તથ્યો'' સાબિત કરવાનાં આવે છે.}
 \end{proof}
 
 આવું જ એક પરિણામ \citet[223]{Potter2004}એ નોંધ્યું છે:
 
 \begin{prop}\ollabel{finiteextensionofZ}
-	ધારો કે $\Th{T}$ એ $\Z$માં સીમિત સંખ્યાની નવી
+	ધારો કે $\Th{T}$ એ $\Z$માં સાન્ત સંખ્યાની નવી
 	સ્વયંસિદ્ધિઓ ઉમેરીને મળતો સિદ્ધાંત છે. જો
 	$\Th{T} \Proves \ZF$ હોય, તો $\Th{T}$ અસુસંગત
 	છે. (અહીં \olref{zfnotfinitely} જેવી જ અપ્રગટ
 	મર્યાદાઓ લાગુ પડે છે.)
 \end{prop}
 \begin{proof}
-પૃથક્કરણના (અનંત સંખ્યાના) કિસ્સાઓ \emph{સિવાય} $\Th{T}$ની
+પૃથક્કરણના (અનંત સંખ્યાના) દૃષ્ટાંતો \emph{સિવાય} $\Th{T}$ની
 બધી સ્વયંસિદ્ધિઓના સંયોજન માટે $\theta$ વાપરો.
 \olref{zfnotfinitely}ની જેમ $\theta$ પરથી $\psi$ની વ્યાખ્યા આપીને
 બતાવી શકીએ કે $\Th{T} \Proves \exists M \psi(M)$.
@@ -87,7 +87,7 @@ $\Th{T} \Proves \forall X(X\text{ પરંપરિત છે} \lif \sigma^X)$
 \end{proof}
 
 \begin{prob}
-	બતાવો કે દરેક પૃથક્કરણ-કિસ્સા $\sigma$ માટે
+	બતાવો કે દરેક પૃથક્કરણ-દૃષ્ટાંત $\sigma$ માટે
 $\Z \Proves \forall X(X\text{ પરંપરિત છે} \lif \sigma^X)$.
 	(આ પ્રરૂપ \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ}માં
 	વાપર્યું હતું.)

@@ -25,17 +25,17 @@ $\cardle{A}{B}$ અને $\cardle{B}{A}$ હોય, તો $\cardeq{A}{B}$; એ
 દરેક ગણ $B$ અને ફલન~$f$ માટે લો:
 \[
 \Closureofunder{f}{B} = \bigcap \Setabs{X}{B \subseteq X
-\text{ અને $X$ એ $f$-સંવૃત છે}}
+\text{ અને $X$ એ $f$-બંધ છે}}
 \]
 આ રીતે વ્યાખ્યાયિત $\Closureofunder{f}{B}$ એ $B$ને સમાવતો નાનામાં
-નાનો $f$-સંવૃત ગણ છે, એ અર્થમાં કે:
+નાનો $f$-બંધ ગણ છે, એ અર્થમાં કે:
 
 \begin{lem}\ollabel{Closureprops}
 	દરેક ફલન $f$ અને દરેક $B$ માટે:
 	\begin{enumerate}
 		\item\ollabel{Closurehaselem} $B \subseteq \Closureofunder{f}{B}$; અને
-		\item\ollabel{Closureclosed} $\Closureofunder{f}{B}$ એ $f$-સંવૃત છે; અને
-		\item\ollabel{Closuresmallest} જો $X$ એ $f$-સંવૃત હોય અને $B
+		\item\ollabel{Closureclosed} $\Closureofunder{f}{B}$ એ $f$-બંધ છે; અને
+		\item\ollabel{Closuresmallest} જો $X$ એ $f$-બંધ હોય અને $B
 		\subseteq X$, તો $\Closureofunder{f}{B} \subseteq X$.
 	\end{enumerate}
 \end{lem}
@@ -62,14 +62,14 @@ $g$ આ પ્રમાણે વ્યાખ્યાયિત કરો:
 			x & \text{અન્યથા}
 		\end{cases}
 \]
-$g$ એ $C \to B$નું !!a{bijection} છે તે આપણે બતાવીશું, એટલે
-$\cardeq{B}{C}$. ત્યાર પછી $\comp{f^{-1}}{g} \colon A \to B$ પણ
-!!a{bijection} છે, એટલે $\cardeq{A}{B}$.
+$g$ એ $C \to B$નું !!a{bijection} છે તે આપણે બતાવીશું (એટલે કે
+$\cardeq{B}{C}$). તેમાંથી ફલિત થશે કે $\comp{f^{-1}}{g} \colon A \to B$
+!!a{bijection} છે, અને સાબિતી પૂરી થશે ($\cardeq{A}{B}$).
 
 પહેલો દાવો એ છે કે જો $x \in F$ પણ $y\notin F$ હોય, તો
 $g(x) \neq g(y)$. વિરોધાભાસ મેળવવા ઊલટું ધારો; ત્યારે
 $y = g(y) = g(x) = f(x)$. \olref{Closureprops} મુજબ $F$ એ
-$f$-સંવૃત છે અને $x \in F$ હોવાથી $y = f(x) \in F$, જે વિરોધાભાસ છે.
+$f$-બંધ છે અને $x \in F$ હોવાથી $y = f(x) \in F$, જે વિરોધાભાસ છે.
 
 હવે ધારો કે $g(x) = g(y)$. તેથી ઉપરના દાવાથી $x \in F$ જો અને માત્ર
 જો $y \in F$. જો $x, y \in F$, તો $f(x) = g (x) = g(y) = f(y)$;
@@ -79,7 +79,7 @@ $x = g(x) = g(y) = y$. તેથી $g$ એ !!a{injection} છે.
 હવે માત્ર $\ran{g} = B$ બતાવવાનું બાકી છે. તેથી $x \in B \subseteq C$
 નિશ્ચિત કરો. જો $x \notin F$, તો $g(x) = x$. જો $x \in F$, તો કોઈ
 $y \in F$ માટે $x = f(y)$; કારણ કે નહિતર $F \setminus \{x\}$ એ
-$f$-સંવૃત હોત અને $C\setminus B$ને સમાવતો હોત, જે
+$f$-બંધ હોત અને $C\setminus B$ને સમાવતો હોત, જે
 \olref{Closureprops}થી અશક્ય છે. હવે $g(y) = f(y) = x$.
 \end{proof}
 

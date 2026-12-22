@@ -8,20 +8,20 @@
 
 \olfileid[gu]{nml}{tab}{cou}
       
-\olsection{\usetoken{P}{tableau}માંથી પ્રતિનિદર્શનો}
+\olsection{\usetoken{P}{tableau}માંથી પ્રતિનિદર્શો}
 
 \begin{explain}
-  પૂર્ણતા પ્રમેયનું પ્રમાણ $\Entails !A$ હોય તો $\Proves !A$
+  પૂર્ણતા પ્રમેયની સાબિતી $\Entails !A$ હોય તો $\Proves !A$
   એટલું જ નથી બતાવતું; $\Entails/ !A$ હોય ત્યારે~$!A$નું
-  પ્રતિનિદર્શન બનાવવાની રીત પણ આપે છે.
+  પ્રતિનિદર્શ બનાવવાની રીત પણ આપે છે.
   $\Log{K}$ના કિસ્સામાં આ રીત \emph{નિર્ણય-પ્રક્રિયા} છે.
   ધારો કે $\Entails/ !A$. ત્યારે
-  \olref[cpl]{prop:complete-tableau}નું પ્રમાણ પૂર્ણ
+  \olref[cpl]{prop:complete-tableau}ની સાબિતી પૂર્ણ
   !!{tableau} બનાવવાની રીત આપે છે. આ
-  રીત હંમેશા સમાપ્ત થાય છે. $\Log{K}$ના વિધાનસંબંધી નિયમો
+  રીત હંમેશાં સમાપ્ત થાય છે. $\Log{K}$ના વિધાનાત્મક નિયમો
   ઓછી જટિલતાવાળાં ઉપસર્ગવાળાં !!{formula}s જ ઉમેરે છે;
   એટલે દરેક ચિહ્નિત સૂત્ર $\sFmla{S}{!A}[\sigma]$ પર
-  શાખામાં કોઈ વિધાનસંબંધી નિયમ એક વાર લાગુ કરવો પૂરતો છે.
+  શાખામાં કોઈ વિધાનાત્મક નિયમ એક વાર લાગુ કરવો પૂરતો છે.
   નવા ઉપસર્ગો માત્ર
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     અને }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
@@ -34,15 +34,15 @@
 ઉપસર્ગો સાન્ત સંખ્યામાં જ બને છે. તેથી સાન્ત સંખ્યામાં તબક્કા પછી
 રચનાથી કાં તો બંધ શાખા મળે છે અથવા પૂર્ણ શાખા મળે છે.
 
-  ખુલ્લી પૂર્ણ શાખાવાળું ટેબ્લો બની જાય પછી
-  \olref[cpl]{thm:tableau-completeness}નું પ્રમાણ મૂળના
-  ઉપસર્ગવાળાં !!{formula}sના ગણને સંતોષતું સ્પષ્ટ નિદર્શન
+  ખુલ્લી પૂર્ણ શાખાવાળો ટેબ્લો બની જાય પછી
+  \olref[cpl]{thm:tableau-completeness}ની સાબિતી મૂળના
+  ઉપસર્ગવાળાં !!{formula}sના ગણને સંતોષતું સ્પષ્ટ નિદર્શ
 આપે છે.
   આમ $\Gamma \Entails !A$ હોય તો બંધ !!{tableau}
-  મળે છે અને $\Gamma \Proves !A$ થાય છે એટલું જ નહિ;
+  મળે છે અને $\Gamma \Proves !A$ થાય છે એટલું જ નહીં;
   બંધ !!{tableau}ને યોગ્ય રીતે શોધતાં જો ``પૂર્ણ''
   !!{tableau} મળે, તો $\Gamma \Entails/ !A$ છે તે જાણીએ
-  છીએ અને પ્રતિનિદર્શન પણ બનાવી શકીએ છીએ.
+  છીએ અને પ્રતિનિદર્શ પણ બનાવી શકીએ છીએ.
 \end{explain}
 
 \iftag{prvBox}{
@@ -73,7 +73,7 @@
       ]
     ]
   \end{oltableau}
-  આ !!{tableau} હજી પૂરું થયું નથી. આગળ ટીકચિહ્ન વિનાની
+  આ !!{tableau} હજી પૂરો થયો નથી. આગળ ટીકચિહ્ન વિનાની
   એકમાત્ર પંક્તિ જોઈએ: પંક્તિ~$2$ પરનું ઉપસર્ગવાળું
   !!{formula} $\sFmla{\True}{\Box(p \lor q)}[1]$.
   બંધ ટેબ્લોની રચનામાં $\TRule{\True}{\Box}$ નિયમ શાખા પર
@@ -157,9 +157,9 @@
   અને સત્યમૂલ્ય-નિયુક્તિ $V(p) = \{1.2\}$ (કારણ કે પંક્તિ~11 પર
   $\sFmla{\True}{p}[1.2]$ છે) તથા $V(q) = \{1.1\}$
   (કારણ કે પંક્તિ~10 પર $\sFmla{\True}{q}[1.1]$ છે)
-  ધરાવતું નિદર્શન વ્યાખ્યાયિત કરીએ છીએ. તે
+  ધરાવતું નિદર્શ વ્યાખ્યાયિત કરીએ છીએ. તે
   \olref{fig:counter-Box}માં દર્શાવ્યું છે; તે
-  $\Box(p \lor q) \lif (\Box p \lor \Box q)$નું પ્રતિનિદર્શન
+  $\Box(p \lor q) \lif (\Box p \lor \Box q)$નું પ્રતિનિદર્શ
   છે તે ચકાસી શકો છો.
   \begin{figure}
   \begin{center}
@@ -173,7 +173,7 @@
       \draw[->] (w1) to (w3);
     \end{tikzpicture}
   \end{center}
-  \caption{$\Box(p \lor q) \lif (\Box p \lor \Box q)$નું પ્રતિનિદર્શન.}
+  \caption{$\Box(p \lor q) \lif (\Box p \lor \Box q)$નું પ્રતિનિદર્શ.}
   \ollabel{fig:counter-Box}
 \end{figure}
 \end{ex}          
@@ -206,7 +206,7 @@
       ]
     ]
   \end{oltableau}
-  આ !!{tableau} હજી પૂરું થયું નથી. આગળ ટીકચિહ્ન વિનાની
+  આ !!{tableau} હજી પૂરો થયો નથી. આગળ ટીકચિહ્ન વિનાની
   એકમાત્ર પંક્તિ જોઈએ: પંક્તિ~$3$ પરનું ઉપસર્ગવાળું
   !!{formula} $\sFmla{\True}{\Diamond(p \land q)}[1]$.
   બંધ ટેબ્લોની રચનામાં $\TRule{\True}{\Diamond}$ નિયમ
@@ -290,10 +290,10 @@
   અને સત્યમૂલ્ય-નિયુક્તિ $V(p) = \{1.1\}$ (કારણ કે પંક્તિ~6 પર
   $\sFmla{\True}{p}[1.1]$ છે) તથા $V(q) = \{1.2\}$
   (કારણ કે પંક્તિ~7 પર $\sFmla{\True}{q}[1.1]$ છે)
-  ધરાવતું નિદર્શન વ્યાખ્યાયિત કરીએ છીએ.
+  ધરાવતું નિદર્શ વ્યાખ્યાયિત કરીએ છીએ.
   તે \olref{fig:counter-Diamond}માં દર્શાવ્યું છે;
   $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$નું
-  પ્રતિનિદર્શન છે તે ચકાસી શકો છો.
+  પ્રતિનિદર્શ છે તે ચકાસી શકો છો.
   \begin{figure}
   \begin{center}
     \begin{tikzpicture}[modal]
@@ -307,7 +307,7 @@
     \end{tikzpicture}
   \end{center}
   \caption{$(\Diamond p \land \Diamond q) \lif
-    \Diamond (p \land q)$નું પ્રતિનિદર્શન.}
+    \Diamond (p \land q)$નું પ્રતિનિદર્શ.}
   \ollabel{fig:counter-Diamond}
 \end{figure}
 \end{ex}          

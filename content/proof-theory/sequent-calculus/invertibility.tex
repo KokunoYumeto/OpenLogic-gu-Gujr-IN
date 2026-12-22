@@ -24,7 +24,7 @@
 જો $\Proves S$ હોય ત્યારે
 $i = 1$, \dots,~$n$ માટે $\Proves[h_i] S_i$ હોય.
 તે તંત્રમાં \emph{!!{height}-સંરક્ષક પ્રતિલોમક્ષમ}
-(અથવા \emph{ઊંચાઈ-સંરક્ષક-પ્રતિલોમક્ષમ}) છે,
+(અથવા \emph{!!{hp}-પ્રતિલોમક્ષમ}) છે,
 જો $\Proves_n S$ હોય ત્યારે $i = 1$, \dots,~$n$ માટે
 $\Proves[n] S_i$ હોય.
 \end{defn}
@@ -65,7 +65,7 @@ $\Proves[n] S_i$ હોય.
 \begin{proof}
 બતાવવાનું છે કે~\Log{G3c}ના કોઈ નિયમ~$R$ માટે,
 $R$ના નિષ્કર્ષ~$S$ની !!a{proof}~$\pi$ હોય,
-તો~$R$ના આધારો $S_i$ની !!{proof}s~$\pi_i$ પણ હોય,
+તો~$R$નાં આધારવિધાનો $S_i$ની !!{proof}s~$\pi_i$ પણ હોય,
 અને $\pheight{\pi_i} \le \pheight{\pi}$ હોય.
 \LeftR{\land} નિયમ વિચારીએ:
 $!A \land !B, \Gamma \Sequent \Delta$ સ્વરૂપના
@@ -75,14 +75,14 @@ $!A \land !B, \Gamma \Sequent \Delta$ સ્વરૂપના
 $\pheight{\pi'} \le \pheight{\pi}$ હોય.
 આ $n = \pheight{\pi}$ પર આગમનથી કરીએ.
 
-$n = 0$ હોય, તો $\pi$માં ફક્ત સ્વયંસિદ્ધ
+$n = 0$ હોય, તો $\pi$માં ફક્ત સ્વયંસિદ્ધિ
 $!A \land !B, \Gamma \Sequent \Delta$ છે.
-\Log{G3c}ના સ્વયંસિદ્ધોનું સ્વરૂપ
+\Log{G3c}ની સ્વયંસિદ્ધિઓનું સ્વરૂપ
 $!C, \Gamma \Sequent \Delta, !C$ છે, જ્યાં $!C$ આણ્વિક છે.
 એટલે $!C$ એ $!A \land !B$ ન હોઈ શકે.
-$!A \land !B, \Gamma \Sequent \Delta$ સ્વયંસિદ્ધ હોય,
+$!A \land !B, \Gamma \Sequent \Delta$ સ્વયંસિદ્ધિ હોય,
 તો કોઈ આણ્વિક $!C$ બંને $\Gamma$ અને~$\Delta$નું !!a{element} છે.
-ત્યારે $!A, !B, \Gamma \Sequent \Delta$ પણ સ્વયંસિદ્ધ છે,
+ત્યારે $!A, !B, \Gamma \Sequent \Delta$ પણ સ્વયંસિદ્ધિ છે,
 અને આપણી !!{proof}~$\pi'$ મળી ગઈ
 (તેની પણ !!{height}~$0$ છે).
 
@@ -106,7 +106,7 @@ $!A \land !B$ મુખ્ય ન હોય,
 તો બીજું કોઈ !!{formula} મુખ્ય છે અને $!A \land !B$
 છેલ્લાં અનુમાનના સંદર્ભમાં છે.
 ત્યારે છેલ્લા નિયમ~$R$ની તરત પહેલાંની ઉપ-!!{proof}s પર
-આગમન-ધારણા લાગુ પડે છે.
+આગમન-પૂર્વધારણા લાગુ પડે છે.
 તેમાંથી એક !!a{proof}~$\pi_1'$ અથવા બે
 !!{proof}s~$\pi_1'$ અને~$\pi_2'$ મળે છે,
 જેમની !!{height}~$\pi$ની તરત પહેલાંની ઉપ-!!{proof}sની
@@ -129,11 +129,11 @@ $R$ લગાવતાં સાબિતી~$\pi'$ મળે.
 અહીં ડાબેનું $!C \lif !D$ મુખ્ય છે
 અને ડાબો સંદર્ભ $!A \land !B, \Gamma'$ છે
 (એટલે $\Gamma = \Gamma', !C \lif !D$).
-આગમન-ધારણાથી અનુક્રમે
+આગમન-પૂર્વધારણાથી અનુક્રમે
 $!A \land !B, \Gamma' \Sequent \Delta, !C$
 અને $!A \land !B, \Gamma', !D \Sequent \Delta$ની
 !!{proof}s $\pi_1'$ અને $\pi_2'$ મળે છે.
-આ બે સિક્વન્ટોને ફરી \LeftR{\lif}ના આધાર તરીકે
+આ બે સિક્વન્ટોને ફરી \LeftR{\lif}નાં આધારવિધાનો તરીકે
 લઈને~$\pi'$ મળે:
 \[
 \AxiomC{}
@@ -153,7 +153,7 @@ $!A \land !B, \Gamma' \Sequent \Delta, !C$
 \intertext{વ્યાખ્યા મુજબ, અને}
 \pheight{\pi_1'} & \le \pheight{\pi_1}\\
 \pheight{\pi_2'} & \le \pheight{\pi_2}
-\intertext{આગમન-ધારણા મુજબ. એટલે,}
+\intertext{આગમન-પૂર્વધારણા મુજબ. એટલે,}
 \pheight{\pi'} & \le \pheight{\pi}.
 \end{align*}
 \end{proof}
@@ -183,8 +183,8 @@ $\lforall[x][!A(x)]$ અથવા $\lexists[x][!A(x)]$માં ન આવે.
   દલીલ \olref{lem:G3c-invert}ની સાબિતી જેવી છે.
   આગમનના પગલામાં ફરી બે કિસ્સા છે.
   $\lforall[x][!A(x)]$ મુખ્ય હોય તે કિસ્સો સરળ છે:
-  છેલ્લા $\RightR{\lforall}$ અનુમાનનો આધાર
-  જરૂરી સ્વરૂપ $\Gamma \Sequent \Delta, !A(a)$નો છે,
+  છેલ્લા $\RightR{\lforall}$ અનુમાનનું આધારવિધાન
+  જરૂરી સ્વરૂપ $\Gamma \Sequent \Delta, !A(a)$નું છે,
   અને તેનાથી પૂરી થતી તરત પહેલાંની ઉપ-!!{proof}~$\pi_1$ માટે
   $\pheight{\pi_1} < \pheight{\pi}$ છે.
   વળી આઇગનચલ-શરતથી $a$ એ $\Gamma$, $\Delta$
@@ -196,7 +196,7 @@ $\pi_1$ નિયમિત છે એમ માની શકીએ,
   એ જ !!{height}ની !!a{proof} છે.
 
 બીજા કિસ્સામાં $\lforall[x][!A(x)]$
-છેલ્લાં અનુમાનમાં મુખ્ય નથી; બીજું સૂત્ર મુખ્ય છે.
+છેલ્લા અનુમાનમાં મુખ્ય નથી; બીજું કોઈ સૂત્ર મુખ્ય છે.
 ફરી એક કિસ્સાનું ઉદાહરણ લઈએ:
 છેલ્લું અનુમાન~\RightR{\land} છે એમ ધારો.
 $\Delta$નું કોઈ !!{formula}~$!B \land !C$ સ્વરૂપનું અને મુખ્ય છે.
@@ -213,11 +213,9 @@ $\Delta$નું કોઈ !!{formula}~$!B \land !C$ સ્વરૂપનુ�
 \DisplayProof
 \]
 અહીં $\Delta = \Delta', !B \land !C$ છે.
-ઉપપાદની બધી તાજગી-શરતો સંતોષતો
-!!a{constant} $c$ લઈએ, જે $\Delta$માં ન આવે.
-ત્યારે તે $\Delta', !B$ કે $\Delta', !C$માં પણ આવતો નથી.
-
-એટલે આગમન-ધારણા $\pi_1$ અને~$\pi_2$ પર લાગુ પડે:
+$\Delta$માં ન આવતો !!a{constant}~$c$ લઈએ.
+ત્યારે સ્પષ્ટ છે કે તે $\Delta', !B$ કે $\Delta', !C$માં પણ આવતો નથી.
+એટલે આગમન-પૂર્વધારણા $\pi_1$ અને~$\pi_2$ પર લાગુ પડે:
 !!{proof}s~$\pi_1'$ અને $\pi_2'$ મળે છે,
 જ્યાં $\pheight{\pi_1'} \le \pheight{\pi_1}$
 અને $\pheight{\pi_2'} \le \pheight{\pi_2}$ છે.
@@ -237,7 +235,7 @@ $\Gamma \Sequent \Delta, !A(c)$ની
 અહીં $\pheight{\pi'} = \max(\pheight{\pi_1'}, \pheight{\pi_2'})+1 \le \pheight{\pi}$ છે.
 \end{proof}
 
-\Olref{lem:G3c-invert} કટ-લોપના પ્રમેયની સાબિતીમાં
+\Olref{lem:G3c-invert} કટ-નિરાકરણના પ્રમેયની સાબિતીમાં
 મહત્ત્વનું છે. તેનો ઉપયોગ આ પરિણામ બતાવવા પણ કરી શકાય:
 
 \begin{prop}\ollabel{prop:G3c-cont-adm}
@@ -255,9 +253,9 @@ $\Gamma \Sequent \Delta, !A(c)$ની
 અને $\pheight{\pi'} \le \pheight{\pi}$ હોય.
 આ $n = \pheight{\pi}$ પર આગમનથી કરીએ.
 
-$n=0$ હોય, તો $\pi$ ફક્ત સ્વયંસિદ્ધ છે.
-$\Gamma \Sequent \Delta, !A, !A$ એ~\Log{G3c}નું
-સ્વયંસિદ્ધ હોય, તો $\Gamma \Sequent \Delta, !A$ પણ એવું છે:
+$n=0$ હોય, તો $\pi$ ફક્ત સ્વયંસિદ્ધિ છે.
+$\Gamma \Sequent \Delta, !A, !A$ એ~\Log{G3c}ની
+સ્વયંસિદ્ધિ હોય, તો $\Gamma \Sequent \Delta, !A$ પણ એવું છે:
 કાં તો કોઈ આણ્વિક~$!C$ બંને $\Gamma$ અને~$\Delta$નું !!a{element} છે,
 અથવા $!A$ આણ્વિક છે અને~$\Gamma$નું !!a{element} છે.
 અંતિમ સિક્વન્ટ $!A, !A, \Gamma \Sequent \Delta$ હોય,
@@ -266,18 +264,18 @@ $\Gamma \Sequent \Delta, !A, !A$ એ~\Log{G3c}નું
 $n>0$ હોય, તો $\pi$નો અંત કોઈ નિયમ~$R$થી થાય.
 આ છેલ્લા અનુમાનમાં $!A$ મુખ્ય ન હોય,
 તો \olref{lem:G3c-invert}ની સાબિતીની જેમ
-$\pi$ની તરત પહેલાંની ઉપ-!!{proof}s પર આગમન-ધારણા લગાવીએ
+$\pi$ની તરત પહેલાંની ઉપ-!!{proof}s પર આગમન-પૂર્વધારણા લગાવીએ
 અને મળેલી !!{proof}s પર એ જ નિયમ~$R$ લગાવીને
 !!a{proof}~$\pi'$ મેળવી શકીએ.
-આગમન-ધારણા આ છે:
+આગમન-પૂર્વધારણા આ છે:
 $\Pi \Sequent \Lambda, !D, !D$
 અથવા $!D, !D, \Pi \Sequent \Lambda$ની
 !!{height}~$k<n$ની !!a{proof} હોય,
 તો અનુક્રમે $\Pi \Sequent \Lambda, !D$
 અથવા $!D, \Pi \Sequent \Lambda$ની
 !!{height}~$\le k$ની !!a{proof} મળે.
-(સંદર્ભો કે સંકોચાતું !!{formula} એ $\Gamma$, $\Delta$
-કે~$!A$થી જુદાં હોય, તો પણ આગમન-ધારણા લાગુ પડે છે!)
+(નોંધો કે સંદર્ભો કે સંકોચાતું !!{formula} એ $\Gamma$, $\Delta$
+કે~$!A$થી જુદાં હોય, તો પણ આગમન-પૂર્વધારણા લાગુ પડે છે!)
 
 દાખલા તરીકે $R$ એ $\RightR{\land}$ છે
 અને $\pi$~નો અંત આ છે એમ ધારો:
@@ -293,7 +291,7 @@ $\Pi \Sequent \Lambda, !D, !D$
 \DisplayProof
 \]
 અહીં $\Delta = \Delta', !B \land !C$ છે.
-આગમન-ધારણાથી અનુક્રમે
+આગમન-પૂર્વધારણાથી અનુક્રમે
 $\Gamma \fCenter \Delta', !B, !A$
 અને $\Gamma \fCenter \Delta', !C, !A$ની
 !!{proof}s $\pi_1'$ અને $\pi_2'$ મળે છે,
@@ -312,10 +310,10 @@ $\Gamma \fCenter \Delta', !B, !A$
 \DisplayProof
 \]
 
-છેલ્લાં અનુમાનમાં $!A$ મુખ્ય હોય,
+છેલ્લા અનુમાનમાં $!A$ મુખ્ય હોય,
 તો $\pi$ની તરત પહેલાંની ઉપ-!!{proof}s પર
-પ્રતિલોમન-ઉપપાદ (\olref{lem:G3c-invert}) લગાવીએ,
-પછી આગમન-ધારણા અને પછી ફરી નિયમ~$R$ લગાવીએ.
+પ્રતિલોમન-લેમા (\olref{lem:G3c-invert}) લગાવીએ,
+પછી આગમન-પૂર્વધારણા અને પછી ફરી નિયમ~$R$ લગાવીએ.
 દાખલા તરીકે $\pi$ એ $\Gamma \Sequent \Delta, !A, !A$
 સાબિત કરે છે, $!A \ident (!B \land !C)$ છે
 અને છેલ્લા અનુમાનમાં મુખ્ય છે એમ ધારો.
@@ -340,7 +338,7 @@ $\Gamma \Sequent \Delta, !C, !C$ની !!a{proof}~$\pi_2'$ મળે.
 \RightR{\land}નું પ્રતિલોમન !!{height}-સંરક્ષક હોવાથી
 $\pheight{\pi_1'} \le \pheight{\pi_1} < \pheight{\pi}$
 અને $\pheight{\pi_2'} \le \pheight{\pi_2} < \pheight{\pi}$ છે.
-એટલે આગમન-ધારણા $\pi_1'$ અને $\pi_2'$ પર લાગુ પડે:
+એટલે આગમન-પૂર્વધારણા $\pi_1'$ અને $\pi_2'$ પર લાગુ પડે:
 અનુક્રમે $\Gamma \Sequent \Delta, !B$
 અને $\Gamma \Sequent \Delta, !C$ની
 !!{proof}s~$\pi_1''$ અને $\pi_2''$ મળે,
@@ -382,7 +380,7 @@ $\pi_1'$ નિયમિત છે એમ માની શકીએ.
 !!{proof} $\Subst{\pi_1'}{a}{c}$ એ
 $\Gamma \fCenter \Delta, !B(a), !B(a)$ની
 !!{height} $\le \pheight{\pi_1}$ની !!a{proof} છે.
-હવે આગમન-ધારણા લાગુ પડે છે અને
+હવે આગમન-પૂર્વધારણા લાગુ પડે છે અને
 $\Gamma \fCenter \Delta, !B(a)$ની !!a{proof}~$\pi_1''$ આપે છે.
 \RightR{\lforall} લગાવીને~$\pi'$ મેળવો:
 \[
@@ -405,10 +403,10 @@ $\Gamma \fCenter \Delta, !B(a)$ની !!a{proof}~$\pi_1''$ આપે છે.
 \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!B(x)], \lexists[x][!B(x)]$
 \DisplayProof
 \]
-આગમન-ધારણા~$\pi_1$ પર લાગુ પડે છે
+આગમન-પૂર્વધારણા~$\pi_1$ પર લાગુ પડે છે
 અને $\Gamma \Sequent \Delta, \lexists[x][!B(x)], !B(t)$ની
 !!a{proof}~$\pi_1'$ મળે છે.
-(અહીં પ્રતિલોમન-ઉપપાદની જરૂર નથી તે નોંધો!)
+(અહીં પ્રતિલોમન-લેમાની જરૂર નથી તે નોંધો!)
 પછી !!{proof}~$\pi'$ આ છે:
 \[
 \AxiomC{}

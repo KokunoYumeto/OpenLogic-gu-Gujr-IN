@@ -14,21 +14,21 @@
 
 \begin{explain}
 \iftag{FOL}{અત્યારે આપણે~$\eq$ની ચિંતા કરતા નથી; એટલે કે,
-  ~ $\eq$ ન ધરાવતા !!{sentence}sના સુસંગત ગણ~$\Gamma$ને સંતોષ્ય
+  $\eq$ ન ધરાવતા !!{sentence}sના સુસંગત ગણ~$\Gamma$ને સંતોષ્ય
   બતાવવો જ આપણો હેતુ છે. પહેલાં~$\Gamma$ને સુસંગત, !!{complete} અને
   સંતૃપ્ત ગણ~$\Gamma^*$ સુધી વિસ્તારીએ. આ કિસ્સામાં
-  નિદર્શ~$\Struct{M(\Gamma^*)}$ની વ્યાખ્યા સરળ છે: ~ $\Lang{L'}$નાં
-  બંધ પદોના ગણને વ્યાપકક્ષેત્ર લઈએ. દરેક !!{constant}ને પોતાને જ
+  નિદર્શ~$\Struct{M(\Gamma^*)}$ની વ્યાખ્યા સરળ છે: $\Lang{L'}$નાં
+  બંધ પદોના ગણને પ્રદેશ લઈએ. દરેક !!{constant}ને પોતાને જ
   નિયુક્ત કરીએ અને વધુ સામાન્ય રીતે દરેક બંધ પદ~$t$ માટે
   $\Value{t}{M(\Gamma^*)}=t$ થાય તેની ખાતરી કરીએ. !!{predicate}sને
-  એવા વિસ્તાર નિયુક્ત કરીએ કે પરમાણુક !!{sentence} એ
+  એવા વ્યાપ નિયુક્ત કરીએ કે આણ્વિક !!{sentence} એ
   $\Struct{M(\Gamma^*)}$માં સાચું હોય જો અને માત્ર જો તે~$\Gamma^*$માં
-  હોય. સ્પષ્ટ છે કે આમ~$\Gamma^*$નાં બધાં પરમાણુક !!{sentence}s
+  હોય. સ્પષ્ટ છે કે આમ~$\Gamma^*$નાં બધાં આણ્વિક !!{sentence}s
   $\Struct{M(\Gamma^*)}$માં સાચાં થશે. બાકીનાં વાક્યો પણ સાચાં થશે,
   જો શરૂઆતનું~$\Gamma^*$ સુસંગત, પૂર્ણ અને સંતૃપ્ત હોય.}{હવે દરેક
   $!A\in\Gamma$ને સાચું બનાવતી !!a{valuation} વ્યાખ્યાયિત કરવા આપણે
-  તૈયાર છીએ. તે માટે પહેલાં લિન્ડનબાઉમનું સહાયક પ્રમેય વાપરીને પૂર્ણ
-  સુસંગત $\Gamma^*\supseteq\Gamma$ મેળવીએ. ~ $\Gamma^*$માંના
+  તૈયાર છીએ. તે માટે પહેલાં લિન્ડનબાઉમનું લેમા વાપરીને પૂર્ણ
+  સુસંગત $\Gamma^*\supseteq\Gamma$ મેળવીએ. $\Gamma^*$માંના
   !!{propositional variable}sને~$\pAssign v(\Gamma^*)$ નક્કી કરવા દઈએ.}
 \end{explain}
 
@@ -36,20 +36,20 @@
 \begin{defn}[પદ-નિદર્શ]
 \ollabel{defn:termmodel}
 ધારો કે~$\Gamma^*$ એ ભાષા~$\Lang L$નાં !!{sentence}sનો !!a{complete},
-સુસંગત અને સંતૃપ્ત ગણ છે. ~ $\Gamma^*$નો \emph{પદ-નિદર્શ}
-~$\Struct M(\Gamma^*)$ નીચે પ્રમાણે વ્યાખ્યાયિત !!{structure} છે:
+સુસંગત અને સંતૃપ્ત ગણ છે. $\Gamma^*$નો \emph{પદ-નિદર્શ}
+$\Struct M(\Gamma^*)$ નીચે પ્રમાણે વ્યાખ્યાયિત !!{structure} છે:
 \begin{enumerate}
 \item !!{domain}~$\Domain{M(\Gamma^*)}$ એ~$\Lang L$નાં બધાં બંધ પદોનો
   ગણ છે.
 \item !!a{constant}~$c$નું અર્થઘટન~$c$ પોતે જ છે:
   $\Assign{c}{M(\Gamma^*)}=c$.
-\item !!{function}~$f$ને એવું વિધેય નિયુક્ત થાય છે જે બંધ પદો
-  $t_1$, \dots, $t_n$ને દલીલો તરીકે લે ત્યારે બંધ પદ
+\item !!{function}~$f$ને એવું ફલન નિયુક્ત થાય છે જે બંધ પદો
+  $t_1$, \dots, $t_n$ને આર્ગ્યુમેન્ટો તરીકે લે ત્યારે બંધ પદ
   $f(t_1,\dots,t_n)$ને મૂલ્ય તરીકે આપે છે:
 \[
 \Assign{f}{M(\Gamma^*)}(t_1, \dots, t_n) = f(t_1,\dots, t_n)
 \]
-\item જો~$R$ કોઈ $n$-સ્થાનીય !!{predicate} હોય, તો
+\item જો~$R$ કોઈ $n$-સ્થાની !!{predicate} હોય, તો
   \[
   \tuple{t_1, \dots,
   t_n} \in \Assign{R}{M(\Gamma^*)} \text{ જો અને માત્ર જો }
@@ -79,10 +79,10 @@
 $\Value{t}{M(\Gamma^*)}=t$.
 \end{lem}
 \begin{proof}
- સાબિતી~$t$ પર અનુમાનથી મળે છે. આધારના કિસ્સામાં~$t$ !!a{constant}
- છે અને દાવો પદ-નિદર્શની વ્યાખ્યામાંથી સીધો ફલિત થાય છે. અનુમાનના
+ સાબિતી~$t$ પર આગમનથી મળે છે. આધારના કિસ્સામાં~$t$ !!a{constant}
+ છે અને દાવો પદ-નિદર્શની વ્યાખ્યામાંથી સીધો ફલિત થાય છે. આગમનના
  પગલા માટે ધારો કે $t_1,\ldots,t_n$ એવાં બંધ પદો છે કે
- $\Value{t_i}{M(\Gamma^*)}=t_i$, અને~$f$ કોઈ $n$-સ્થાનીય
+ $\Value{t_i}{M(\Gamma^*)}=t_i$, અને~$f$ કોઈ $n$-સ્થાની
  !!{function} છે. ત્યારે
 \begin{align*}
 \Value{f(t_1,\ldots,t_n)}{M(\Gamma^*)} &= \Assign{f}{M(\Gamma^*)}(\Value{t_1}
@@ -91,7 +91,7 @@ $\Value{t}{M(\Gamma^*)}=t$.
 &= \Assign{f}{M(\Gamma^*)}(t_1, \dots, t_n) \\
 &= f(t_1,\dots, t_n),
 \end{align*}
-અને તેથી અનુમાન વડે આ દાવો દરેક બંધ પદ~$t$ માટે સાચો છે.
+અને તેથી આગમન વડે આ દાવો દરેક બંધ પદ~$t$ માટે સાચો છે.
 \end{proof}
 }{}
 
@@ -125,7 +125,7 @@ $\Value{t}{M(\Gamma^*)}=t$.
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{%
-  \iftag{probEx}{પ્રશ્ન.}{\olref[syn][ass]{prop:sat-quant} મુજબ
+  \iftag{probEx}{સ્વાધ્યાય.}{\olref[syn][ass]{prop:sat-quant} મુજબ
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ જો અને માત્ર જો ઓછામાં ઓછી
     એક ચલ-નિયુક્તિ~$s$ માટે $\Sat{M(\Gamma^*)}{!A(x)}[s]$.
     $\Domain{M(\Gamma^*)}$ એ~$\Lang{L}$નાં બંધ પદોનો ગણ હોવાથી આ સાચું
@@ -138,10 +138,9 @@ $\Value{t}{M(\Gamma^*)}=t$.
     $\Sat{M(\Gamma^*)}{!A(t)}[s]$ જો અને માત્ર જો
     $\Sat{M(\Gamma^*)}{!A(t)}$.}}{}
 \tagitem{prvAll}{%
-  \iftag{probAll}{પ્રશ્ન.}{\olref[syn][ass]{prop:sat-quant} મુજબ
+  \iftag{probAll}{સ્વાધ્યાય.}{\olref[syn][ass]{prop:sat-quant} મુજબ
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ જો અને માત્ર જો દરેક
-    ચલ-નિયુક્તિ~$s$ માટે $\Sat{M(\Gamma^*)}{!A(x)}[s]$.
-    $\Domain{M(\Gamma^*)}$ એ~$\Lang{L}$નાં બંધ પદોનો ગણ છે; તેથી દરેક
+    ચલ-નિયુક્તિ~$s$ માટે $\Sat{M(\Gamma^*)}{!A(x)}[s]$. યાદ કરો કે $\Domain{M(\Gamma^*)}$ એ~$\Lang{L}$નાં બંધ પદોનો ગણ છે; તેથી દરેક
     બંધ પદ~$t$ માટે $s(x)=t$ એ એવી ચલ-નિયુક્તિ છે અને કોઈ પણ
     ચલ-નિયુક્તિ માટે~$s(x)$ કોઈ બંધ પદ~$t$ છે. હવે
     \olref[fol][syn][ext]{prop:ext-formulas} મુજબ, $s(x)=t$ હોય ત્યારે
@@ -160,14 +159,14 @@ $\Value{t}{M(\Gamma^*)}=t$.
 \end{prob}
 \tagendprob
 
-\begin{lem}[સત્યતા સહાયક પ્રમેય]
+\begin{lem}[સત્યતા લેમા]
 \ollabel{lem:truth} \iftag{FOL}{ધારો કે~$!A$માં~$\eq$ આવતું નથી. તો}{}
 $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને માત્ર
 જો $!A \in \Gamma^*$.
 \end{lem}
 
 \begin{proof}
-આપણે બંને દિશાઓ એકસાથે, અને~$!A$ પર અનુમાન વડે સાબિત કરીએ છીએ.
+આપણે બંને દિશાઓ એકસાથે, અને~$!A$ પર આગમન વડે સાબિત કરીએ છીએ.
 \begin{enumerate}
 \tagitem{prvFalse}{\indcase{!A}{\lfalse}
   {સંતોષની વ્યાખ્યા મુજબ
@@ -194,9 +193,9 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને મા
     {$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\indfrm}$ જો
     અને માત્ર જો
     $\iftag{FOL}{\Sat/{M(\Gamma^*)}{!B}}{\pSat/{v(\Gamma^*)}{!B}}$
-    (સંતોષની વ્યાખ્યા મુજબ). અનુમાનની પૂર્વધારણા મુજબ
+    (સંતોષની વ્યાખ્યા મુજબ). આગમન-પૂર્વધારણા મુજબ
     $\iftag{FOL}{\Sat/{M(\Gamma^*)}{!B}}{\pSat/{v(\Gamma^*)}{!B}}$
-    જો અને માત્ર જો $!B\notin\Gamma^*$. ~ $\Gamma^*$ સુસંગત અને
+    જો અને માત્ર જો $!B\notin\Gamma^*$. $\Gamma^*$ સુસંગત અને
     !!{complete} હોવાથી $!B\notin\Gamma^*$ જો અને માત્ર જો
     $\lnot !B\in\Gamma^*$.}}{}
 
@@ -209,7 +208,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને મા
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!B}$ અને
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$ બંને
     (સંતોષની વ્યાખ્યા મુજબ), જો અને માત્ર જો $!B\in\Gamma^*$ અને
-    $!C\in\Gamma^*$ બંને (અનુમાનની પૂર્વધારણા મુજબ). હવે
+    $!C\in\Gamma^*$ બંને (આગમન-પૂર્વધારણા મુજબ). હવે
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-and} મુજબ આ સાચું હોય જો
     અને માત્ર જો $(!B\land !C)\in\Gamma^*$.}}}{}
 
@@ -222,7 +221,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને મા
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!B}$ અથવા
     $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$
     (સંતોષની વ્યાખ્યા મુજબ), જો અને માત્ર જો $!B\in\Gamma^*$ અથવા
-    $!C\in\Gamma^*$ (અનુમાનની પૂર્વધારણા મુજબ). હવે
+    $!C\in\Gamma^*$ (આગમન-પૂર્વધારણા મુજબ). હવે
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-or} મુજબ આ સાચું હોય જો
     અને માત્ર જો $(!B\lor !C)\in\Gamma^*$.}}}{}
 
@@ -235,7 +234,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને મા
     $\iftag{FOL}{\Sat/{M(\Gamma^*)}}{\pSat/{v(\Gamma^*)}}{!B}$ અથવા
     $\iftag{FOL}{\Sat{M (\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!C}$
     (સંતોષની વ્યાખ્યા મુજબ), જો અને માત્ર જો $!B\notin\Gamma^*$ અથવા
-    $!C\in\Gamma^*$ (અનુમાનની પૂર્વધારણા મુજબ). હવે
+    $!C\in\Gamma^*$ (આગમન-પૂર્વધારણા મુજબ). હવે
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} મુજબ આ સાચું હોય જો
     અને માત્ર જો $(!B\lif !C)\in\Gamma^*$.}}}{}
 
@@ -246,7 +245,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને મા
     \indcase{!A}{\lforall[x][!B(x)]}
       {$\Sat{M(\Gamma^*)}{\indfrm}$ જો અને માત્ર જો દરેક પદ~$t$
       માટે $\Sat{M(\Gamma^*)}{!B(t)}$
-      (\olref{prop:quant-termmodel}). અનુમાનની પૂર્વધારણા મુજબ આ સાચું
+      (\olref{prop:quant-termmodel}). આગમન-પૂર્વધારણા મુજબ આ સાચું
       હોય જો અને માત્ર જો દરેક પદ~$t$ માટે $!B(t)\in\Gamma^*$;
       અને \olref[hen]{prop:saturated-instances} મુજબ આ સાચું હોય જો અને
       માત્ર જો $\lforall[x][!A(x)]\in\Gamma^*$.}}}{}
@@ -257,7 +256,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને મા
     \indcase{!A}{\lexists[x][!B(x)]}
       {$\Sat{M(\Gamma^*)}{\indfrm}$ જો અને માત્ર જો ઓછામાં ઓછા એક
       પદ~$t$ માટે $\Sat{M(\Gamma^*)}{!B(t)}$
-      (\olref{prop:quant-termmodel}). અનુમાનની પૂર્વધારણા મુજબ આ સાચું
+      (\olref{prop:quant-termmodel}). આગમન-પૂર્વધારણા મુજબ આ સાચું
       હોય જો અને માત્ર જો ઓછામાં ઓછા એક પદ~$t$ માટે
       $!B(t)\in\Gamma^*$. હવે \olref[hen]{prop:saturated-instances}
       મુજબ આ સાચું હોય જો અને માત્ર જો

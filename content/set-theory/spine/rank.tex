@@ -33,15 +33,15 @@ $V_\alpha = \Setabs{x}{\setrank{x} \in \alpha}$.
 
 \begin{proof}
 જો $\setrank{x} \in \alpha$ હોય, તો $x \subseteq V_{\setrank{x}} \in
-V_\alpha$; અને $V_\alpha$ ઉપગણ-સંવૃત હોવાથી
+V_\alpha$; અને $V_\alpha$ ઉપગણ-બંધ હોવાથી
 (\olref[Valphabasic]{Valphabasicprops}નો વારંવાર ઉપયોગ કરીને)
 $x \in V_\alpha$. ઊલટું, જો $x \in V_\alpha$ હોય, તો
 $x \subseteq V_\alpha$, તેથી $\setrank{x} \leq \alpha$;
-હવે સરળ અનંતાતીત અનુમાનથી $x \notin V_\alpha$ મળે છે.
+હવે સરળ અનંતાતીત આગમનથી $x \notin V_\alpha$ મળે છે.
 \end{proof}
 \begin{prob}
 	\olref[sth][spine][rank]{valphalowerrank}માં ઉલ્લેખેલું
-	સરળ અનંતાતીત અનુમાન પૂર્ણ કરો.
+	સરળ અનંતાતીત આગમન પૂર્ણ કરો.
 \end{prob}
 
 \begin{prop}\ollabel{rankmemberslower}
@@ -54,10 +54,10 @@ $A \subseteq V_{\setrank{A}} = \Setabs{x}{\setrank{x} \in
 \setrank{A}}$.
 \end{proof}
 \noindent
-આ હકીકતથી એવું પરિણામ સ્થાપી શકીએ છીએ જેનાથી અનુમાનની
+આ હકીકતથી એવું પરિણામ સ્થાપી શકીએ છીએ જેનાથી આગમનની
 એક રીત દ્વારા \emph{બધા ગણો} વિશે વિધાનો સાબિત થાય છે:
 
-\begin{thm}[$\in$-અનુમાનનું પ્રરૂપ] 
+\begin{thm}[$\in$-આગમનનું પ્રરૂપ] 
 કોઈ પણ સૂત્ર $\phi$ માટે:
 \[
 	\forall A((\forall x \in A)\phi(x) \lif \phi(A)) \lif \forall A \phi(A).
@@ -65,8 +65,8 @@ $A \subseteq V_{\setrank{A}} = \Setabs{x}{\setrank{x} \in
 \end{thm}
 
 \begin{proof}
-આપણે પ્રતિવિધાન સાબિત કરીએ. ધારો કે $\lnot \forall A
-\phi(A)$. અનંતાતીત અનુમાન
+આપણે પ્રતિપક્ષી વિધાન સાબિત કરીએ. ધારો કે $\lnot \forall A
+\phi(A)$. અનંતાતીત આગમન
 (\olref[ordinals][basic]{ordinductionschema}) મુજબ
 લઘુતમ શક્ય સ્તરાંક ધરાવતું કોઈ બિન-$\phi$ મળે છે;
 એટલે કે એવું $A$ છે કે $\lnot \phi(A)$ અને
@@ -78,7 +78,7 @@ A)\phi(x) \land \lnot \phi(A)$.
 \end{proof}\noindent આ શક્તિશાળી પરિણામનો અનૌપચારિક અર્થ આ છે.
 ગણનો દરેક !!{element} $\phi$ હોય ત્યારે ગણ પોતે પણ
 $\phi$ હોય, તો અને માત્ર તો $\phi$ને \emph{વારસાગત}
-કહીએ. ત્યારે $\in$-અનુમાન કહે છે: જો $\phi$ વારસાગત હોય,
+કહીએ. ત્યારે $\in$-આગમન કહે છે: જો $\phi$ વારસાગત હોય,
 તો દરેક ગણ $\phi$ છે.
 
 સ્તરાંકોની ચર્ચા (હાલ માટે) પૂરી કરતાં પહેલાં, અગાઉ
@@ -102,7 +102,7 @@ $\alpha = \supstrict_{x \in A}\setrank{x}$ લો.
 \end{cor}
 
 \begin{proof}
-અનંતાતીત અનુમાન માટે ધારો કે બધા $\beta \in \alpha$ માટે
+અનંતાતીત આગમન માટે ધારો કે બધા $\beta \in \alpha$ માટે
 $\setrank{\beta} = \beta$. હવે \olref{ranksupstrict} મુજબ
 $\setrank{\alpha} = \supstrict_{\beta \in
 \alpha}\setrank{\beta} = \supstrict_{\beta \in \alpha}\beta = \alpha$.

@@ -32,7 +32,7 @@ $\Gamma^*\supseteq\iftag{FOL}{\Gamma'}{\Gamma}$ છે જે સુસંગત
 !!{complete} છે.
 \iftag{FOL}{%
   $\Gamma'\subseteq\Gamma^*$ હોવાથી દરેક !!{formula}~$!A(x)$ માટે
-  ~ $\Gamma^*$માં આ સ્વરૂપનું !!a{sentence} હોય છે:
+  $\Gamma^*$માં આ સ્વરૂપનું !!a{sentence} હોય છે:
   \iftag{prvEx}
         {$\lexists[x][!A(x)] \lif !A(c)$}
         {$\lnot\lforall[x][!A(x)] \lif \lnot !A(c)$}.
@@ -56,16 +56,15 @@ $\Gamma\Proves !A$.
 
 \begin{proof}
 નોંધો કે \olref{cor:completeness} અને \olref{thm:completeness}માં
-~$\Gamma$ પર સર્વવાચક પરિમાણ છે. ગૂંચવણ ન થાય તે માટે
+$\Gamma$ પર સર્વવાચક પરિમાણ છે. ગૂંચવણ ન થાય તે માટે
 \olref{thm:completeness}ને જુદા ચલથી ફરી કહીએ: !!{sentence}sના કોઈ પણ
 ગણ~$\Delta$ માટે, જો~$\Delta$ સુસંગત હોય, તો તે સંતોષ્ય છે.
 પ્રતિપક્ષન મુજબ, જો~$\Delta$ સંતોષ્ય ન હોય, તો~$\Delta$ અસુસંગત છે. આનો
-ઉપપ્રમેય સાબિત કરવા ઉપયોગ કરીશું.
+ઉપસિદ્ધાંત સાબિત કરવા ઉપયોગ કરીશું.
 
 ધારો કે $\Gamma\Entails !A$. ત્યારે \olref[syn][sem]{prop:entails-unsat}
 મુજબ $\Gamma\cup\{\lnot !A\}$ અસંતોષ્ય છે. આપણા~$\Delta$ તરીકે
-$\Gamma\cup\{\lnot !A\}$ લઈએ, તો \olref{thm:completeness}નું પહેલું
-નિરૂપણ કહે છે કે $\Gamma\cup\{\lnot !A\}$ અસુસંગત છે. હવે
+$\Gamma\cup\{\lnot !A\}$ લઈએ, તો \olref{thm:completeness}નું અગાઉનું નિરૂપણ કહે છે કે $\Gamma\cup\{\lnot !A\}$ અસુસંગત છે. હવે
 \iftag{FOL}{%
   \tagrefs{prfAX/{fol:axd:prv:prop:prov-incons},
     prfSC/{fol:seq:prv:prop:prov-incons},
@@ -82,7 +81,7 @@ $\Gamma\cup\{\lnot !A\}$ લઈએ, તો \olref{thm:completeness}નું પ
 \begin{prob}
 \olref[fol][com][cth]{cor:completeness} વાપરીને
 \olref[fol][com][cth]{thm:completeness} સાબિત કરો અને આ રીતે પૂર્ણતા
-પ્રમેયનાં બંને નિરૂપણ સમતુલ્ય છે તેમ બતાવો.
+પ્રમેયનાં બંને નિરૂપણ સમકક્ષ છે તેમ બતાવો.
 \end{prob}
 \tagendprob
 
@@ -90,7 +89,7 @@ $\Gamma\cup\{\lnot !A\}$ લઈએ, તો \olref{thm:completeness}નું પ
 \begin{prob}
 \olref[pl][com][cth]{cor:completeness} વાપરીને
 \olref[pl][com][cth]{thm:completeness} સાબિત કરો અને આ રીતે પૂર્ણતા
-પ્રમેયનાં બંને નિરૂપણ સમતુલ્ય છે તેમ બતાવો.
+પ્રમેયનાં બંને નિરૂપણ સમકક્ષ છે તેમ બતાવો.
 \end{prob}
 \tagendprob
 
@@ -102,7 +101,7 @@ $\Gamma\cup\{\lnot !A\}$ લઈએ, તો \olref{thm:completeness}નું પ
 વપરાયો નથી? આ પ્રશ્નોના જવાબ માટે એવી યાદી અથવા આકૃતિ બનાવો જે બતાવે
 કે \olref[fol][com][cth]{thm:completeness}ની સાબિતી સુધી લઈ જતાં કયાં
 પરિણામોમાં !!{derivation}ના કયા નિયમો વપરાયા હતા. આ સાબિતીઓમાં નિયમોના
-કોઈ અવ્યક્ત ઉપયોગ પણ નોંધવાનું ભૂલશો નહિ.
+કોઈ અવ્યક્ત ઉપયોગ પણ નોંધવાનું ભૂલશો નહીં.
 \end{prob}
 \tagendprob
 
@@ -114,7 +113,7 @@ $\Gamma\cup\{\lnot !A\}$ લઈએ, તો \olref{thm:completeness}નું પ
 વપરાયો નથી? આ પ્રશ્નોના જવાબ માટે એવી યાદી અથવા આકૃતિ બનાવો જે બતાવે
 કે \olref[pl][com][cth]{thm:completeness}ની સાબિતી સુધી લઈ જતાં કયાં
 પરિણામોમાં !!{derivation}ના કયા નિયમો વપરાયા હતા. આ સાબિતીઓમાં નિયમોના
-કોઈ અવ્યક્ત ઉપયોગ પણ નોંધવાનું ભૂલશો નહિ.
+કોઈ અવ્યક્ત ઉપયોગ પણ નોંધવાનું ભૂલશો નહીં.
 \end{prob}
 \tagendprob
 

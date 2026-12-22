@@ -26,15 +26,13 @@ $\Gamma \Proves \lforall[x][!A(x)]$.
 
 \begin{proof}
 નિગમન પ્રમેય વડે $\Gamma \Proves \ltrue \lif !A(c)$. કારણ કે $c$ એ
-$\Gamma$ કે~$\ltrue$માં આવતું નથી, તેથી
-$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$ મળે છે. હવે
-\olref[prp]{ax:ltrue} વડે $\Proves \ltrue$ હોવાથી, \olref[ded]{prop:mp} વડે
-$\Gamma \Proves \lforall[x][!A(x)]$.
+$\Gamma$ કે~$\top$માં આવતું નથી, તેથી
+$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$ મળે છે. ફરી
+નિગમન પ્રમેય વડે $\Gamma \Proves \lforall[x][!A(x)]$.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
-કોઈપણ બંધ પદ~$t$ માટે:
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
 

@@ -1,10 +1,25 @@
-# Engine for ગુજરાતી; give the engine explicitly in content subdirectories.
-$pdf_mode = 4;
+# સંપૂર્ણ પાઠ, પાઠ્યપુસ્તકો અને અંશો માટે latexmkની ગોઠવણી
+$pdf_mode = 5;
 
-# Keep source filenames; identify this language on every output.
+# PDFના નામમાં ભાષા ઉમેરો: open-logic-complete-gu.pdf
 $jobname = '%A-gu';
 
-add_cus_dep('glo','gls',0,'olp_glossary');
-sub olp_glossary {
-  return system('makeglossaries', $_[0]);
+# પાઠ્યપુસ્તકોનો પરિભાષાકોશ
+# Glossary: makeindex reads a copy of the .glo with the page numbers plain (right-to-left books write
+# them as \babelsublr{N}); the group headings it writes get plain labels g1, g2, ..., because for a key
+# outside ASCII it writes the first byte of the first letter (the index style does not print them)
+add_cus_dep('glo','gls',0,'olgloss');
+sub olgloss {
+  my ($base)=@_;
+  open(my $in,'<:raw',"$base.glo") or return 1;
+  my $t=do { local $/; <$in> }; close $in;
+  $t =~ s/\\babelsublr\s*\{([0-9ivxlcdm]+)\}/$1/gi;
+  open(my $out,'>:raw',"$base-plain.glo") or return 1; print $out $t; close $out;
+  my $r=system('makeindex','-s',"$base.ist",'-t',"$base.glg",'-o',"$base.gls","$base-plain.glo");
+  if (open(my $g,'<:raw',"$base.gls")) {
+    my $s=do { local $/; <$g> }; close $g; my $n=0;
+    $s =~ s/\\glsgroupheading\{[^}]*\}/'\\glsgroupheading{g'.(++$n).'}'/ge;
+    open(my $o,'>:raw',"$base.gls") or return 1; print $o $s; close $o;
+  }
+  return $r;
 }

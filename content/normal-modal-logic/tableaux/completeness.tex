@@ -12,30 +12,30 @@
 
 \begin{explain}
   !!{tableau}ની રીત પૂર્ણ છે તે બતાવવા સાબિત કરવું પડે કે
-  $\Gamma \Proves !A$ બતાવતું કોઈ બંધ !!{tableau} ન હોય ત્યારે
-  $\Gamma \Entails/ !A$, એટલે પ્રતિનિદર્શન હોય. પરંતુ ``બંધ
-  !!{tableau} નથી''નો અર્થ એવો છે કે તેને બનાવવાના દરેક પ્રયાસમાં
-  શાખા બંધ થવામાં નિષ્ફળતા મળે. યુક્તિ એ છે કે બધા પ્રયાસ નિષ્ફળ
-  જાય તો એક નિશ્ચિત \emph{પદ્ધતિસર અને સર્વગ્રાહી} પ્રયાસ પણ
-  નિષ્ફળ જાય; અને બંધ !!{tableau} અસ્તિત્વમાં હોય તો આ
-  પદ્ધતિસરનો પ્રયાસ શાખાઓ બંધ કરી દે. આ એક ટેબ્લોની ખુલ્લી
-  શાખાઓમાં પ્રતિનિદર્શન વ્યાખ્યાયિત કરવા જરૂરી બધી માહિતી હશે.
-  તેની કોઈ ખુલ્લી શાખાથી મળતા પ્રતિનિદર્શનનાં જગતો તે શાખા પર
+  $\Gamma \Proves !A$ બતાવતો કોઈ બંધ !!{tableau} ન હોય ત્યારે
+  $\Gamma \Entails/ !A$, એટલે પ્રતિનિદર્શ હોય. પરંતુ ``કોઈ બંધ
+  !!{tableau} નથી''નો અર્થ એ છે કે તેને બનાવવાની જે કોઈ રીત આપણે
+  અજમાવી શકીએ, તે દરેક બંધ થવામાં નિષ્ફળ જવી જોઈએ. યુક્તિ એ
+  જોવામાં છે કે એવી દરેક રીત બંધ થવામાં નિષ્ફળ જાય, તો એક નિશ્ચિત,
+  \emph{પદ્ધતિસરની અને સર્વગ્રાહી} રીત પણ બંધ થવામાં નિષ્ફળ જાય.
+  અને બંધ !!{tableau} અસ્તિત્વમાં હોય, તો આ પદ્ધતિસરની અને
+  સર્વગ્રાહી રીત બંધ થાય. આ એક ટેબ્લોની ખુલ્લી
+  શાખાઓમાં પ્રતિનિદર્શ વ્યાખ્યાયિત કરવા જરૂરી બધી માહિતી હશે.
+  તેની કોઈ ખુલ્લી શાખાથી મળતા પ્રતિનિદર્શનાં જગતો તે શાખા પર
   વપરાયેલા બધા ઉપસર્ગો હશે; અને !!a{propositional
     variable}~$p$ એ~$\sigma$ પર ત્યારે અને માત્ર ત્યારે સત્ય હશે
   જ્યારે $\sFmla{\True}{p}[\sigma]$ એ શાખા પર આવે.
 \end{explain}
 
 \begin{defn}
-  !!a{tableau}ની શાખાને \emph{પૂર્ણ} ત્યારે કહીએ જ્યારે તેમાં
+  !!a{tableau}ની શાખાને પૂર્ણ ત્યારે કહીએ જ્યારે તેમાં
   નિયમ લાગુ કરી શકાય એવું ઉપસર્ગવાળું !!{formula}
   $\sFmla{S}{!A}[\sigma]$ હોય ત્યારે તેમાં આગળનું પણ હોય:
   \begin{enumerate}
-    \item વિધાનસંબંધી એક-શાખી નિયમોમાં તેના અનુરૂપ નિષ્કર્ષરૂપ
+    \item વિધાનાત્મક એક-શાખી નિયમોમાં તેના અનુરૂપ નિષ્કર્ષરૂપ
       ઉપસર્ગવાળાં !!{formula}s;
-    \item વિધાનસંબંધી શાખા-વિભાજક નિયમોમાં સંભવિત
-      શાખાઓમાંથી ઓછામાં ઓછી એકના બધા નિષ્કર્ષરૂપ
-      ઉપસર્ગવાળાં !!{formula}s;
+    \item વિધાનાત્મક શાખા-વિભાજક નિયમોમાં અનુરૂપ
+      નિષ્કર્ષરૂપ !!{formula}sમાંથી એક;
     \item નવો ઉપસર્ગ માગતા મોડલ નિયમોમાં શક્ય નિષ્કર્ષોમાંથી
       ઓછામાં ઓછું એક;
     \item વપરાયેલો ઉપસર્ગ માગતા મોડલ નિયમોમાં શાખા પર આવતા દરેક ઉપસર્ગ માટેનો
@@ -65,7 +65,7 @@ $\sFmla{\True}{!C}[\sigma]$માંથી ઓછામાં ઓછું એ�
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
-  દરેક સાન્ત $\Gamma$ માટે એવું !!a{tableau} છે કે તેની દરેક
+  દરેક સાન્ત $\Gamma$ માટે એવો !!a{tableau} છે કે તેની દરેક
   શાખા પૂર્ણ છે.
 \end{prop}
 
@@ -89,14 +89,14 @@ $\sFmla{\True}{!C}[\sigma]$માંથી ઓછામાં ઓછું એ�
 \end{thm}
 
 \begin{proof}
-  પ્રતિજ્ઞા મુજબ $\Gamma$ માટે એવું !!a{tableau} છે જેમાં દરેક
+  વિધાન મુજબ $\Gamma$ માટે એવો !!a{tableau} છે જેમાં દરેક
   શાખા પૂર્ણ છે. તેના માટે કોઈ બંધ !!{tableau} નથી, તેથી તેના
-  માટે એવું !!a{tableau} છે જેમાં
+  માટે એવો !!a{tableau} છે જેમાં
 ઓછામાં ઓછી એક શાખા ખુલ્લી અને પૂર્ણ છે. તે શાખા પરનાં
 ઉપસર્ગવાળાં !!{formula}sનો ગણ $\Delta$ લો, અને તેમાં
 આવતા ઉપસર્ગોનો ગણ $P(\Delta)$ લો.
 
-નિદર્શન~$\mModel{M(\Delta)} = \tuple{P(\Delta), R, V}$
+નિદર્શ~$\mModel{M(\Delta)} = \tuple{P(\Delta), R, V}$
 વ્યાખ્યાયિત કરીએ છીએ. તેમાં~$\Delta$માં આવતા ઉપસર્ગો
 જગતો છે અને સુલભતા-સંબંધ આ રીતે અપાય છે:
 \[
@@ -122,38 +122,38 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
     $\sFmla{\True}{\indfrm}[\sigma] \notin \Delta$, કારણ કે
     અન્યથા શાખા બંધ હોત. તેથી $\sigma \notin V(p)$ અને
     $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}
-  \item \indcase{!A}{\lnot !B}{\iftag{probNot}{અભ્યાસપ્રશ્ન.}{
+  \item \indcase{!A}{\lnot !B}{\iftag{probNot}{સ્વાધ્યાય.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી $\sFmla{\False}{!B}[\sigma] \in \Delta$.
-      આગમન-ધારણા મુજબ
+      આગમન-પૂર્વધારણા મુજબ
       $\mSat/{M(\Delta)}{!B}[\sigma]$, તેથી
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી $\sFmla{\True}{!B}[\sigma] \in \Delta$.
-      આગમન-ધારણા મુજબ
+      આગમન-પૂર્વધારણા મુજબ
       $\mSat{M(\Delta)}{!B}[\sigma]$, તેથી
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{!B \land !C}{\iftag{probAnd}{અભ્યાસપ્રશ્ન.}{
+  \item \indcase{!A}{!B \land !C}{\iftag{probAnd}{સ્વાધ્યાય.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી $\sFmla{\True}{!B}[\sigma] \in \Delta$
       અને $\sFmla{\True}{!C}[\sigma] \in \Delta$ બંને હોય.
-      આગમન-ધારણા મુજબ $\mSat{M(\Delta)}{!B}[\sigma]$ અને
+      આગમન-પૂર્વધારણા મુજબ $\mSat{M(\Delta)}{!B}[\sigma]$ અને
       $\mSat{M(\Delta)}{!C}[\sigma]$; તેથી
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી $\sFmla{\False}{!B}[\sigma] \in \Delta$
       અથવા $\sFmla{\False}{!C}[\sigma] \in \Delta$ હોય.
-      આગમન-ધારણા મુજબ
+      આગમન-પૂર્વધારણા મુજબ
       $\mSat/{M(\Delta)}{!B}[\sigma]$ અથવા
       $\mSat/{M(\Delta)}{!B}[\sigma]$; તેથી
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{અભ્યાસપ્રશ્ન.}{
+  \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{સ્વાધ્યાય.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી $\sFmla{\True}{!B}[\sigma] \in \Delta$
       અથવા $\sFmla{\True}{!C}[\sigma] \in \Delta$ હોય.
-      આગમન-ધારણા મુજબ
+      આગમન-પૂર્વધારણા મુજબ
       $\mSat{M(\Delta)}{!B}[\sigma]$ અથવા
       $\mSat{M(\Delta)}{!C}[\sigma]$; તેથી
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -161,15 +161,15 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી $\sFmla{\False}{!B}[\sigma] \in \Delta$
       અને $\sFmla{\False}{!C}[\sigma] \in \Delta$ બંને હોય.
-      આગમન-ધારણા મુજબ
+      આગમન-પૂર્વધારણા મુજબ
       $\mSat/{M(\Delta)}{!B}[\sigma]$ અને
       $\mSat/{M(\Delta)}{!B}[\sigma]$; તેથી
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{અભ્યાસપ્રશ્ન.}{
+  \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{સ્વાધ્યાય.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી $\sFmla{\False}{!B}[\sigma] \in \Delta$
       અથવા $\sFmla{\True}{!C}[\sigma] \in \Delta$ હોય.
-      આગમન-ધારણા મુજબ
+      આગમન-પૂર્વધારણા મુજબ
       $\mSat/{M(\Delta)}{!B}[\sigma]$ અથવા
       $\mSat{M(\Delta)}{!C}[\sigma]$; તેથી
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -177,16 +177,16 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી $\sFmla{\True}{!B}[\sigma] \in \Delta$
       અને $\sFmla{\False}{!C}[\sigma] \in \Delta$ બંને હોય.
-      આગમન-ધારણા મુજબ
+      આગમન-પૂર્વધારણા મુજબ
       $\mSat{M(\Delta)}{!B}[\sigma]$ અને
       $\mSat/{M(\Delta)}{!B}[\sigma]$; તેથી
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{\Box !B}{\iftag{probBox}{અભ્યાસપ્રશ્ન.}{
+  \item \indcase{!A}{\Box !B}{\iftag{probBox}{સ્વાધ્યાય.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી તેમાં વપરાયેલા દરેક $\sigma.n$ માટે
       $\sFmla{\True}{!B}[\sigma.n] \in \Delta$; એટલે
       $R\sigma\sigma'$ ધરાવતા દરેક $\sigma' \in P(\Delta)$
-      માટે આ વાત સાચી છે. આગમન-ધારણા મુજબ
+      માટે આ વાત સાચી છે. આગમન-પૂર્વધારણા મુજબ
       $R\sigma\sigma'$ ધરાવતા એવા દરેક $\sigma'$ માટે
       $\mSat{M(\Delta)}{!B}[\sigma']$.
       તેથી $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -194,15 +194,15 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી કોઈ $\sigma.n$ માટે
       $\sFmla{\False}{!B}[\sigma.n] \in \Delta$.
-      આગમન-ધારણા મુજબ $\mSat/{M(\Delta)}{!B}[\sigma.n]$.
+      આગમન-પૂર્વધારણા મુજબ $\mSat/{M(\Delta)}{!B}[\sigma.n]$.
       $R\sigma(\sigma.n)$ હોવાથી એવું~$\sigma'$ છે કે
       $\mSat/{M(\Delta)}{!B}[\sigma']$. આમ
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{\Diamond !B}{\iftag{probDiamond}{અભ્યાસપ્રશ્ન.}{
+  \item \indcase{!A}{\Diamond !B}{\iftag{probDiamond}{સ્વાધ્યાય.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ હોય તો
       શાખા પૂર્ણ હોવાથી કોઈ $\sigma.n$ માટે
       $\sFmla{\True}{!B}[\sigma.n] \in \Delta$.
-      આગમન-ધારણા મુજબ $\mSat{M(\Delta)}{!B}[\sigma.n]$.
+      આગમન-પૂર્વધારણા મુજબ $\mSat{M(\Delta)}{!B}[\sigma.n]$.
       $R\sigma(\sigma.n)$ હોવાથી એવું~$\sigma'$ છે કે
       $\mSat{M(\Delta)}{!B}[\sigma']$. આમ
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -212,7 +212,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!B}[\sigma.n] \in \Delta$; એટલે
       $R\sigma\sigma'$ ધરાવતા દરેક
       $\sigma' \in P(\Delta)$ માટે આ વાત સાચી છે.
-      આગમન-ધારણા મુજબ $R\sigma\sigma'$ ધરાવતા એવા દરેક
+      આગમન-પૂર્વધારણા મુજબ $R\sigma\sigma'$ ધરાવતા એવા દરેક
       $\sigma'$ માટે $\mSat/{M(\Delta)}{!B}[\sigma']$.
       તેથી $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
 \end{enumerate}
@@ -220,7 +220,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
 \end{proof}
 
 \begin{prob}
-\olref[nml][tab][cpl]{thm:tableau-completeness}નું પ્રમાણ પૂર્ણ કરો.
+\olref[nml][tab][cpl]{thm:tableau-completeness}ની સાબિતી પૂર્ણ કરો.
 \end{prob}
 
 \begin{cor}
@@ -230,7 +230,7 @@ $\Gamma \Entails !A$ હોય તો $\Gamma \Proves !A$.
 
 \begin{cor}
 \ollabel{cor:weak-completeness}
-બધાં નિદર્શનોમાં $!A$ સત્ય હોય તો $\Proves !A$.
+બધાં નિદર્શોમાં $!A$ સત્ય હોય તો $\Proves !A$.
 \end{cor}
 
 \end{document}

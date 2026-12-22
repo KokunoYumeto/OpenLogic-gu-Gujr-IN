@@ -11,9 +11,9 @@ $\alpha$ની એક નકલ પછી તરત $\beta$ની એક નક�
 \olref[ordinals][basic]{ordinalsaresubsets} મુજબ કાં તો
 $\alpha
 \subseteq \beta$ અથવા $\beta \subseteq \alpha$.)
-તેનો સહજ અર્થ એ છે કે પહેલાં $\alpha$-અનુક્રમના
+તેનો સહજ અર્થ એ છે કે પહેલાં $\alpha$-શ્રેણીના
 પગલાંમાંથી પસાર થઈએ, અને \emph{ત્યાર પછી}
-$\beta$-અનુક્રમમાંથી. મળતો અનુક્રમ સુક્રમિત હશે; તેથી
+$\beta$-શ્રેણીમાંથી. મળતી શ્રેણી સુક્રમિત હશે; તેથી
 \olref[ordinals][ordtype]{thmOrdinalRepresentation}
 મુજબ તે એક (અનન્ય) ક્રમવાચક સંખ્યા સાથે ક્રમ-એકરૂપ
 છે. એ સંખ્યાને $\alpha$ અને $\beta$નો \emph{સરવાળો}
@@ -30,7 +30,7 @@ $A \disjointsum B = (A\times
 \{0\}) \cup (B \times \{1\})$ છે.
 \end{defn}
 
-હવે ક્રમવાચક સંખ્યાઓની જોડીઓ પર એક ક્રમ વ્યાખ્યાયિત
+હવે ક્રમવાચક સંખ્યાઓની જોડો પર એક ક્રમ વ્યાખ્યાયિત
 કરીએ:
 
 \begin{defn}
@@ -72,14 +72,14 @@ $\tuple{\alpha \disjointsum \beta, \rlexless}$ સુક્રમ છે.
 
 \begin{proof}
 $\alpha \disjointsum \beta$ પર $\rlexless$ સંલગ્ન
-છે તે સ્પષ્ટ છે. તે સુઆધારિત છે એમ બતાવવા અરિક્ત
+છે તે સ્પષ્ટ છે. તે સુસ્થાપિત છે એમ બતાવવા અરિક્ત
 $X \subseteq \alpha
 \disjointsum \beta$ નક્કી કરો. $X$માંથી બીજા
-સ્થાનનો ઘટક શક્ય એટલો નાનો હોય એવી જોડીઓનો ઉપગણ
+સ્થાનનો ઘટક શક્ય એટલો નાનો હોય એવી જોડોનો ઉપગણ
 $Y$ લો; એટલે કે
 $Y = \Setabs{\tuple{\gamma, i} \in X}{(\forall \tuple{\delta, j} \in X)i \leq j}$.
 હવે $Y$માંથી પહેલા સ્થાનનો ઘટક સૌથી નાનો હોય એવી
-જોડી પસંદ કરો.
+જોડ પસંદ કરો.
 \end{proof}
 \noindent
 આમ ક્રમવાચક સરવાળાની સરસ સ્પષ્ટ વ્યાખ્યા મળી.
@@ -128,7 +128,7 @@ $f$ લો, જ્યાં $\gamma \in \alpha$ માટે $f(\gamma) =
 હોય. $\delta < \beta$ હોય તો
 $\delta\ordplus 1 < \beta$ પણ છે; તેથી
 $\alpha \ordplus  \delta$ એ
-$\alpha \ordplus  \beta$નો યોગ્ય આરંભિક ખંડ છે.
+$\alpha \ordplus  \beta$નો ઉચિત આરંભિક ખંડ છે.
 આથી $\alpha
 \ordplus  \beta$ એ
 $X = \Setabs{\alpha
@@ -171,7 +171,7 @@ $\alpha, \beta, \gamma$ ક્રમવાચક સંખ્યાઓ હોય
 	\alpha\ordplus \gamma$ હોય, તો $\beta = \gamma$
 	\item\ollabel{ordaddition3} $\alpha \ordplus  (\beta \ordplus
 	\gamma) = (\alpha \ordplus  \beta) \ordplus  \gamma$;
-	એટલે સરવાળો સહયોગી છે
+	એટલે સરવાળો સંગઠિત છે
 	\item\ollabel{ordaddition4} જો $\alpha \leq \beta$ હોય, તો $\alpha
 	\ordplus  \gamma \leq \beta \ordplus \gamma$
 \end{enumerate}
@@ -180,14 +180,14 @@ $\alpha, \beta, \gamma$ ક્રમવાચક સંખ્યાઓ હોય
 \begin{proof}
 અહીં \olref{ordaddition3} સાબિત કરીએ છીએ; બાકીનાં
 સ્વાધ્યાય તરીકે છોડીએ છીએ. $\gamma$ પર સરળ
-અનંતાતીત અનુમાનથી સાબિતી કરીએ, અને
+અનંતાતીત આગમનથી સાબિતી કરીએ, અને
 \olref{ordadditionrecursion} વાપરીએ. $\gamma = 0$
 હોય ત્યારે:
 \[
 (\alpha \ordplus  \beta) \ordplus  0 = \alpha \ordplus  \beta  = \alpha \ordplus  (\beta \ordplus  0)
 \]
-$\gamma = \delta\ordplus 1$ હોય, ત્યારે અનુમાનની
-ધારણા તરીકે $(\alpha
+$\gamma = \delta\ordplus 1$ હોય, ત્યારે આગમન-પૂર્વધારણા
+તરીકે $(\alpha
 \ordplus  \beta) \ordplus  \delta = \alpha \ordplus  (\beta \ordplus
 \delta)$ લો; હવે \olref{ordadditionrecursion} ત્રણ વાર વાપરીએ:
 \begin{align*}
@@ -199,7 +199,7 @@ $\gamma = \delta\ordplus 1$ હોય, ત્યારે અનુમાનન�
 $\gamma$ સીમા ક્રમવાચક સંખ્યા હોય, ત્યારે
 $\delta \in \gamma$ હોય તો $(\alpha \ordplus  \beta) \ordplus  \delta =
 \alpha \ordplus  (\beta \ordplus  \delta)$ એવી
-અનુમાનની ધારણા લો; હવે:
+આગમન-પૂર્વધારણા લો; હવે:
 \begin{align*}
 	(\alpha \ordplus  \beta) \ordplus  \gamma & = \supstrict_{\delta < \gamma}((\alpha \ordplus  \beta) \ordplus  \delta) \\
 	&= \supstrict_{\delta < \gamma}(\alpha \ordplus  (\beta \ordplus  \delta))\\
@@ -218,7 +218,7 @@ $\delta \in \gamma$ હોય તો $(\alpha \ordplus  \beta) \ordplus  \delta 
 સરવાળા જેવો \emph{નથી}.
 
 \begin{prop}\ollabel{ordsumnotcommute}
-ક્રમવાચક સરવાળો {અદલબદલીય નથી};
+ક્રમવાચક સરવાળો {સમક્રમી નથી};
 $1 \ordplus  \omega = \omega <
 \omega \ordplus  1$.
 \end{prop}

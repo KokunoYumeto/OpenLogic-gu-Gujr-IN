@@ -17,7 +17,7 @@
 રૂપાંતરિત કરી
 શકાય છે અને
 ઊલટું પણ.
-પહેલાં, કટ-રહિત
+પહેલાં, કટ-મુક્ત
 \Log{2i}ની
 !!{proof}sનું
 રૂપાંતર સામાન્ય
@@ -112,7 +112,7 @@ $\pi_2$ના
 આવતા
 $x:!A
 \Sequent !A$
-સ્વયંસિદ્ધો પર
+સ્વયંસિદ્ધિઓ પર
 કલમ-જોડીએ છીએ.
 $\delta_1$નો
 અંત મુખ્ય
@@ -120,9 +120,8 @@ $\delta_1$નો
 ધરાવતા
 !!a{introduction}
 નિયમમાં થાય
-અને~$\delta_2$માંનો
-$x:!A \Sequent !A$
-સ્વયંસિદ્ધ
+અને~$\delta_2$માંની
+$x:!A \Sequent !A$ સ્વયંસિદ્ધિ
 !!a{elimination}
 નિયમનું મુખ્ય
 આધારવિધાન હોય,
@@ -150,11 +149,11 @@ $x:!A \Sequent !A$
 તો આ ટાળી શકાય છે.
 
 \Log{N2i}-!!{proof}~$\delta$માં સિક્વન્ટસ્થાનોની યાદી
-$S_1$, \dots,~$S_n$ને \emph{શાખા} કહીએ, જો $S_1$ સ્વયંસિદ્ધ હોય
+$S_1$, \dots,~$S_n$ને \emph{શાખા} કહીએ, જો $S_1$ સ્વયંસિદ્ધિ હોય
 અને જ્યારે પણ $S_i$ કોઈ અનુમાનનું મુખ્ય આધારવિધાન હોય ત્યારે
-$S_{i+1}$ તેનું નિષ્કર્ષ હોય. બીજા
+$S_{i+1}$ તેનો નિષ્કર્ષ હોય. બીજા
 શબ્દોમાં, શાખા
-સ્વયંસિદ્ધોથી
+સ્વયંસિદ્ધિઓથી
 નીચે તરફ
 $\delta$માં
 સિક્વન્ટો અનુસરે
@@ -187,7 +186,7 @@ $\Gamma \Sequent !A$ની
 $\Log{N2c}$ અથવા $\Log{N2i}$-!!{proof}
 હોય, તો
 $\Gamma' \Sequent \Delta$ની
-(કટ-રહિત) $\Log{G2c}$-!!{proof}
+(કટ-મુક્ત) $\Log{G2c}$-!!{proof}
 ($\Log{G2i}$-!!{proof})~$\pi$
 હોય છે. અહીં
 $\Gamma$માંથી
@@ -211,10 +210,10 @@ $\Gamma \Sequent !A$ની
 $\delta$માં
 એકેય અનુમાન
 ન હોય, તો
-તે સ્વયંસિદ્ધ
+તે સ્વયંસિદ્ધિ
 $x:!A \Sequent !A$
 છે અને~$\pi$
-અનુરૂપ સ્વયંસિદ્ધ
+અનુરૂપ સ્વયંસિદ્ધિ
 $!A \Sequent !A$
 છે; અથવા
 $!A
@@ -230,13 +229,13 @@ $\lfalse \Sequent \ $
 \begin{enumerate}
   \item $R$ એ
   !!a{introduction}
-  નિયમ અથવા~\FalseInt
+  નિયમ અથવા~\FalseInt{}
   હોય, તો
   રૂપાંતર
   \olref[nat][tni]{prop:N2-to-G2}ની
   સાબિતીની જેમ
   જ થાય છે
-  અને~\Cut
+  અને~\Cut{}
   જરૂરી નથી.
 
   \item $\delta$નો
@@ -301,7 +300,7 @@ $\lfalse \Sequent \ $
     કે
     \Elim{\lexists}
     એવો હોય
-    કે તેનું
+    કે તેનો
     નિષ્કર્ષ
     !!a{elimination}
     નિયમનું મુખ્ય
@@ -390,8 +389,9 @@ $\lfalse \Sequent \ $
   કે~\Elim{\lexists}નું
   ગૌણ આધારવિધાન
   પણ નથી; તેથી
-  સંદર્ભ-!!{formula}~$x:!D
-  \land !E$
+  $x:!D
+  \land !E$માંનાં
+  સંદર્ભ-!!{formula}s
   આખી મુખ્ય
   શાખામાં યથાવત્
   રહે છે. તેથી
@@ -417,7 +417,7 @@ $\lfalse \Sequent \ $
   \Deduce$x:!D, \Gamma_1 \fCenter !A$
   \DisplayProof
   \]
-  આગમન-પરિકલ્પના
+  આગમન-પૂર્વધારણા
   $\delta_1$ને
   લાગુ પડે છે,
   કારણ કે~$\delta$માં
@@ -426,7 +426,7 @@ $\lfalse \Sequent \ $
   સંખ્યા કરતાં~$1$
   વધુ છે.
 
-  આગમન-પરિકલ્પનાથી
+  આગમન-પૂર્વધારણાથી
   $x:!D, \Gamma_1 \Sequent !A$ની
   \Log{G2i}-!!{proof}~$\pi_1$
   મળે છે.
@@ -477,7 +477,7 @@ $\lfalse \Sequent \ $
   \TrinaryInf$x:!D \lor !E, \Gamma_1, \Gamma_2 \fCenter !A$
   \DisplayProof
   \]
-  આગમન-પરિકલ્પના !!{proof}s~$\delta_1$ અને~$\delta_2$ને લાગુ પડે છે.
+  આગમન-પૂર્વધારણા !!{proof}s~$\delta_1$ અને~$\delta_2$ને લાગુ પડે છે.
   આપણને $!D, \Gamma_1' \Sequent !A$ અને $!E, \Gamma_2' \Sequent !A$ની
   \Log{G2i}-!!{proof}s $\pi_1$ અને $\pi_2$ મળે છે.
   $\LeftR{\lor}$ લાગુ કરીને~$\pi$ મેળવીએ:
@@ -569,7 +569,7 @@ $\lfalse \Sequent \ $
   \Deduce$x:!E, \Gamma_2 \fCenter !A$
   \DisplayProof
   \]
-  આગમન-પરિકલ્પના
+  આગમન-પૂર્વધારણા
   $\delta_1$ અને
   $\delta_2'$ને
   લાગુ પડે છે,
@@ -593,7 +593,7 @@ $\lfalse \Sequent \ $
   $\delta_1$માં
   $0$ અનુમાનો છે.)
 
-  આગમન-પરિકલ્પનાથી $\Gamma_1 \Sequent !D$ની
+  આગમન-પૂર્વધારણાથી $\Gamma_1 \Sequent !D$ની
   \Log{G2i}-!!{proof}~$\pi_1$ અને $!E, \Gamma_1' \Sequent !A$ની
   !!{proof}~$\pi_2$ મળે છે. \LeftR{\lif} લગાવી !!{proof}~$\pi$
   મેળવીએ:
@@ -610,7 +610,6 @@ $\lfalse \Sequent \ $
   \]
   જો $!D$ અથવા $!A \ident \lfalse$ હોય કે બંને હોય,
   તો એક કે બે \RightR{\Weakening} ઉમેરીએ. દાખલા તરીકે,
-  
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -632,7 +631,7 @@ $\lfalse \Sequent \ $
 આવી જ રીતે
 સંભાળી શકાય
 છે અને તેમને
-કસરત તરીકે
+સ્વાધ્યાય તરીકે
 મૂક્યા છે.
 \end{proof}
 

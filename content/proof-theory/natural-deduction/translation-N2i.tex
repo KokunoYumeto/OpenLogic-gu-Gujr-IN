@@ -31,10 +31,10 @@ $\Delta = \emptyset$.
 ઊંચાઈ પર આગમન કરીએ.
 જો~$\delta$ એ
 $x:!A \Sequent !A$
-સ્વયંસિદ્ધ હોય,
+સ્વયંસિદ્ધિ હોય,
 તો~$\pi$ એ અનુરૂપ
 $!A \Sequent !A$
-સ્વયંસિદ્ધ છે;
+સ્વયંસિદ્ધિ છે;
 $!A \ident \lfalse$
 હોય ત્યારે
 $\lfalse \Sequent \ $
@@ -61,7 +61,7 @@ $\lfalse \Sequent \ $
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  આગમન-પરિકલ્પનાથી
+  આગમન-પૂર્વધારણાથી
   $!B, \Gamma' \Sequent !C$ની
   (અથવા~$!C \ident \lfalse$
   હોય તો~$!B, \Gamma'
@@ -88,7 +88,7 @@ $\lfalse \Sequent \ $
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  આગમન-પરિકલ્પનાથી
+  આગમન-પૂર્વધારણાથી
     $\Gamma' \Sequent !C$ની !!a{proof}~$\pi_1$ મળે છે.
     તેમાંથી~$!B$ સાથે
   \LeftR{\Weakening}
@@ -111,7 +111,7 @@ $\lfalse \Sequent \ $
   \DisplayProof
   \]
   અહીં~$\Gamma = \Gamma_1 \cup \Gamma_2$.
-  આગમન-પરિકલ્પનાથી
+  આગમન-પૂર્વધારણાથી
   $\Gamma_1' \Sequent !B \lif !A$ની
   !!{proof}~$\pi_1$
     અને~$\Gamma_2' \Sequent !B$ની !!{proof}~$\pi_2$ મળે છે.
@@ -148,12 +148,12 @@ $\lfalse \Sequent \ $
   આ ભેદ દૂર કરી શકાય.
 
     જો~$!A \ident \lfalse$ હોય, તો~$\delta_2$ પર
-    આગમન-પરિકલ્પના લગાવતાં $\Gamma_2' \Sequent \ $ની
+    આગમન-પૂર્વધારણા લગાવતાં $\Gamma_2' \Sequent \ $ની
     !!a{proof} મળે છે. તેમાંથી યોગ્ય \LeftR{\Weakening}
     અનુમાનો અને~$!A$ સાથે એક \RightR{\Weakening} ઉમેરીને
     !!{proof}~$\pi$ મેળવી શકાય છે.
 \item જો~$R$ એ
-\FalseCl હોય,
+\FalseCl{} હોય,
 તો~$\delta$નો
 અંત આ રીતે થાય છે:
   \[
@@ -164,7 +164,7 @@ $\lfalse \Sequent \ $
   \UnaryInf$\Gamma \fCenter !A$
   \DisplayProof
   \]
-  આગમન-પરિકલ્પનાથી
+  આગમન-પૂર્વધારણાથી
   $\lnot !A,
   \Gamma' \Sequent \ $ની
   !!a{proof}~$\pi_1$

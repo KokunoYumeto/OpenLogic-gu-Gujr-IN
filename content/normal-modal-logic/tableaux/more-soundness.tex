@@ -10,9 +10,9 @@
       
 \olsection{વધારાના નિયમોની યથાર્થતા}
 
-નિયમને નિદર્શનોના કોઈ વર્ગ માટે યથાર્થ ત્યારે કહીએ જ્યારે
-!!a{tableau}ની કોઈ શાખા તે વર્ગના નિદર્શનમાં સંતોષ્ય હોય ત્યારે
-નિયમ લાગુ કરવાથી મળતી શાખા પણ તે વર્ગના નિદર્શનમાં સંતોષ્ય હોય.
+નિયમને નિદર્શોના કોઈ વર્ગ માટે યથાર્થ ત્યારે કહીએ જ્યારે
+!!a{tableau}ની કોઈ શાખા તે વર્ગના નિદર્શમાં સંતોષ્ય હોય ત્યારે
+નિયમ લાગુ કરવાથી મળતી શાખા પણ તે વર્ગના નિદર્શમાં સંતોષ્ય હોય.
 
 \begin{prop}
   \ollabel{prop:soundness-T} 
@@ -20,14 +20,14 @@
   \iftag{notprvBox,notprvDiamond}{}{ અને }%
   \iftag{prvDiamond}{\Ax{T}$\Diamond$}{}
   \iftag{notprvBox,notprvDiamond}{નિયમ}{નિયમો}
-  સ્વવાચક નિદર્શનો માટે યથાર્થ છે.
+  સ્વવાચક નિદર્શો માટે યથાર્થ છે.
 \end{prop}
 
 \begin{proof}
 \begin{tagenumerate}{prvBox,prvDiamond}
 \tagitem{prvBox}{$\sFmla{\True}{\Box !B}[\sigma] \in \Gamma$ને
   T$\Box$ લાગુ કરીને શાખા વિસ્તારીએ:
-  \iftag{probBox}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
+  \iftag{probBox}{સ્વાધ્યાય.}{તેનાથી શાખા પર નવું !!{signed
       formula}~$\sFmla{\True}{!B}[\sigma]$ મળે છે. ધારો કે
     $\mSat{M}{\Gamma}[f]$, ખાસ કરીને $\mSat{M}{\Box
       !B}[f(\sigma)]$. $R$ સ્વવાચક હોવાથી
@@ -36,7 +36,7 @@
     સંતોષે છે.}}{}
 \tagitem{prvDiamond}{$\sFmla{\False}{\Diamond !B}[\sigma]
   \in \Gamma$ને T$\Diamond$ લાગુ કરીને શાખા વિસ્તારીએ:
-  \iftag{probDiamond}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
+  \iftag{probDiamond}{સ્વાધ્યાય.}{તેનાથી શાખા પર નવું !!{signed
       formula}~$\sFmla{\False}{!B}[\sigma]$ મળે છે. ધારો કે
     $\mSat{M}{\Gamma}[f]$, ખાસ કરીને $\mSat/{M}{\Diamond
       !B}[f(\sigma)]$. $R$ સ્વવાચક હોવાથી
@@ -48,7 +48,7 @@
 
 \tagprob{probBox,probDiamond}
 \begin{prob}
-  \olref[nml][tab][msn]{prop:soundness-T}નું પ્રમાણ પૂર્ણ કરો.
+  \olref[nml][tab][msn]{prop:soundness-T}ની સાબિતી પૂર્ણ કરો.
 \end{prob}
 \tagendprob
 
@@ -58,7 +58,7 @@
   \iftag{notprvBox,notprvDiamond}{}{ અને }%
   \iftag{prvDiamond}{\Ax{D}$\Diamond$}{}
   \iftag{notprvBox,notprvDiamond}{નિયમ}{નિયમો}
-  સિરિયલ નિદર્શનો માટે યથાર્થ છે.
+  સિરિયલ નિદર્શો માટે યથાર્થ છે.
 \end{prop}
 
 \begin{proof}
@@ -66,7 +66,7 @@
 \tagitem{prvBox}{D$\Box$ને
   $\sFmla{\True}{\Box !B}[\sigma] \in \Gamma$ પર લાગુ કરીને
   શાખા વિસ્તારીએ:
-  \iftag{probBox}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
+  \iftag{probBox}{સ્વાધ્યાય.}{તેનાથી શાખા પર નવું !!{signed
       formula}~$\sFmla{\True}{\Diamond !B}[\sigma]$ મળે છે.
     ધારો કે $\mSat{M}{\Gamma}[f]$, ખાસ કરીને
     $\mSat{M}{\Box !B}[f(\sigma)]$. $R$ સિરિયલ હોવાથી એવું
@@ -77,7 +77,7 @@
 \tagitem{prvDiamond}{D$\Diamond$ને
   $\sFmla{\False}{\Diamond !B}[\sigma] \in \Gamma$ પર લાગુ
   કરીને શાખા વિસ્તારીએ:
-  \iftag{probDiamond}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
+  \iftag{probDiamond}{સ્વાધ્યાય.}{તેનાથી શાખા પર નવું !!{signed
       formula}~$\sFmla{\False}{\Box !B}[\sigma]$ મળે છે.
     ધારો કે $\mSat{M}{\Gamma}[f]$, ખાસ કરીને
     $\mSat/{M}{\Diamond !B}[f(\sigma)]$. $R$ સિરિયલ હોવાથી
@@ -90,7 +90,7 @@
 
 \tagprob{probBox,probDiamond}
 \begin{prob}
-  \olref[nml][tab][msn]{prop:soundness-D}નું પ્રમાણ પૂર્ણ કરો.
+  \olref[nml][tab][msn]{prop:soundness-D}ની સાબિતી પૂર્ણ કરો.
 \end{prob}
 \tagendprob
 
@@ -100,7 +100,7 @@
   \iftag{notprvBox,notprvDiamond}{}{ અને }%
   \iftag{prvDiamond}{\Ax{B}$\Diamond$}{}
   \iftag{notprvBox,notprvDiamond}{નિયમ}{નિયમો}
-  સંમિત નિદર્શનો માટે યથાર્થ છે.
+  સંમિત નિદર્શો માટે યથાર્થ છે.
 \end{prop}
 
 \begin{proof}
@@ -108,7 +108,7 @@
 \tagitem{prvBox}{B$\Box$ને
   $\sFmla{\True}{\Box !B}[\sigma.n] \in \Gamma$ પર લાગુ કરીને
   શાખા વિસ્તારીએ:
-  \iftag{probBox}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
+  \iftag{probBox}{સ્વાધ્યાય.}{તેનાથી શાખા પર નવું !!{signed
       formula}~$\sFmla{\True}{!B}[\sigma]$ મળે છે. ધારો કે
     $\mSat{M}{\Gamma}[f]$, ખાસ કરીને $\mSat{M}{\Box
       !B}[f(\sigma.n)]$. $f$ એ શાખાના ઉપસર્ગોનું
@@ -120,7 +120,7 @@
 \tagitem{prvDiamond}{B$\Diamond$ને
   $\sFmla{\False}{\Diamond !B}[\sigma.n] \in \Gamma$ પર લાગુ
   કરીને શાખા વિસ્તારીએ:
-  \iftag{probDiamond}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
+  \iftag{probDiamond}{સ્વાધ્યાય.}{તેનાથી શાખા પર નવું !!{signed
       formula}~$\sFmla{\False}{!B}[\sigma]$ મળે છે. ધારો કે
     $\mSat{M}{\Gamma}[f]$, ખાસ કરીને $\mSat/{M}{\Diamond
       !B}[f(\sigma.n)]$. $f$ એ શાખાના ઉપસર્ગોનું
@@ -134,7 +134,7 @@
 
 \tagprob{probBox,probDiamond}
 \begin{prob}
-  \olref[nml][tab][msn]{prop:soundness-B}નું પ્રમાણ પૂર્ણ કરો.
+  \olref[nml][tab][msn]{prop:soundness-B}ની સાબિતી પૂર્ણ કરો.
 \end{prob}
 \tagendprob
 
@@ -144,7 +144,7 @@
   \iftag{notprvBox,notprvDiamond}{}{ અને }%
   \iftag{prvDiamond}{\Ax{4}$\Diamond$}{}
   \iftag{notprvBox,notprvDiamond}{નિયમ}{નિયમો}
-  પરંપરિત નિદર્શનો માટે યથાર્થ છે.
+  પરંપરિત નિદર્શો માટે યથાર્થ છે.
 \end{prop}
 
 \begin{proof}
@@ -152,7 +152,7 @@
 \tagitem{prvBox}{4$\Box$ને
   $\sFmla{\True}{\Box !B}[\sigma] \in \Gamma$ પર લાગુ કરીને
   શાખા વિસ્તારીએ:
-  \iftag{probBox}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
+  \iftag{probBox}{સ્વાધ્યાય.}{તેનાથી શાખા પર નવું !!{signed
       formula}~$\sFmla{\True}{\Box!B}[\sigma.n]$ મળે છે.
     ધારો કે $\mSat{M}{\Gamma}[f]$, ખાસ કરીને
     $\mSat{M}{\Box !B}[f(\sigma)]$. $f$ એ શાખાના
@@ -167,7 +167,7 @@
 \tagitem{prvDiamond}{4$\Diamond$ને
   $\sFmla{\False}{\Diamond !B}[\sigma] \in \Gamma$ પર લાગુ
   કરીને શાખા વિસ્તારીએ:
-  \iftag{probDiamond}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
+  \iftag{probDiamond}{સ્વાધ્યાય.}{તેનાથી શાખા પર નવું !!{signed
       formula}~$\sFmla{\False}{\Diamond!B}[\sigma.n]$ મળે છે.
     ધારો કે $\mSat{M}{\Gamma}[f]$, ખાસ કરીને
     $\mSat/{M}{\Diamond !B}[f(\sigma)]$. $f$ એ શાખાના
@@ -184,7 +184,7 @@
 
 \tagprob{probBox,probDiamond}
 \begin{prob}
-  \olref[nml][tab][msn]{prop:soundness-4}નું પ્રમાણ પૂર્ણ કરો.
+  \olref[nml][tab][msn]{prop:soundness-4}ની સાબિતી પૂર્ણ કરો.
 \end{prob}
 \tagendprob
 
@@ -194,7 +194,7 @@
   \iftag{notprvBox,notprvDiamond}{}{ અને }%
   \iftag{prvDiamond}{\Ax{4r}$\Diamond$}{}
   \iftag{notprvBox,notprvDiamond}{નિયમ}{નિયમો}
-  યુક્લિડિયન નિદર્શનો માટે યથાર્થ છે.
+  યુક્લિડિયન નિદર્શો માટે યથાર્થ છે.
 \end{prop}
 
 \begin{proof}
@@ -202,7 +202,7 @@
 \tagitem{prvBox}{4r$\Box$ને
   $\sFmla{\True}{\Box !B}[\sigma.n] \in \Gamma$ પર લાગુ કરીને
   શાખા વિસ્તારીએ:
-  \iftag{probBox}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
+  \iftag{probBox}{સ્વાધ્યાય.}{તેનાથી શાખા પર નવું !!{signed
       formula}~$\sFmla{\True}{\Box!B}[\sigma]$ મળે છે. ધારો કે
     $\mSat{M}{\Gamma}[f]$, ખાસ કરીને $\mSat{M}{\Box
       !B}[f(\sigma.n)]$. $f$ એ શાખાના ઉપસર્ગોનું
@@ -216,7 +216,7 @@
 \tagitem{prvDiamond}{4r$\Diamond$ને
   $\sFmla{\False}{\Diamond !B}[\sigma.n] \in \Gamma$ પર લાગુ
   કરીને શાખા વિસ્તારીએ:
-  \iftag{probDiamond}{અભ્યાસપ્રશ્ન.}{તેનાથી શાખા પર નવું !!{signed
+  \iftag{probDiamond}{સ્વાધ્યાય.}{તેનાથી શાખા પર નવું !!{signed
       formula}~$\sFmla{\True}{\Box!B}[\sigma]$ મળે છે.
     ધારો કે $\mSat{M}{\Gamma}[f]$, ખાસ કરીને
     $\mSat/{M}{\Diamond !B}[f(\sigma.n)]$.
@@ -233,13 +233,13 @@
 
 \tagprob{probBox,probDiamond}
 \begin{prob}
-  \olref[nml][tab][msn]{prop:soundness-4r}નું પ્રમાણ પૂર્ણ કરો.
+  \olref[nml][tab][msn]{prop:soundness-4r}ની સાબિતી પૂર્ણ કરો.
 \end{prob}
 \tagendprob
 
 \begin{cor}
 \ollabel{cor:soundness-logics} \olref[mru]{tab:logics-rules}માં
-આપેલી !!{tableau} પ્રણાલીઓ નિદર્શનોના અનુરૂપ વર્ગો માટે
+આપેલાં !!{tableau} તંત્રો નિદર્શોના અનુરૂપ વર્ગો માટે
 યથાર્થ છે.
 \end{cor}
 

@@ -9,7 +9,7 @@
 \olfileid[gu]{inc}{tcp}{ins}
 
 \olsection{$\Th{Q}$માં સાબિત અને નકારી શકાય એવાં વાક્યો
-  સંગણનીય રીતે અવિભાજ્ય છે}
+  સંગણનીય રીતે અપૃથક્કરણીય છે}
 
 $\Th{\bar Q}$ એ એવાં
 વાક્યોનો ગણ માનો કે જેના
@@ -19,7 +19,7 @@ $\Th{\bar Q} = \Setabs{!A}{\Th{Q} \Proves
   \lnot !A}$.
 યાદ રાખો કે વિચ્છિન્ન
 ગણો $A$ અને $B$ને
-સંગણનીય રીતે અવિભાજ્ય
+સંગણનીય રીતે અપૃથક્કરણીય
 ત્યારે કહીએ જ્યારે એવો
 સંગણનીય ગણ~$C$ ન હોય
 કે $A \subseteq C$ અને
@@ -28,7 +28,7 @@ $B \subseteq \Complement{C}$.
 \begin{lem}
 $\Th{Q}$ અને
 $\Th{\bar Q}$ સંગણનીય
-રીતે અવિભાજ્ય છે.
+રીતે અપૃથક્કરણીય છે.
 \end{lem}
 
 \begin{proof}
@@ -37,11 +37,11 @@ $\Th{\bar Q}$ સંગણનીય
 અને $\Th{\bar Q} \subseteq \Complement{C}$.
 $R(x,y)$ સંબંધ નીચે મુજબ લો:
 \begin{quote}
-$x$ એ $u$ સિવાય કોઈ મુક્ત ચલ ન ધરાવતા સૂત્ર $!D(u)$નો
-સંકેત છે અને $!D(\num y)$
+$x$ એ સૂત્ર $!D(u)$નો
+કોડ છે અને $!D(\num y)$
 એ $C$માં છે.
 \end{quote}
-$R(x,y)$ સાર્વત્રિક
+$R(x,y)$ સર્વવ્યાપી
 સંગણનીય સંબંધ છે એમ
 બતાવીને વિરોધાભાસ
 મેળવીશું.
@@ -51,17 +51,17 @@ $R(x,y)$ સાર્વત્રિક
 $!D_S(u)$ નિરૂપે છે.
 ત્યારે
 \begin{eqnarray*}
-S(n) & \lif & \Th{Q} \Proves !D_S(n) \\
-& \lif & !D_S(n) \in C
+S(\num n) & \lif & \Th{Q} \Proves !D_S(\num n) \\
+& \lif & !D_S(\num n) \in C
 \end{eqnarray*}
 અને
 \begin{eqnarray*}
-\lnot S(n) & \lif & \Th{Q} \Proves \lnot !D_S(n) \\
-& \lif & !D_S(n) \in \Th{\bar Q} \\
-& \lif & !D_S(n) \not\in C
+\lnot S(\num n) & \lif & \Th{Q} \Proves \lnot !D_S(\num n) \\
+& \lif & !D_S(\num n) \in \Th{\bar Q} \\
+& \lif & !D_S(\num n) \not\in C
 \end{eqnarray*}
 આથી $S(y)$ એ
-$R(\Gn{!D_S(u)},y)$ની
+$R(\#(!D_S(\num u)),y)$ની
 સમકક્ષ છે.
 \end{proof}
 

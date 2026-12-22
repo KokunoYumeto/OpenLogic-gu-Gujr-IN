@@ -7,26 +7,26 @@
 \begin{document}
 
 \olfileid[gu]{mod}{mar}{mdq}
-\section{$\Th{Q}$ના નિદર્શો}
+\section{$\Th{Q}$નાં નિદર્શો}
 
 \begin{explain}
 આપણે જાણીએ છીએ કે એવી અપ્રમાણભૂત !!{structure}s છે જે
 $\Struct{N}$ જેટલાં જ !!{sentence}sને સત્ય બનાવે છે, એટલે કે જે
-$\Th{TA}$ના નિદર્શો છે. $\Sat{N}{\Th{Q}}$ હોવાથી $\Th{TA}$નો દરેક
-નિદર્શ $\Th{Q}$નો પણ નિદર્શ છે. $\Th{Q}$, $\Th{TA}$ કરતાં ઘણો
-નિર્બળ છે; દાખલા તરીકે,
+$\Th{TA}$નાં નિદર્શો છે. $\Sat{N}{\Th{Q}}$ હોવાથી $\Th{TA}$નું દરેક
+નિદર્શ $\Th{Q}$નું પણ નિદર્શ છે. $\Th{Q}$, $\Th{TA}$ કરતાં ઘણો
+નબળો છે; દાખલા તરીકે,
 $\Th{Q}\Proves/\lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]$.
-નિર્બળ સિદ્ધાંતોને સંતોષવા વધુ સહેલા છે: તેમને વધુ નિદર્શો હોય છે.
-દાખલા તરીકે, $\Th{Q}$ને એવા નિદર્શો છે જે
+નબળા સિદ્ધાંતોને સંતોષવા વધુ સહેલા છે: તેમને વધુ નિદર્શો હોય છે.
+દાખલા તરીકે, $\Th{Q}$ને એવાં નિદર્શો છે જે
 $\lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]$ને અસત્ય બનાવે છે, પરંતુ
-એ નિદર્શો $\Th{TA}$ના કે $\Th{PA}$ના નિદર્શો પણ હોઈ શકે નહિ.
-$\Th{Q}$ના નિદર્શો સાપેક્ષ રીતે સરળ પણ છે: આપણે તેમને સ્પષ્ટપણે
+એ નિદર્શો $\Th{TA}$નાં કે $\Th{PA}$નાં નિદર્શો પણ હોઈ શકે નહીં.
+$\Th{Q}$નાં નિદર્શો સાપેક્ષ રીતે સરળ પણ છે: આપણે તેમને સ્પષ્ટપણે
 નિર્દિષ્ટ કરી શકીએ છીએ.
 \end{explain}
 
 \begin{ex}
 \ollabel{ex:model-K-of-Q}
-$\Domain{K}=\Nat\cup\{a\}$ અને નીચેનાં અર્થઘટનો ધરાવતી
+પ્રદેશ $\Domain{K}=\Nat\cup\{a\}$ અને નીચેનાં અર્થઘટનો ધરાવતી
 !!{structure}~$\Struct{K}$ વિચારો:
 \begin{align*}
   \Assign{\Obj{0}}{K} & = 0\\
@@ -53,10 +53,10 @@ $\Domain{K}=\Nat\cup\{a\}$ અને નીચેનાં અર્થઘટન
 $\Sat{K}{\Th{Q}}$ બતાવવા $\Th{Q}$ની બધી સ્વયંસિદ્ધિઓ
 $\Struct{K}$માં સત્ય છે તે ચકાસવું પડે. સગવડ માટે
 $\Assign{\prime}{K}(x)$ને $x^\nssucc$ ($\Struct{K}$માં $x$નો
-``ઉત્તરગામી''), $\Assign{+}{K}(x,y)$ને $x\nsplus y$
+``અનુગામી''), $\Assign{+}{K}(x,y)$ને $x\nsplus y$
 ($\Struct{K}$માં $x$ અને~$y$નો ``સરવાળો''),
 $\Assign{\times}{K}(x,y)$ને $x\nstimes y$ ($\Struct{K}$માં $x$ અને
-~$y$નો ``ગુણાકાર''), અને
+$y$નો ``ગુણાકાર''), અને
 $\tuple{x,y}\in\Assign{<}{K}$ને $x\nsless y$ લખીએ. આ સંક્ષેપો વડે
 $\Struct{K}$ની ક્રિયાઓ વધુ સ્પષ્ટ રીતે આ પ્રમાણે આપી શકાય છે:
 \[
@@ -88,7 +88,7 @@ $n$, $m\in\Nat$ માટે $n\nsless m$ ત્યારે અને માત
 
 $\nssucc$ !!{injective} હોવાથી
 $\Sat{K}{\lforall[x][\lforall[y][(\eq[x'][y']\lif\eq[x][y])]]}$.
-$\Struct{K}$માં $0$ કોઈ $\nssucc$-ઉત્તરગામી નથી, તેથી
+$\Struct{K}$માં $0$ કોઈ $\nssucc$-અનુગામી નથી, તેથી
 $\Sat{K}{\lforall[x][\eq/[\Obj 0][x']]}$. દરેક $n>0$ માટે
 $n=(n-1)^\nssucc$ અને $a=a^\nssucc$ હોવાથી
 $\Sat{K}{\lforall[x][(\eq[x][\Obj 0]\lor
@@ -112,9 +112,9 @@ $\Sat{K}{\lforall[x][\lforall[y][\eq[(x+y')][(x+y)']]]}$ થોડું વધ�
 $a\nsplus z=a$ હોવાથી તરત $a\nsplus a^\nssucc=a$ કહી શકાય. બાકીની
 સ્વયંસિદ્ધિઓ પણ આ જ રીતે ચકાસી શકાય છે.
 
-આથી $\Struct{K}$, $\Th{Q}$નો નિદર્શ છે. તેનો ``સરવાળો''~$\nsplus$
-ક્રમવિનિમેય પણ છે. પરંતુ $\Struct{N}$માં સત્ય અને $\Struct{K}$માં
-અસત્ય એવા બીજા વાક્યો છે, અને ઊલટું પણ. દાખલા તરીકે, $a\nsless a$,
+આથી $\Struct{K}$, $\Th{Q}$નું નિદર્શ છે. તેનો ``સરવાળો''~$\nsplus$
+સમક્રમી પણ છે. પરંતુ $\Struct{N}$માં સત્ય અને $\Struct{K}$માં
+અસત્ય એવાં બીજાં વાક્યો છે, અને ઊલટું પણ. દાખલા તરીકે, $a\nsless a$,
 તેથી $\Sat{K}{\lexists[x][x<x]}$ અને
 $\Sat/{K}{\lforall[x][\lnot x<x]}$. આ બતાવે છે કે
 $\Th{Q}\Proves/\lforall[x][\lnot x<x]$.
@@ -133,7 +133,7 @@ $\Struct{N}$માં સત્ય પરંતુ $\Struct{K}$માં અસ�
 \end{prob}
 
 \begin{ex}
-\ollabel{ex:model-L-of-Q} $\Domain{L}=\Nat\cup\{a,b\}$ અને નીચેના
+\ollabel{ex:model-L-of-Q} પ્રદેશ $\Domain{L}=\Nat\cup\{a,b\}$ અને નીચેના
 કોષ્ટકોથી આપેલાં અર્થઘટનો $\Assign{\prime}{L}=\nssucc$,
 $\Assign{+}{L}=\nsplus$ ધરાવતી !!{structure}~$\Struct{L}$ વિચારો:
 \[
@@ -153,9 +153,9 @@ $\Assign{+}{L}=\nsplus$ ધરાવતી !!{structure}~$\Struct{L}$ વિચ�
   b & b & b & a
 \end{array}
 \]
-$\nssucc$ !!{injective} છે, $0$ તેના પરાસમાં નથી અને
-$0$ સિવાયનો દરેક $x\in\Domain{L}$ તેના પરાસમાં છે; તેથી
-$!Q_1$--$!Q_3$, $\Struct{L}$માં સત્ય છે. દરેક~$x$ માટે
+$\nssucc$ !!{injective} છે, $0$ તેના વિસ્તારમાં નથી અને
+$0$ સિવાયનો દરેક $x\in\Domain{L}$ તેના વિસ્તારમાં છે; તેથી
+સ્વયંસિદ્ધિઓ $!Q_1$--$!Q_3$, $\Struct{L}$માં સત્ય છે. દરેક~$x$ માટે
 $x\nsplus0=x$, તેથી $!Q_4$ પણ સત્ય છે. $!Q_5$ માટે
 $x\nsplus y^\nssucc$ અને $(x\nsplus y)^\nssucc$ વિચારો. જો $x$ અને
 $y$ બંને પ્રમાણભૂત હોય, તો તેઓ સમાન છે, કારણ કે ત્યારે $\nssucc$ અને
@@ -172,7 +172,6 @@ $y$ બંને અપ્રમાણભૂત હોય, તો ચાર ક�
 & n\nsplus a^\nssucc=n\nsplus a=b=b^\nssucc=(n\nsplus a)^\nssucc\\
 & n\nsplus b^\nssucc=n\nsplus b=a=a^\nssucc=(n\nsplus b)^\nssucc
 \end{align*}
-
 તેથી $\Sat{L}{!Q_5}$. પરંતુ $a\nsplus0\neq0\nsplus a$, તેથી
 $\Sat/{L}{\lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]}$.
 \end{ex}
@@ -191,21 +190,21 @@ $\Sat/{L}{\lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]}$.
 
 \begin{prob}
 \olref[mod][mar][mdq]{ex:model-L-of-Q}ની $\Struct{L}$માં
-$a^\nssucc=a$ અને $b^\nssucc=b$. શું $\Th{Q}$નો એવો નિદર્શ છે જેમાં
+$a^\nssucc=a$ અને $b^\nssucc=b$. શું $\Th{Q}$નું એવું નિદર્શ છે જેમાં
 $a^\nssucc=b$ અને $b^\nssucc=a$?
 \end{prob}
 
 \begin{explain}
-આપણે $\Th{Q}$ના એવા નિદર્શો સ્પષ્ટપણે રચ્યા છે જેમાં અપ્રમાણભૂત
+આપણે $\Th{Q}$નાં એવાં નિદર્શો સ્પષ્ટપણે રચ્યાં છે જેમાં અપ્રમાણભૂત
 !!{element}s પ્રમાણભૂત ઘટકોની ``પાર'' રહે છે. હકીકતમાં, સ્વયંસિદ્ધિઓ
 આટલું તો માગે જ છે. અપ્રમાણભૂત !!{element}~$x$, ${}\nsless0$ હોઈ શકે
-નહિ, કારણ કે $\Th{Q}\Proves\lforall[x][\lnot x<0]$
+નહીં, કારણ કે $\Th{Q}\Proves\lforall[x][\lnot x<0]$
 (\olref[inc][req][min]{lem:less-zero} જુઓ). વળી, દરેક~$n$ માટે
 $\Th{Q}\Proves\lforall[x][(x<\num{n}'\lif
 (\eq[x][\num{0}]\lor\eq[x][\num{1}]\lor\dots\lor
 \eq[x][\num{n}]))]$
 (\olref[inc][req][min]{lem:less-nsucc}); તેથી કોઈ પણ $n>0$ માટે
-$a\nsless n$ હોઈ શકે નહિ.
+$a\nsless n$ હોઈ શકે નહીં.
 \end{explain}
 
 \end{document}

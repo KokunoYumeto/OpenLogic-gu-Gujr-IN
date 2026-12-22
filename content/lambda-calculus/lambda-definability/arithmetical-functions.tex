@@ -7,23 +7,23 @@
 \begin{document}
 
 \olfileid[gu]{lam}{rep}{arf}
-\olsection{\usetoken{S}{lambda definable} અંકગણિતીય વિધેયો}
+\olsection{\usetoken{S}{lambda definable} અંકગણિતીય ફલનો}
 
 \begin{prop}
   \ollabel{prop:succ-ld}
-  અનુગામી વિધેય~$\Succ$ !!{lambda definable} છે.
+  અનુગામી ફલન~$\Succ$ !!{lambda definable} છે.
 \end{prop}
 
 \begin{proof}
-અનુગામી વિધેયને !!{lambda define} કરતું એક પદ આ છે:
+અનુગામી ફલનને !!{lambda define} કરતું એક પદ આ છે:
 \begin{align*}
   \fn{Succ} & \ident \lambd[a][\lambd[fx][f ({a} f x)]].
   \intertext{આપણી રૂઢિ અનુસાર આ નીચેના પદનું ટૂંકું સ્વરૂપ છે:}
   \fn{Succ} & \ident \lambd[a][\lambd[f][\lambd[x][(f (({a} f) x))]]].
-  \intertext{$\fn{Succ}$ આર્ગ્યુમેન્ટ તરીકે સંખ્યા~$a$ લેતું વિધેય છે
-    અને તેનું મૂલ્ય બીજું વિધેય $\lambd[fx][f ({a}
-      f x)]$ છે. એ વિધેય પોતે ચર્ચ અંક નથી. જોકે,
-    આર્ગ્યુમેન્ટ~$a$ ચર્ચ અંક હોય તો પરિણામ ચર્ચ અંકમાં
+  \intertext{$\fn{Succ}$ આર્ગ્યુમેન્ટ તરીકે સંખ્યા~$a$ લેતું ફલન છે
+    અને તેનું મૂલ્ય બીજું ફલન $\lambd[fx][f ({a}
+      f x)]$ છે. એ ફલન પોતે ચર્ચ અંકપદ નથી. જોકે,
+    આર્ગ્યુમેન્ટ~$a$ ચર્ચ અંકપદ હોય તો પરિણામ ચર્ચ અંકપદમાં
     લઘુકૃત થાય છે. જુઓ:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
@@ -52,12 +52,12 @@
   \begin{align*}
     \fn{Succ}' & \ident \lambd[{n}][\lambd[fx][{n} f (f x)]]
   \end{align*}
-  અનુગામી વિધેયને !!{lambda define} કરે છે. કેમ, તે સમજાવો.
+  અનુગામી ફલનને !!{lambda define} કરે છે. કેમ, તે સમજાવો.
 \end{prob}
 
 \begin{prop}
   \ollabel{prop:add-ld}
-  સરવાળાનું વિધેય~$\Add$ !!{lambda definable} છે.
+  સરવાળાનું ફલન~$\Add$ !!{lambda definable} છે.
 \end{prop}
 
 \begin{proof}
@@ -66,28 +66,28 @@
   \fn{Add} & \ident \lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]]
 \intertext{અથવા વૈકલ્પિક રીતે,}
   \fn{Add}' & \ident \lambd[{a}{b}][{a}\, \fn{Succ} \, {b}].
-\intertext{પહેલું પદ આ રીતે કામ કરે છે: $\fn{Add}$ પહેલાં
+\intertext{પહેલો સરવાળો આ રીતે કામ કરે છે: $\fn{Add}$ પહેલાં
   બે સંખ્યાઓ ${a}$ અને ${b}$ લે છે. પરિણામે મળતું
-  વિધેય $f$ અને~$x$ લે છે તથા $af(bfx)$ આપે છે.
-  $a$ અને~$b$ ચર્ચ અંકો $\num{n}$ અને~$\num{m}$
+  ફલન $f$ અને~$x$ લે છે તથા $af(bfx)$ આપે છે.
+  $a$ અને~$b$ ચર્ચ અંકપદો $\num{n}$ અને~$\num{m}$
   હોય તો આ $f^{n+m}(x)$માં લઘુકૃત થાય છે;
-  એ $f^{n}(f^{m}(x))$ જેટલું જ છે. પગલે પગલે:}
+  એ $f^{n}(f^{m}(x))$ સાથે અભિન્ન છે. અથવા, ધીમે ધીમે:}
   (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
   & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
   & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{સરવાળાનું બીજું નિરૂપણ $\fn{Add'}$ જુદી રીતે
-  કામ કરે છે. બે ચર્ચ અંકો $\num{n}$ અને
+  કામ કરે છે: બે ચર્ચ અંકપદો $\num{n}$ અને
   $\num{m}$ પર લાગુ કરીએ તો}
 \fn{Add}' \num n \,\num m
 & \redone \num{n}\, \fn{Succ}\, \num{m}.
-\intertext{પરંતુ $\num{n} f x$ હંમેશા $f^n(x)$માં
+\intertext{પરંતુ $\num{n} f x$ હંમેશાં $f^n(x)$માં
   લઘુકૃત થાય છે. તેથી}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
-અને $\fn{Succ}$ અનુગામી વિધેયને !!{lambda define}
+અને $\fn{Succ}$ અનુગામી ફલનને !!{lambda define}
 કરે છે તથા~$m$ પર તેને~$n$ વાર લાગુ કરીએ તો
-$n+m$ મળે છે; તેથી આખું પદ~$\num{n+m}$માં
+$n+m$ મળે છે; તેથી આ પણ~$\num{n+m}$માં
 લઘુકૃત થાય છે.
 \end{proof}
 
@@ -101,16 +101,16 @@ $n+m$ મળે છે; તેથી આખું પદ~$\num{n+m}$માં
 
 \begin{proof}
 આ પદ કેવી રીતે કામ કરે છે તે જોવા $\fn{Mult}$ને ચર્ચ
-અંકો $\num{n}$ અને $\num{m}$ પર લાગુ કરીએ:
+અંકપદો $\num{n}$ અને $\num{m}$ પર લાગુ કરીએ:
 $\fn{Mult} \, \num{n} \, \num{m}$નું લઘુકરણ
 $\lambd[fx][\num{n}(\num{m}\, f)x]$માં થાય છે.
-$\num{m} f$ એવું વિધેય દર્શાવે છે જે પોતાના
+$\num{m} f$ એવું ફલન દર્શાવે છે જે પોતાના
 આર્ગ્યુમેન્ટ પર~$f$ને $m$ વાર લાગુ કરે છે. તેથી
 $\num{n} (\num{m} f) x$ એ ``$f$ને $m$
-વાર લાગુ કરો'' એવા વિધેયને જ~$x$ પર $n$ વાર
+વાર લાગુ કરો'' એવા ફલનને જ~$x$ પર $n$ વાર
 લાગુ કરે છે. બીજા શબ્દોમાં, $f$ને~$x$ પર
 $n\cdot m$ વાર લાગુ કરીએ છીએ. પરિણામે મળતું
-સામાન્ય સ્વરૂપ ચર્ચ અંક~$\num{nm}$ જ છે.
+સામાન્ય સ્વરૂપ ચર્ચ અંકપદ~$\num{nm}$ જ છે.
 \end{proof}
 
 \begin{editorial}
@@ -123,7 +123,7 @@ $\eta$-લઘુકરણ વડે આ પદને હજી વધુ સર�
 \end{editorial}
 
 \begin{prop}\ollabel{prop:mult-exp-ld}
-ગુણાકાર અને ઘાતાંક આ પદો વડે !!{lambda define} કરી શકાય છે:
+ગુણાકાર અને ઘાતક્રિયા આ પદો વડે !!{lambda define} કરી શકાય છે:
 \begin{align*}
   \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ અને}\\
   \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
@@ -131,28 +131,28 @@ $\eta$-લઘુકરણ વડે આ પદને હજી વધુ સર�
 \end{prop}
 
 \begin{proof}
-  કસરત.
+  સ્વાધ્યાય.
 \end{proof}
 
 \begin{prob}
-\olref{prop:mult-exp-ld}માં આપેલી ગુણાકાર અને ઘાતાંકની વ્યાખ્યાઓ
+\olref{prop:mult-exp-ld}માં આપેલી ગુણાકાર અને ઘાતક્રિયાની વ્યાખ્યાઓ
 કેમ કામ કરે છે તે સમજાવો.
 \end{prob}
 
 \begin{editorial}
-ઘાતાંકને $\lambd$-પદ તરીકે વ્યાખ્યાયિત કરવાની
+ઘાતક્રિયાને $\lambd$-પદ તરીકે વ્યાખ્યાયિત કરવાની
 એક આશ્ચર્યજનક રીતે સરળ રીત આ છે:
 \[
   \fn{Exp} \ident \lambd[be][e b].
 \]
 પહેલો આર્ગ્યુમેન્ટ~$b$ આધાર છે અને બીજો~$e$
-ઘાતાંક છે. સંખ્યાઓના આપણા સંકેતન પ્રમાણે
+ઘાતાંક છે. સંખ્યાઓના આપણા સંકેતીકરણ પ્રમાણે
 $e b$ એ $b^e$ છે એમ સહજ રીતે સમજાય છે.
 જોકે, $\eta$-લઘુકરણ વિના આ રીત ઘાતાંક~$0$ માટે કામ કરતી નથી.
 \end{editorial}
 
-ચર્ચ અંકો પર પૂર્વગામી અને બાદબાકી વ્યાખ્યાયિત
+ચર્ચ અંકપદો પર પુરોગામી અને બાદબાકી વ્યાખ્યાયિત
 કરવાનું આપણી ધારણા કરતાં ઓછું સરળ છે:
-તે માટે જોડીઓનું સંકેતન જોઈએ.
+તે માટે જોડોનું સંકેતીકરણ જોઈએ.
 
 \end{document}

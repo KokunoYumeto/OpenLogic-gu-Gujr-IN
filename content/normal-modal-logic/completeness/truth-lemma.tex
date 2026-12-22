@@ -8,27 +8,27 @@
 
 \olfileid[gu]{nml}{com}{tru}
 
-\olsection{સત્યતા સહાયક પ્રમેય}
+\olsection{સત્યતા લેમા}
 
-કૅનોનિકલ નિદર્શન~$\mModel{M^\Sigma}$ એવી રીતે વ્યાખ્યાયિત છે કે
+કૅનોનિકલ નિદર્શ~$\mModel{M^\Sigma}$ એવી રીતે વ્યાખ્યાયિત છે કે
 $\mSat{M^\Sigma}{!A}[\Delta]$ જો અને માત્ર જો $!A \in \Delta$.
 !!{propositional
 variable}s માટે $V^\Sigma$ની વ્યાખ્યાથી આ સીધું
 મળે છે. જોકે બધાં !!{formula}s માટે આ સમકક્ષતા સાચી છે તે ચકાસવું
-પડશે. તે આપણે અનુમાનથી કરીએ છીએ. અનુમાનના પગલામાં વિધાનાત્મક
-સંચાલકો ધરાવતા !!{formula}s માટે (જ્યાં
-\olref[ccs]{prop:ccs-properties} વાપરવું પડે) અને મોડલ સંચાલકો
+પડશે. તે આપણે આગમનથી કરીએ છીએ. આગમનના પગલામાં વિધાનાત્મક
+કારકો ધરાવતા !!{formula}s માટે (જ્યાં
+\olref[ccs]{prop:ccs-properties} વાપરવું પડે) અને મોડલ કારકો
 ધરાવતા સૂત્રો માટે (જ્યાં \olref[mod]{sec}નાં પરિણામો વાપરીએ)
 સમકક્ષતા સાબિત કરવી પડે છે.
 
-\begin{prop}[સત્યતા સહાયક પ્રમેય]
+\begin{prop}[સત્યતા લેમા]
   \ollabel{prop:truthlemma}
   દરેક !!{formula}~$!A$ માટે $\mSat{M^\Sigma}{!A}[\Delta]$ જો અને
   માત્ર જો $!A \in \Delta$.
 \end{prop}
 
 \begin{proof}
-  $!A$ પર અનુમાનથી.
+  $!A$ પર આગમનથી.
   \begin{enumerate}
     \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat/{M^\Sigma}{\lfalse}[\Delta]$
         \olref[syn][trw]{defn:mmodels} મુજબ, અને $\lfalse \notin \Delta$
@@ -46,49 +46,46 @@ variable}s માટે $V^\Sigma$ની વ્યાખ્યાથી આ સ�
       માત્ર જો $p \in \Delta$.}
 
     \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
-        \iftag{probNot}{પ્રશ્ન.}{$\mSat{M^\Sigma}{\lnot !B}[\Delta]$
+        \iftag{probNot}{સ્વાધ્યાય.}{$\mSat{M^\Sigma}{\lnot !B}[\Delta]$
           જો અને માત્ર જો $\mSat/{M^\Sigma}{!B}[\Delta]$
           (\olref[syn][trw]{defn:mmodels}), જો અને માત્ર જો
-          $!B \notin \Delta$ (અનુમાનની પૂર્વધારણાથી), જો અને માત્ર જો
+          $!B \notin \Delta$ (આગમન-પૂર્વધારણાથી), જો અને માત્ર જો
           $\lnot !B \in \Delta$
           (\olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lnot}
           મુજબ).}}}{}
 
     \tagitem{prvAnd}{\indcase{!A}{!B \land !C}{%
-        \iftag{probAnd}{પ્રશ્ન.}{$\mSat{M^\Sigma}{!B \land
+        \iftag{probAnd}{સ્વાધ્યાય.}{$\mSat{M^\Sigma}{!B \land
             !C}[\Delta]$ જો અને માત્ર જો
           $\mSat{M^\Sigma}{!B}[\Delta]$ અને
           $\mSat{M^\Sigma}{!C}[\Delta]$ બંને
           (\olref[syn][trw]{defn:mmodels} મુજબ), જો અને માત્ર જો
-          $!B \in \Delta$ અને $!C \in \Delta$ બંને (અનુમાનની
-          પૂર્વધારણાથી), જો અને માત્ર જો $!B \land !C \in
+          $!B \in \Delta$ અને $!C \in \Delta$ બંને (આગમન-પૂર્વધારણાથી), જો અને માત્ર જો $!B \land !C \in
           \Delta$ (\olref[ccs]{prop:ccs-properties}%
           \olref[ccs]{prop:ccs-land} મુજબ).}}}{}
 
     \tagitem{prvOr}{\indcase{!A}{!B \lor !C}{%
-        \iftag{probOr}{પ્રશ્ન.}{$\mSat{M^\Sigma}{!B \lor
+        \iftag{probOr}{સ્વાધ્યાય.}{$\mSat{M^\Sigma}{!B \lor
             !C}[\Delta]$ જો અને માત્ર જો
           $\mSat{M^\Sigma}{!B}[\Delta]$ અથવા
           $\mSat{M^\Sigma}{!C}[\Delta]$
           (\olref[syn][trw]{defn:mmodels} મુજબ), જો અને માત્ર જો
-          $!B \in \Delta$ અથવા $!C \in \Delta$ (અનુમાનની
-          પૂર્વધારણાથી), જો અને માત્ર જો $!B \lor !C \in
+          $!B \in \Delta$ અથવા $!C \in \Delta$ (આગમન-પૂર્વધારણાથી), જો અને માત્ર જો $!B \lor !C \in
           \Delta$ (\olref[ccs]{prop:ccs-properties}%
           \olref[ccs]{prop:ccs-lor} મુજબ).}}}{}
 
     \tagitem{prvIf}{\indcase{!A}{!B \lif !C}{%
-        \iftag{probIf}{પ્રશ્ન.}{$\mSat{M^\Sigma}{!B \lif
+        \iftag{probIf}{સ્વાધ્યાય.}{$\mSat{M^\Sigma}{!B \lif
             !C}[\Delta]$ જો અને માત્ર જો
           $\mSat/{M^\Sigma}{!B}[\Delta]$ અથવા
           $\mSat{M^\Sigma}{!C}[\Delta]$
           (\olref[syn][trw]{defn:mmodels} મુજબ), જો અને માત્ર જો
-          $!B \notin \Delta$ અથવા $!C \in \Delta$ (અનુમાનની
-          પૂર્વધારણાથી), જો અને માત્ર જો $!B \lif !C \in
+          $!B \notin \Delta$ અથવા $!C \in \Delta$ (આગમન-પૂર્વધારણાથી), જો અને માત્ર જો $!B \lif !C \in
           \Delta$ (\olref[ccs]{prop:ccs-properties}%
           \olref[ccs]{prop:ccs-lif} મુજબ).}}}{}
 
     \tagitem{prvIff}{\indcase{!A}{!B \liff !C}{%
-        \iftag{probIff}{પ્રશ્ન.}{$\mSat{M^\Sigma}{!B \liff
+        \iftag{probIff}{સ્વાધ્યાય.}{$\mSat{M^\Sigma}{!B \liff
             !C}[\Delta]$ જો અને માત્ર જો કાં તો
           $\mSat{M^\Sigma}{!B}[\Delta]$ અને
           $\mSat{M^\Sigma}{!C}[\Delta]$ બંને, અથવા
@@ -96,17 +93,16 @@ variable}s માટે $V^\Sigma$ની વ્યાખ્યાથી આ સ�
           $\mSat/{M^\Sigma}{!C}[\Delta]$ બંને
           (\olref[syn][trw]{defn:mmodels} મુજબ), જો અને માત્ર જો
           કાં તો $!B \in \Delta$ અને $!C \in \Delta$ બંને, અથવા
-          $!B \notin \Delta$ અને $!C \notin \Delta$ બંને (અનુમાનની
-          પૂર્વધારણાથી), જો અને માત્ર જો $!B \liff !C \in
+          $!B \notin \Delta$ અને $!C \notin \Delta$ બંને (આગમન-પૂર્વધારણાથી), જો અને માત્ર જો $!B \liff !C \in
           \Delta$ (\olref[ccs]{prop:ccs-properties}%
           \olref[ccs]{prop:ccs-liff} મુજબ).}}}{}
 
     \tagitem{prvBox}{\indcase{!A}{\Box !B}{%
-        \iftag{probBox}{પ્રશ્ન.}{પહેલાં ધારો કે
+        \iftag{probBox}{સ્વાધ્યાય.}{પહેલાં ધારો કે
           $\mSat{M^\Sigma}{\Box !B}[\Delta]$.
           \olref[syn][trw]{defn:mmodels} મુજબ $R^\Sigma
           \Delta\Delta'$ હોય તેવા દરેક $\Delta'$ માટે
-          $\mSat{M^\Sigma}{!B}[\Delta']$. અનુમાનની પૂર્વધારણાથી
+          $\mSat{M^\Sigma}{!B}[\Delta']$. આગમન-પૂર્વધારણાથી
           $R^\Sigma \Delta\Delta'$ હોય તેવા દરેક $\Delta'$ માટે
           $!B \in \Delta'$. $R^\Sigma$ની વ્યાખ્યાથી
           $\Box^{-1} \Delta \subseteq \Delta'$ હોય તેવા દરેક
@@ -117,7 +113,7 @@ variable}s માટે $V^\Sigma$ની વ્યાખ્યાથી આ સ�
           W^\Sigma$ લો કે $R^\Sigma \Delta\Delta'$, એટલે કે
           $\Box^{-1}\Delta \subseteq \Delta'$. $\Box !B \in
           \Delta$ હોવાથી $!B \in \Box^{-1} \Delta$. તેથી
-          $!B \in \Delta'$. અનુમાનની પૂર્વધારણાથી
+          $!B \in \Delta'$. આગમન-પૂર્વધારણાથી
           $\mSat{M^\Sigma}{!B}[\Delta']$. $R^\Sigma
           \Delta\Delta'$ હોય તેવો $\Delta'$ મનસ્વી હોવાથી,
           $R^\Sigma \Delta\Delta'$ હોય તેવા બધા $\Delta' \in
@@ -126,11 +122,11 @@ variable}s માટે $V^\Sigma$ની વ્યાખ્યાથી આ સ�
           $\mSat{M^\Sigma}{\Box !B}[\Delta]$.}}}{}
 
     \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{%
-        \iftag{probDiamond}{પ્રશ્ન.}{પહેલાં ધારો કે
+        \iftag{probDiamond}{સ્વાધ્યાય.}{પહેલાં ધારો કે
           $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$.
           \olref[syn][trw]{defn:mmodels} મુજબ એવો કોઈ $\Delta'$ છે કે
           $R^\Sigma \Delta\Delta'$ અને
-          $\mSat{M^\Sigma}{!B}[\Delta']$. અનુમાનની પૂર્વધારણાથી
+          $\mSat{M^\Sigma}{!B}[\Delta']$. આગમન-પૂર્વધારણાથી
           એવો કોઈ $\Delta'$ છે કે $R^\Sigma \Delta\Delta'$ અને
           $!B \in \Delta'$. $R^\Sigma$ની વ્યાખ્યાથી,%
           \iftag{prvBox}{ એવો કોઈ $\Delta'$ છે કે
@@ -151,9 +147,7 @@ variable}s માટે $V^\Sigma$ની વ્યાખ્યાથી આ સ�
             \Delta \subseteq \Delta'$ અને $!B \in \Delta'$.}{}
           $R^\Sigma$ની વ્યાખ્યાથી $R^\Sigma \Delta\Delta'$; એટલે
           એવો $\Delta' \in W^\Sigma$ છે કે $R^\Sigma
-          \Delta\Delta'$ અને $!B \in \Delta'$. અનુમાનની
-          પૂર્વધારણાથી તે સૂત્ર ત્યાં સત્ય છે.
-          \olref[syn][trw]{defn:mmodels} મુજબ
+          \Delta\Delta'$ અને $!B \in \Delta'$. \olref[syn][trw]{defn:mmodels} મુજબ
           $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$.}}}{}
   \end{enumerate}
 \end{proof}

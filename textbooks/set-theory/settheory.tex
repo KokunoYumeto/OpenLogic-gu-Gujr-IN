@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{સારાંશ}\addcontentsline{toc}{section}{સારાંશ}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{પૂર્વરંગ}
+
+\olchapter{his}{set}{ઇતિહાસ અને દંતકથાઓ}
+
+ગણસિદ્ધાંતનું તત્ત્વચિંતનાત્મક મહત્ત્વ સમજવા માટે,
+ગણસિદ્ધાંત ઉદ્ભવ્યો જ શા માટે તેનો થોડો ખ્યાલ હોવો મદદરૂપ થશે. તે સમજવા માટે,
+ગણિતના ઇતિહાસ અને દંતકથાઓ વિશે થોડો વિચાર કરવો
+મદદરૂપ થશે. તેથી, ગણસિદ્ધાંતની ચર્ચા શરૂ કરીએ
+તે પહેલાં આપણે એક ખૂબ જ સંક્ષિપ્ત ``ઇતિહાસ''થી શરૂઆત કરીશું. પરંતુ આપણે આ શબ્દને
+શંકાસૂચક અવતરણચિહ્નોમાં મૂકીએ છીએ, કારણ કે તે ખૂબ જ સંક્ષિપ્ત, અત્યંત પસંદગીયુક્ત
+અને થોડો વિવાદાસ્પદ છે.
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{આગળનો માર્ગ}
+
+પાછલા વિભાગના બોધનો એક ભાગ એ છે કે ગણિતનો
+ઇતિહાસ મોટે ભાગે વિજેતાઓએ લખ્યો હતો. તેમને પોતાના સ્વાર્થ
+સાધવાના હતા; તત્ત્વચિંતનાત્મક અને ગાણિતિક સ્વાર્થ. ગણિતના ઇતિહાસનો
+ગંભીર અભ્યાસ ગંભીરપણે મુશ્કેલ (અને ફળદાયી) છે, અને
+મિનર્વાનું ઘુવડ સાંજ ઢળે ત્યારે જ ઊડે છે.
+
+આ બધું હોવા છતાં, એ નિર્વિવાદ છે કે ``વિચિત્ર'' પરિણામો સાથે
+અત્યંત રસપ્રદ નવાં ગાણિતિક સાધનોનો વિકાસ અને
+ગાણિતિક ચુસ્તતાનાં ધોરણો પર પુનર્વિચાર સંકળાયેલાં હતાં. દાખલા તરીકે, તેમના માટે
+સાતત્યક (``વાસ્તવિક રેખા'') વિશે એક ચોક્કસ
+રીતે વિચારવું, અને ફલનો વિશે બિંદુવાર પ્રતિચિત્રણો તરીકે વિચારવું જરૂરી હતું. અને,
+અંતે, આ બધાં સાધનોના સંપૂર્ણ વિકાસ માટે ગણસિદ્ધાંતનો ચુસ્ત
+વિકાસ જરૂરી હતો. આ પુસ્તકનો બાકીનો ભાગ એ વિકાસનો
+કેટલોક ભાગ સમજાવશે.
+
+\Olref[sfr][][]{part} \emph{સહજ} ગણસિદ્ધાંતનું એક સ્વરૂપ
+રજૂ કરશે, જે હમણાં જ વર્ણવેલું બધું ગણિત વિકસાવવા માટે સહેલાઈથી પૂરતું
+છે. આમાં થોડો સમય લાગશે. પરંતુ
+\olref[sfr][][]{part}ના અંત સુધીમાં આપણે એ સમજવાની સ્થિતિમાં હોઈશું કે
+વાસ્તવિક સંખ્યાઓને અમુક ગણો તરીકે કેવી રીતે લેવી, અને તેમના પરનાં
+ફલનોને---અવકાશ ભરતી વક્રરેખાઓ સહિત---\emph{વધારાના} ગણો તરીકે કેવી રીતે લેવાં.
+
+પરંતુ આ ગણસિદ્ધાંતનું \emph{ભોળપણ}
+\olref[sth][][]{part}માં બહાર આવશે, જ્યારે આપણી સામે ગણસૈદ્ધાંતિક વિરોધાભાસો, અને
+વસ્તુઓને ઘણી વધુ ચોકસાઈથી વર્ણવવાની અનુભવાતી જરૂરિયાત, આવશે. આ તબક્કે,
+આપણે ગણોનું સ્વયંસિદ્ધિમૂલક નિરૂપણ વિકસાવવું પડશે, જેનો ઉપયોગ
+આપણે આપણાં બધાં સહજ પરિણામો ફરીથી મેળવવા માટે કરી શકીશું, અને સાથે સાથે (આશા છે કે)
+વિરોધાભાસો ટાળી શકીશું. (ગાણિતિક ચુસ્તતાનું ઘુવડ પણ સાંજ
+ઢળે ત્યારે જ ઊડે છે.)
+
+\OLEndChapterHook
+
+\olpart{sfr}{સહજ ગણસિદ્ધાંત}
+
+\section*{\Olref[sfr][][]{part}નો પરિચય}
+
+\olref[sfr][][]{part}માં આપણે ગણોનો સહજ, અનૌપચારિક
+રીતે વિચાર કરીશું. \Olref[sfr][set][]{chap} એ પાયાનો વિચાર રજૂ કરશે કે ગણો
+એ ઘટકોની દૃષ્ટિએ વિચારેલા સંગ્રહો છે, અને કેટલીક ખૂબ
+પાયાની ક્રિયાઓ રજૂ કરશે. પછી \zcref[range]{sfr:rel::chap,sfr:fun::chap}
+સમજાવશે કે ગણસિદ્ધાંત આપણને સંબંધો વિશે અને
+(તેથી) ફલનો વિશે કેવી રીતે વાત કરવા દે છે.
+
+\zcref[S,range]{sfr:siz::chap,sfr:infinite::chap} પછી સહજ ગણસિદ્ધાંતની
+કેટલીક પ્રારંભિક સિદ્ધિઓનો વિચાર કરશે.
+\olref[sfr][siz][]{chap}માં આપણે ગણોની તેમના કદની દૃષ્ટિએ સરખામણી કેવી રીતે
+કરવી તે તપાસીએ છીએ. \olref[sfr][arith][]{chap}માં આપણે તપાસીએ છીએ કે
+પૂર્ણાંકો, સંમેય સંખ્યાઓ અને વાસ્તવિક સંખ્યાઓને ગણસિદ્ધાંત વત્તા
+પાયાના અંકગણિત સુધી કેવી રીતે ઘટાડી શકાય. \olref[sfr][infinite][]{chap}માં આપણે વિચારીએ છીએ કે
+ગણસિદ્ધાંતની અંદર પાયાના અંકગણિતનો અમલ કેવી રીતે કરી શકાય.
+
+ફરીથી કહીએ તો, આ બધું \emph{સહજ રીતે} કરવામાં આવશે. પરંતુ આપણે
+\olref[sfr][][]{part}માં જે કંઈ કરીએ છીએ તે બધું સંપૂર્ણ ચુસ્તતાથી,
+\olref[sth][][]{part}માં આપણે રજૂ કરીએ છીએ તે ઔપચારિક ગણસિદ્ધાંતમાં, કરી શકાય છે.
+
+\olchapter{sfr}{set}{શરૂઆત}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{સંબંધો}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{ફલનો}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{ગણોનું કદ}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{અંકગણિતીકરણ}
+
+\olref[his][set][]{chap}માં આપણે, આપણી પાસે ગણસિદ્ધાંત છે જ
+\emph{શા માટે} તેની, કેટલીક ઐતિહાસિક પૃષ્ઠભૂમિનો વિચાર કર્યો.
+પછી \zcref[range]{sfr:set::chap,sfr:siz::chap}માં આપણે
+સહજ ગણસિદ્ધાંતના કેટલાક સિદ્ધાંતોમાંથી પસાર થયા. તેથી હવે આપણે
+સહજ રીતે સમજીએ છીએ કે સંબંધો અને ફલનોની રચના કેવી રીતે કરવી અને
+ગણોનાં કદની સરખામણી કેવી રીતે કરવી, અને \emph{એવું બધું}.
+
+આટલી તૈયારી સાથે, આપણે ગણસિદ્ધાંતની કેટલીક પ્રારંભિક
+સિદ્ધિઓ તરફ આગળ વધી શકીએ, જેમાં (કોઈક અર્થમાં) ગણિતના મોટા ભાગોને
+ગણસિદ્ધાંત અને અંકગણિત સુધી ઘટાડવામાં આવ્યા. તે આ
+પ્રકરણનો હેતુ છે.
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{અનંત ગણો}
+
+પાછલા પ્રકરણમાં આપણે બતાવ્યું કે થોડો સહજ ગણસિદ્ધાંત અને
+પ્રાકૃતિક સંખ્યાઓ ધારી લઈને ઘણી બધી વસ્તુઓની---પૂર્ણાંકો, સંમેય સંખ્યાઓ અને વાસ્તવિક સંખ્યાઓની---રચના
+કેવી રીતે કરવી. આ પ્રકરણ માટેનો પ્રશ્ન છે: શું
+આપણે ગણસિદ્ધાંતનો ઉપયોગ કરીને \emph{ખુદ} પ્રાકૃતિક સંખ્યાઓના ગણની રચના
+કરી શકીએ?
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{પુનરાવર્તી ગણ-કલ્પના}
+
+\section*{\Olref[sth][][]{part}નો પરિચય}
+
+\Olref[sfr][][]{part}માં ગણોની ચર્ચા સહજ, અનૌપચારિક રીતે કરવામાં આવી. હવે
+તેને વધુ ચુસ્ત બનાવવાનો અને ગણોનો ઔપચારિક સિદ્ધાંત આપવાનો સમય છે.
+તે \olref[sth][][]{part}નો હેતુ છે.
+
+આપણો ઔપચારિક સિદ્ધાંત માત્ર એક જ દ્વિસ્થાની વિધેયવાળો પ્રથમ-ક્રમ
+સિદ્ધાંત છે, અને તે વિધેય $\in$ છે. આપણે સભ્યતા-સંબંધના વર્તનને
+નિયંત્રિત કરતી ઘણી સ્વયંસિદ્ધિઓ આપીશું. જોકે, આપણે આ
+સ્વયંસિદ્ધિઓ માત્ર જરૂર પડે તેમ જ રજૂ કરીશું, અને જેમ જેમ તે આપણી સામે આવે
+તેમ તેમ તેમને કેવી રીતે વાજબી ઠરાવી શકાય તેનો વિચાર કરીશું. પરિણામે, આપણે આપણી સ્વયંસિદ્ધિઓ
+આગળનાં પ્રકરણોમાં \emph{સર્વત્ર} રજૂ કરીશું.
+
+જોકે, બધી સ્વયંસિદ્ધિઓની યાદી એક જ જગ્યાએ હોય તે વાચકને
+મદદરૂપ થઈ શકે. તેથી, અહીં એ \emph{બધી} સ્વયંસિદ્ધિઓ છે જેનો આપણે
+\olref[sth][][]{part}માં વિચાર કરીશું. \olref[sfr][][]{part}ની જેમ,
+નાના અને મોટા અક્ષરોની પસંદગી માત્ર
+વાંચવાની સરળતાથી દોરાયેલી છે:
+
+\begin{defish}
+\emph{ઘટકો દ્વારા નિર્ધારિત સમાનતા.}
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{યોગગણ.}
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+એટલે કે, $\bigcup A$ કોઈ પણ ગણ~$A$ માટે અસ્તિત્વ ધરાવે છે.
+\end{defish}
+
+\begin{defish}
+\emph{જોડ.}
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+એટલે કે, $\{a, b\}$ કોઈ પણ $a$ અને~$b$ માટે અસ્તિત્વ ધરાવે છે.
+\end{defish}
+
+\begin{defish}
+\emph{ઘાતગણો.}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+એટલે કે, $\Pow{A}$ કોઈ પણ ગણ~$A$ માટે અસ્તિત્વ ધરાવે છે.
+\end{defish}
+
+\begin{defish}
+\emph{અનંતતા.}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+એટલે કે, એવો ગણ છે જેમાં $\emptyset$ !!a{element} તરીકે છે અને જે
+$x \mapsto x \cup \{x\}$ હેઠળ બંધ છે.
+\end{defish}
+
+\begin{defish}
+\emph{આધાર.}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+એટલે કે, $A = \emptyset$ અથવા $(\exists b \in A)A\cap b = \emptyset$.
+\end{defish}
+
+\begin{defish}
+\emph{સુક્રમિતતા.}
+દરેક ગણ $A$ માટે એવો સંબંધ છે જે $A$ને સુક્રમિત કરે છે.
+(આને પ્રથમ-ક્રમ તર્કશાસ્ત્રમાં લખવું એટલું કંટાળાજનક છે કે તેની તસ્દી લેવા જેવું નથી.)
+\end{defish}
+
+\begin{defish}
+\emph{પૃથક્કરણનું પ્રરૂપ.}
+કોઈ પણ સૂત્ર $\phi(x)$ માટે, જેમાં~``$S$'' ન હોય:
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+એટલે કે, $\Setabs{x \in A}{\phi(x)}$ કોઈ પણ ગણ~$A$ માટે અસ્તિત્વ ધરાવે છે.
+\end{defish}
+
+\begin{defish}
+\emph{પ્રતિસ્થાપનનું પ્રરૂપ.} કોઈ પણ સૂત્ર $\phi(x, y)$ માટે, જેમાં~``$B$'' ન હોય:
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+એટલે કે, $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ કોઈ પણ $A$ માટે અસ્તિત્વ ધરાવે છે, જો $\phi$ ``ફલનાત્મક'' હોય.
+\end{defish}
+
+બંને પ્રરૂપોમાં સૂત્રો પ્રાચલો ધરાવી શકે છે. ખરેખર,
+સમગ્ર \olref[sth][][]{part}માં આપણે એ રૂઢિ અનુસરીએ છીએ કે કોઈ પણ
+સૂત્ર પ્રાચલો ધરાવી શકે છે. (સૂત્ર પ્રાચલો ધરાવી શકે છે એમ કહેવાનો અર્થ શું છે તે યાદ કરવા માટે
+\olref[sfr][infinite][induction]{sec}
+જુઓ.)
+
+\begin{description}
+\item[$\Zminus$] એ ઘટકો દ્વારા નિર્ધારિત સમાનતા, યોગગણ, જોડ, ઘાતગણો, અનંતતા, પૃથક્કરણ છે.
+\item[$\Z$] એ $\Zminus$ વત્તા આધાર છે.
+\item[$\ZFminus$] એ $\Z$ વત્તા પ્રતિસ્થાપન છે.
+\item[$\ZF$] એ $\ZFminus$ વત્તા આધાર છે.
+\item[$\ZFC$] એ $\ZF$ વત્તા સુક્રમિતતા છે.
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{$\Z$ તરફનાં પગલાં}
+
+પાછલા પ્રકરણમાં આપણે ગણની પુનરાવર્તી કલ્પનાનો
+વિચાર કર્યો. આ પ્રકરણમાં આપણે ઝર્મેલોના ગણસિદ્ધાંતની,
+એટલે કે~$\Z$ની, મોટા ભાગની સ્વયંસિદ્ધિઓ મેળવવાનો પ્રયાસ કરીશું. આ અભિગમ \emph{સંપૂર્ણપણે}
+\citet{Boolos1971}, \citet{Scott1974} અને
+\citet{Shoenfield:AST}થી પ્રેરિત છે.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{ગણાંકોનું અંકગણિત}
+
+\olref[sth][cardinals][]{chap}માં આપણે ગણાંકોનો સિદ્ધાંત વિકસાવ્યો.
+આપણું આગળનું પગલું ગણાંકોના અંકગણિતના સિદ્ધાંતની રૂપરેખા આપવાનું છે. આ
+પ્રકરણ કેટલીક પ્રાથમિક હકીકતોનો ટૂંકમાં સારાંશ આપે છે, અને પછી
+કેટલીક મુશ્કેલીઓ તરફ ધ્યાન દોરે છે, જે અત્યંત રસપ્રદ
+અને તત્ત્વચિંતનાત્મક રીતે સમૃદ્ધ નીવડે છે.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{પરિશિષ્ટ}\addcontentsline{toc}{part}{પરિશિષ્ટ}
+\def\figurename{આકૃતિ}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{જીવનચરિત્રો}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

@@ -19,7 +19,7 @@
 વાક્યોને \emph{તાર્કિક સત્યો} પણ કહે છે---તે કોઈ પણ !!{structure}માં
 સત્ય, એટલે કે સંતોષાયેલાં, હોય છે; તેથી તેમની સત્યતા માત્ર તેમાં આવતા
 તાર્કિક સંકેતો અને તેમની વાક્યરચનાત્મક !!{structure} પર આધાર રાખે છે,
-અતાર્કિક સંકેતો કે તેમના અર્થઘટન પર નહિ.
+અતાર્કિક સંકેતો કે તેમના અર્થઘટન પર નહીં.
 \end{explain}
 
 \begin{defn}[પ્રામાણ્ય]
@@ -37,7 +37,7 @@ $\Sat{M}{!A}$.
 
 \begin{defn}[સંતોષ્યતા]
 વાક્યોનો ગણ~$\Gamma$ \emph{સંતોષ્ય} છે જો કોઈ !!{structure}
-~$\Struct M$ માટે $\Sat{M}{\Gamma}$. જો~$\Gamma$ સંતોષ્ય ન હોય, તો તેને
+$\Struct M$ માટે $\Sat{M}{\Gamma}$. જો~$\Gamma$ સંતોષ્ય ન હોય, તો તેને
 \emph{અસંતોષ્ય} કહે છે.
 \end{defn}
 
@@ -51,7 +51,7 @@ $\Sat{M}{!A}$.
 $\Sat{M}{\Gamma}$ હોય એવી !!a{structure}~$\Struct M$ લો. $!A$
 પ્રમાણભૂત હોવાથી $\Sat{M}{!A}$, એટલે $\Gamma\Entails !A$.
 
-ઊલટી દિશાના પ્રતિનિષેધ માટે, $!A$ અપ્રમાણભૂત હોય; એટલે એવી
+ઊલટી દિશાના પ્રતિપક્ષી વિધાન માટે, $!A$ અપ્રમાણભૂત હોય; એટલે એવી
 !!a{structure}~$\Struct M$ છે કે $\Sat/{M}{!A}$. જ્યારે
 $\Gamma=\{\ltrue\}$, ત્યારે~$\ltrue$ પ્રમાણભૂત હોવાથી
 $\Sat{M}{\Gamma}$. તેથી એવી !!a{structure}~$\Struct M$ છે કે
@@ -71,8 +71,8 @@ $\Gamma\cup\{\lnot !A\}$ અસંતોષ્ય છે.
 $\Sat{M}{\Gamma\cup\{\lnot !A\}}$. $\Sat{M}{\Gamma}$ અને
 $\Gamma\Entails !A$ હોવાથી $\Sat{M}{!A}$. વળી,
 $\Sat{M}{\Gamma\cup\{\lnot !A\}}$ હોવાથી $\Sat{M}{\lnot !A}$; એટલે
-આપણને $\Sat{M}{!A}$ અને $\Sat/{M}{!A}$ બંને મળે છે, જે વિસંવાદ છે.
-તેથી આવી કોઈ !!{structure}~$\Struct M$ હોઈ શકે નહિ, એટલે
+આપણને $\Sat{M}{!A}$ અને $\Sat/{M}{!A}$ બંને મળે છે, જે વિરોધાભાસ છે.
+તેથી આવી કોઈ !!{structure}~$\Struct M$ હોઈ શકે નહીં, એટલે
 $\Gamma\cup\{\lnot !A\}$ અસંતોષ્ય છે.
 
 ઊલટી દિશા માટે, ધારો કે $\Gamma\cup\{\lnot !A\}$ અસંતોષ્ય છે. તેથી
@@ -108,7 +108,7 @@ $\Gamma'\Entails !A$.
 \end{proof}
 
 
-\begin{thm}[અર્થાનુસારી નિગમન પ્રમેય]
+\begin{thm}[અર્થવિચારી નિગમન પ્રમેય]
 \ollabel{thm:sem-deduction}
 $\Gamma\cup\{!A\}\Entails !B$ ત્યારે અને માત્ર ત્યારે જ્યારે
 $\Gamma\Entails !A\lif !B$.
@@ -142,14 +142,14 @@ $\Gamma\cup\{!A\}\Entails !B$.
 \begin{proof}
   \begin{tagenumerate}{prvEx,prvAll}
     \tagitem{prvEx}{%
-      \iftag{probEx}{મહાવરો.}{ધારો કે $\Sat{M}{!A(t)}$. એવી
+      \iftag{probEx}{સ્વાધ્યાય.}{ધારો કે $\Sat{M}{!A(t)}$. એવી
         ચલ-નિયુક્તિ~$s$ લો કે $s(x)=\Value{t}{M}$. $!A(t)$
         !!a{sentence} હોવાથી $\Sat{M}{!A(t)}[s]$. હવે
         \olref[ext]{prop:ext-formulas}થી $\Sat{M}{!A(x)}[s]$.
         \olref[ass]{prop:sat-quant}થી
         $\Sat{M}{\lexists[x][!A(x)]}$.}}{}
     \tagitem{prvAll}{%
-      \iftag{probAll}{મહાવરો.}{ધારો કે
+      \iftag{probAll}{સ્વાધ્યાય.}{ધારો કે
         $\Sat{M}{\lforall[x][!A(x)]}$. એવી ચલ-નિયુક્તિ~$s$ લો કે
         $s(x)=\Value{t}{M}$. \olref[ass]{prop:sat-quant}થી
         $\Sat{M}{!A(x)}[s]$. \olref[ext]{prop:ext-formulas}થી

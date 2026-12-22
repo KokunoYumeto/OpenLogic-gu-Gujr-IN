@@ -22,7 +22,7 @@ $\cardeq{n}{m}$.
 \begin{proof}
 \emph{ડાબેથી જમણે} સ્પષ્ટ છે. \emph{જમણેથી ડાબે}
 માટે ધારો કે $\cardeq{n}{m}$ છતાં $n \neq m$.
-ત્રિવિભાજનથી કાં તો $n \in m$ અથવા $m \in n$;
+ત્રિવિકલ્પતાથી કાં તો $n \in m$ અથવા $m \in n$;
 સામાન્યતા ગુમાવ્યા વિના $n \in m$ ધારો.
 ત્યારે $n \subsetneq m$ અને
 !!a{bijection} $f \colon m \to n$ છે, તેથી $m$
@@ -67,7 +67,7 @@ $\card{A} \in \omega$. અન્યથા $A$ને
 \end{defn}
 \noindent
 પરંતુ નોંધો કે આ વ્યાખ્યા $\ZFC$ની પૃષ્ઠભૂમિમાં
-આપેલી છે. છેવટે દરેક ગણનો ગણાંક હોય તેની ખાતરી
+આપેલી છે. છેવટે દરેક ગણની ગણાંકતા હોય તેની ખાતરી
 માટે આપણને સુક્રમિતતા જરૂરી હતી. ખરેખર સુક્રમિતતા
 વિના એવો ગણ હોઈ શકે જે ન તો સાન્ત હોય, ન તો
 ડેડેકિન્ડ-અનંત. આ પ્રકારના પ્રશ્ન પર
@@ -97,9 +97,8 @@ $\cardeq{\omega}{n}$ હોય, તો $n$ પણ ડેડેકિન્ડ-�
 \begin{proof}
 ધારો કે $\alpha$ અનંત અનુગામી ક્રમવાચક સંખ્યા છે,
 એટલે કોઈ $\beta$ માટે $\alpha = \beta
-\ordplus 1$. $\beta$ પણ અનંત છે: જો પૂર્વવર્તી
-ક્રમવાચક સંખ્યા સાન્ત હોય, તો તેનો અનુગામી પણ
-સાન્ત થાય (\olref[z][infinity-again]{defnomega}). તેથી
+\ordplus 1$. \olref[z][infinity-again]{defnomega} મુજબ
+$\beta$ પણ અનંત છે, તેથી
 \olref[ord-arithmetic][using-addition]{ordinfinitycharacter}
 મુજબ $\cardeq{\beta}{\beta \ordplus 1}$.
 હવે \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}
@@ -120,7 +119,7 @@ $\omega < \card{A}$.
 \end{prop}
 
 \begin{proof}
-ત્રિવિભાજનથી બંને દાવા સમકક્ષ છે; તેથી
+ત્રિવિકલ્પતાથી બંને દાવા સમકક્ષ છે; તેથી
 $A$ એ !!{enumerable} હોય જો અને માત્ર જો
 $\card{A} \leq \omega$ તે સાબિત કરવું પૂરતું છે.
 \emph{જમણેથી ડાબે}: $\card{A} \leq \omega$ હોય, તો
@@ -159,7 +158,7 @@ $\omega$ એકમાત્ર !!{enumerable} અનંત ગણાંક છ�
 $\omega \leq \cardfont{a}$. $\cardfont{a}$ એ
 !!a{enumerable} ગણાંક હોવાથી
 $\cardfont{a} = \card{\cardfont{a}} \leq \omega$.
-તેથી ત્રિવિભાજનથી $\cardfont{a} = \omega$.
+તેથી ત્રિવિકલ્પતાથી $\cardfont{a} = \omega$.
 \end{proof}
 
 અલબત્ત, અનંત ઘણા ગણાંકો છે. તેથી પૂછી શકાય:
@@ -188,7 +187,7 @@ $\bigcup X$ ગણાંક છે.
 \end{thm}
 
 \begin{proof}
-કોઈ પણ ગણાંક $\cardfont{a}$ માટે કૅન્ટરનું પ્રમેય
+કોઈ પણ ગણાંક $\cardfont{a}$ માટે કૅન્ટૉરનું પ્રમેય
 (\olref[sfr][siz][car]{thm:cantor}) અને
 \olref[cardinals][cardsasords]{lem:CardinalsExist}
 મુજબ $\cardfont{a} < \card{\Pow{\cardfont{a}}}$.

@@ -58,7 +58,7 @@ $\{\True,\False\}$ને ``સત્ય'' અને ``અસત્ય'' એ બ�
 \end{defn}
 
 \begin{explain}
-આ ખંડો નીચેની સત્યાર્થતા સારણીઓને અનુરૂપ છે:
+આ ખંડો નીચેની સત્યતાસારણીઓને અનુરૂપ છે:
 \begin{center}
 \iftag{prvNot}{
   \begin{tabular}{|c||c|} \hline
@@ -128,7 +128,7 @@ $\Lang{L_0}$માં ત્રિસ્થાની સંયોજક $\diamon
     \text{જો $\pValue{v}(!A) = \False $}.
   \end{cases}
 \end{gather*}
-આ સંયોજકની સત્યાર્થતા સારણી લખો.
+આ સંયોજકની સત્યતાસારણી લખો.
 \end{prob}
 
 \begin{thm}[સ્થાનિક નિર્ધારણ]
@@ -158,32 +158,31 @@ $!A$ પર આગમનથી.
 \tagitem{prvTrue}{%
   \indcase{!A}{\ltrue}{$\pSat{v}{\indfrm}$.}}{}
 
-\item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$ ત્યારે જ જ્યારે
+\item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$ ત્યારે અને માત્ર ત્યારે જ્યારે
   $\pAssign{v}(\Obj p_i) = \True$.}
 
 \tagitem{prvNot}{%
-  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ ત્યારે જ જ્યારે
+  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ ત્યારે અને માત્ર ત્યારે જ્યારે
     $\pSat/{v}{!B}$.}}{}
 
 \tagitem{prvAnd}{%
-  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ ત્યારે જ જ્યારે
+  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ ત્યારે અને માત્ર ત્યારે જ્યારે
     $\pSat{v}{!B}$ અને $\pSat{v}{!C}$.}}{}
 
 \tagitem{prvOr}{%
-  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ ત્યારે જ જ્યારે
+  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ ત્યારે અને માત્ર ત્યારે જ્યારે
     $\pSat{v}{!B}$ અથવા $\pSat{v}{!C}$ (અથવા બંને).}}{}
 
 \tagitem{prvIf}{%
-  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ ત્યારે જ જ્યારે
+  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ ત્યારે અને માત્ર ત્યારે જ્યારે
     $\pSat/{v}{!B}$ અથવા $\pSat{v}{!C}$ (અથવા બંને).}}{}
 
 \tagitem{prvIff}{%
-  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ ત્યારે જ જ્યારે
+  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ ત્યારે અને માત્ર ત્યારે જ્યારે
     $\pSat{v}{!B}$ અને $\pSat{v}{!C}$ બંને, અથવા $\pSat{v}{!B}$ અને
-    $\pSat{v}{!C}$ એ બેમાંથી એકેય નહિ.}}{}
+    $\pSat{v}{!C}$ એ બેમાંથી એકેય નહીં.}}{}
 \end{enumerate}
-જો $\Gamma$ એ !!{formula}sનો ગણ હોય, તો દરેક~$!A\in\Gamma$ માટે
-$\pSat{v}{!A}$ હોય ત્યારે જ $\pSat{v}{\Gamma}$.
+જો $\Gamma$ એ !!{formula}sનો ગણ હોય, તો દરેક~$!A\in\Gamma$ માટે $\pSat{v}{!A}$ હોય ત્યારે અને માત્ર ત્યારે $\pSat{v}{\Gamma}$.
 \end{defn}
 
 \begin{prop}\ollabel{prop:sat-value}

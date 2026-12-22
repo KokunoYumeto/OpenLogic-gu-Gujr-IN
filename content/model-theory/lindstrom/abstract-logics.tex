@@ -10,12 +10,12 @@
 \olsection{અમૂર્ત તર્કશાસ્ત્રો}
 
 \begin{defn}
-  \emph{અમૂર્ત તર્કશાસ્ત્ર} એ યુગ્મ $\tuple{L, \models_L}$ છે, જ્યાં
-  $L$ એવું વિધેય છે જે દરેક !!{language}~$\Lang{L}$ને
+  \emph{અમૂર્ત તર્કશાસ્ત્ર} એ જોડ $\tuple{L, \models_L}$ છે, જ્યાં
+  $L$ એવું ફલન છે જે દરેક !!{language}~$\Lang{L}$ને
   !!{sentence}sનો ગણ $L(\Lang{L})$ નિયુક્ત કરે છે, અને $\models_L$ એ
   !!{language}~$\Lang{L}$ માટેની !!{structure}s તથા $L(\Lang{L})$ના
   !!{element}s વચ્ચેનો સંબંધ છે. ખાસ કરીને, $\tuple{F, \models}$ એ
-  સામાન્ય પ્રથમ-ક્રમ તર્કશાસ્ત્ર છે; એટલે કે, $F$ એવું વિધેય છે જે
+  સામાન્ય પ્રથમ-ક્રમ તર્કશાસ્ત્ર છે; એટલે કે, $F$ એવું ફલન છે જે
   !!{language}~$\Lang{L}$ને $\Lang{L}$ના અચળોમાંથી બનેલાં પ્રથમ-ક્રમ
   !!{sentence}sનો ગણ નિયુક્ત કરે છે, અને $\models$ એ પ્રથમ-ક્રમ
   તર્કશાસ્ત્રનો સંતોષ-સંબંધ છે.
@@ -63,14 +63,14 @@ $L(\Lang{L})$નાં ``!!{sentence}s'' પ્રથમ-ક્રમ તર્�
   $\Struct{M} \simeq \Struct{N}$, તો $\Struct{N} \models_L !E$ પણ.
 \item (\emph{પુનઃનામકરણ ગુણધર્મ}) $\models_L$ સંબંધ પુનઃનામકરણ હેઠળ
   જળવાય છે: જો !!{language}~$\Lang{L}'$, $\Lang{L}$ના દરેક સંકેત
-  $P$ને એ જ સ્થાનકતાવાળા સંકેત $P'$થી અને દરેક અચળ $c$ને ભિન્ન અચળ
+  $P$ને એ જ આર્ગ્યુમેન્ટ-સંખ્યાવાળા સંકેત $P'$થી અને દરેક અચળ $c$ને ભિન્ન અચળ
   $c'$થી બદલીને મળે, તો દરેક !!{structure}~$\Struct{M}$ અને
   !!{sentence}~$!E$ માટે $\Struct{M} \models_L !E$ ત્યારે અને માત્ર
   ત્યારે જ્યારે $\Struct{M}' \models_L !E'$, જ્યાં $\Struct{M}'$ એ
   $\Lang{L}$ને અનુરૂપ $\Lang{L}'$-!!{structure} છે અને $!E' \in
   L(\Lang{L}')$.
-\item (\emph{બૂલીય ગુણધર્મ}) અમૂર્ત તર્કશાસ્ત્ર
-  $\tuple{L,\models_L}$ બૂલીય સંયોજકો હેઠળ એ અર્થમાં બંધ છે કે દરેક
+\item (\emph{બૂલિયન ગુણધર્મ}) અમૂર્ત તર્કશાસ્ત્ર
+  $\tuple{L,\models_L}$ બૂલિયન સંયોજકો હેઠળ એ અર્થમાં બંધ છે કે દરેક
   $!E \in L(\Lang{L})$ માટે એવું $!F \in L(\Lang{L})$ છે કે
   $\Struct{M} \models_L !F$ ત્યારે અને માત્ર ત્યારે જ્યારે
   $\Struct{M} \not\models_L !E$; અને દરેક $!E$ તથા $!F$ માટે એવું
@@ -95,7 +95,7 @@ $L(\Lang{L})$નાં ``!!{sentence}s'' પ્રથમ-ક્રમ તર્�
   \Expan{M}{X, b_1, \ldots, b_n} \models_L !F \text{ ત્યારે અને
     માત્ર ત્યારે જ્યારે } \Struct{N} \models_L !E,
   \]
-  જ્યાં $\Struct{N}$ એ $\Struct{M}$ની એવી ઉપસંરચના છે જેનું
+  જ્યાં $\Struct{N}$ એ $\Struct{M}$ની એવી ઉપસંરચના છે જેનો
   !!{domain}
   $\Domain{N} = \Setabs{a\in \Domain{M}}{\Assign{R}{M}(a, b_1, \dots, b_n)}$ છે
   (જુઓ \olref[bas][sub]{rem:substructure}), અને

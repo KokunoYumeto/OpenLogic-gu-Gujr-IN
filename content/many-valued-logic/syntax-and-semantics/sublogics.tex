@@ -8,24 +8,24 @@
 
 \olfileid[gu]{mvl}{syn}{sub}
 
-\olsection{શાસ્ત્રીય તર્કશાસ્ત્ર~$\LogCL$ના ઉપતર્કશાસ્ત્રો તરીકે બહુમૂલ્ય તર્કશાસ્ત્રો}
+\olsection{$\LogCL$ના ઉપતર્કશાસ્ત્રો તરીકે બહુમૂલ્ય તર્કશાસ્ત્રો}
 
 સામાન્ય બહુમૂલ્ય તર્કશાસ્ત્રોની વ્યાખ્યા એવી શ્રેણિકો વડે થાય છે જેમાં
-$\{\True, \False\}$માંથી લેવાયેલા આર્ગ્યુમેન્ટ માટે સત્યવિધેયનું
-મૂલ્ય શાસ્ત્રીય સત્યવિધેયના મૂલ્ય સાથે મળે છે. ચોક્કસ કહીએ તો, આ
+$\{\True, \False\}$માંથી લેવાયેલા આર્ગ્યુમેન્ટ માટે સત્યતાફલનનું
+મૂલ્ય શાસ્ત્રીય સત્યતાફલનના મૂલ્ય સાથે મળે છે. ચોક્કસ કહીએ તો, આ
 તર્કશાસ્ત્રોમાં $x \in \{\True, \False\}$ હોય ત્યારે
 $\tf{\lnot}[\Log L](x) = \tf{\lnot}[\LogCL](x)$; અને $\star$ એ
 $\land$, $\lor$, $\lif$માંથી કોઈ પણ એક હોય અને
 $x, y \in \{\True, \False\}$ હોય ત્યારે
 $\tf{\star}[\Log L](x,y) = \tf{\star}[\LogCL](x,y)$.
-બીજા શબ્દોમાં, $\lnot$, $\land$, $\lor$, $\lif$ માટેનાં સત્યવિધેયો
+બીજા શબ્દોમાં, $\lnot$, $\land$, $\lor$, $\lif$ માટેનાં સત્યતાફલનો
 $\{\True,\False\}$ પર મર્યાદિત કરીએ તો તે ચોક્કસ શાસ્ત્રીય
-સત્યવિધેયો છે.
+સત્યતાફલનો છે.
 
 \begin{prop}\ollabel{prop:mvl-cl}
   ધારો કે બહુમૂલ્ય તર્કશાસ્ત્ર~$\Log L$ની ભાષામાં $\lnot$, $\land$,
   $\lor$, $\lif$ સંયોજકો છે, $\True, \False \in V$ છે, અને તેનાં
-  સત્યવિધેયો નીચેની શરતો સંતોષે છે:
+  સત્યતાફલનો નીચેની શરતો સંતોષે છે:
   \begin{enumerate}
     \item\ollabel{prop:not} $\tf{\lnot}[\Log L](x) = \tf{\lnot}[\LogCL](x)$ જો $x =
     \True$ અથવા $x = \False$;
@@ -34,7 +34,7 @@ $\{\True,\False\}$ પર મર્યાદિત કરીએ તો તે �
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y) = \tf{\lif}[\LogCL](x,y)$,
     જો $x, y \in \{\True, \False\}$ હોય.
   \end{enumerate}
-  ત્યારે~$V$માંનું કોઈ પણ મૂલ્યાંકન $\pAssign v$, જેના માટે
+  ત્યારે~$V$માંનું કોઈ પણ સત્યમૂલ્ય-નિયુક્તિ $\pAssign v$, જેના માટે
   $\pAssign v(p) \in \{\True,\False\}$ હોય, તે હેઠળ
   $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$.
 \end{prop}
@@ -48,7 +48,7 @@ $\{\True,\False\}$ પર મર્યાદિત કરીએ તો તે �
   \item જો $!A \ident \lnot !B$ હોય, તો
   \begin{align*}
     \pValue v[\Log L](!A) & = \tf{\lnot}[\Log L](\pValue v[\Log L](!B)) & &\text{\olref[val]{defn:pValue} અનુસાર}\\
-    & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{આગમન પરિકલ્પનાથી}\\
+    & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{આગમન-પૂર્વધારણાથી}\\
     & = \tf{\lnot}[\LogCL](\pValue v[\LogCL](!B))
 &&\text{ધારણા \olref{prop:not} અનુસાર,}\\
 &&&\text{કારણ કે $\pValue v[\LogCL](!B) \in \{\True, \False\}$,}\\
@@ -57,7 +57,7 @@ $\{\True,\False\}$ પર મર્યાદિત કરીએ તો તે �
 \item જો $!A \ident (!B \land !C)$ હોય, તો
 \begin{align*}
   \pValue v[\Log L](!A) & = \tf{\land}[\Log L](\pValue v[\Log L](!B), \pValue v[\Log L](!C)) & &\text{\olref[val]{defn:pValue} અનુસાર}\\
-  & = \tf{\land}[\Log L](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C)) && \text{આગમન પરિકલ્પનાથી}\\
+  & = \tf{\land}[\Log L](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C)) && \text{આગમન-પૂર્વધારણાથી}\\
   & = \tf{\land}[\LogCL](\pValue v[\LogCL](!B),\pValue v[\LogCL](!C))
 &&\text{ધારણા \olref{prop:land} અનુસાર,}\\
 &&&\text{કારણ કે $\pValue v[\LogCL](!B),\pValue v[\LogCL](!C) \in \{\True, \False\}$,}\\

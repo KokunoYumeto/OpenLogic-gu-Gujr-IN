@@ -1,21 +1,25 @@
-.PHONY: all screen print cover FORCE
-.NOTPARALLEL:
-all: screen print cover
+# ગણો, તર્ક, સંગણન
+# Makefile
 
-screen: slc-screen-gu.pdf
-slc-screen-gu.pdf: slc-screen.tex FORCE
-	latexmk -r ../../latexmkrc -halt-on-error -file-line-error $<
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
 
-print: slc-print-gu.pdf
-slc-print-gu.pdf: slc-print.tex FORCE
-	latexmk -r ../../latexmkrc -halt-on-error -file-line-error $<
+.PHONY: FORCE_MAKE all print clean
 
-cover: slc-print-cover-gu.pdf
-slc-print-cover-gu.pdf: slc-print-cover.tex slc-print-gu.pdf FORCE
-	latexmk -r ../../latexmkrc -halt-on-error -file-line-error $<
-FORCE:
+all: slc-screen-gu.pdf slc-print-gu.pdf slc-print-cover-gu.pdf index.html
 
-PANDOC ?= pandoc
-INDEX_TEMPLATE ?= ../../../../misc/index-template.html
-index.html: README.md $(wildcard $(INDEX_TEMPLATE)) FORCE
-	$(PANDOC) $< -f markdown -t html --standalone $(if $(wildcard $(INDEX_TEMPLATE)),--template $(INDEX_TEMPLATE),) -o $@
+print: slc-print-gu.pdf slc-print-cover-gu.pdf
+
+# the cover reads the number of pages of the print version
+slc-print-cover-gu.pdf: slc-print-gu.pdf
+
+%-gu.pdf: %.tex FORCE_MAKE
+	latexmk -r ../../latexmkrc $<
+
+# the page of the book on builds.openlogicproject.org, made from README.md
+index.html: README.md ../../../../misc/index-template.html slc-screen-gu.pdf
+	convert slc-screen-gu.pdf[0] slc.png
+	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
+
+clean:
+	latexmk -r ../../latexmkrc -c slc-screen.tex slc-print.tex slc-print-cover.tex

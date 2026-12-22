@@ -1,11 +1,9 @@
-% Generated from upstream slc.tex at 6178f32f61645f3b62ef621b4c5a88f8e67778ad.
-% Localized settings are loaded from the accompanying preamble files.
 % slc.tex
 %
 % driver file slc.tex to produce text
 
 \preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
-        {\section*{\olpBookSummary}\addcontentsline{toc}{section}{\olpBookSummary}
+        {\section*{સારાંશ}\addcontentsline{toc}{section}{સારાંશ}
         \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
 
 \problemsperchapter
@@ -30,12 +28,12 @@
 \noindent\includegraphics[width=\textwidth]{illustrations/CantorChapter}
 \vfill
 
-\mainmatter\olpFolioLinks
+\mainmatter
 
 \olimport*[sets-functions-relations]{sets-functions-relations}
 
 \cleartoverso
-\olpPrintFolio
+\ifodd\value{page}\stepcounter{page}\fi
 \thispagestyle{empty}
 \ \vfill
 \noindent\includegraphics[width=\textwidth]{illustrations/GodelChapter}
@@ -44,7 +42,7 @@
 \olimport*[first-order-logic]{first-order-logic}
 
 \cleartoverso
-\olpPrintFolio
+\ifodd\value{page}\stepcounter{page}\fi
 \thispagestyle{empty}
 \ \vfill
 \noindent\includegraphics[width=\textwidth]{illustrations/TuringChapter}
@@ -55,15 +53,14 @@
 % appendices
 
 \cleartoverso
-\olpPrintFolio
+\ifodd\value{page}\stepcounter{page}\fi
 \thispagestyle{empty}
 \ \vfill
 \noindent\includegraphics[width=\textwidth]{illustrations/NoetherChapter}
 \vfill
 
 \appendix
-\AddToHookNext{cmd/mempartstarinfo/after}{\addcontentsline{toc}{part}{પરિશિષ્ટો}}
-\part*{પરિશિષ્ટો}
+\part*{પરિશિષ્ટો}\addcontentsline{toc}{part}{પરિશિષ્ટો}
 
 \olimport*[methods/proofs]{proofs}
 
@@ -72,10 +69,10 @@
 \stopproblems
 \def\ifproblems#1{}
 
-\def\figurename{\olpBookFigure}
+\def\figurename{આકૃતિ}
 \setlength{\olphotowidth}{.45\textwidth}
 
-\chapter{\olpBookBiographies}
+\chapter{જીવનચરિત્રો}
 
 \olimport*[history/biographies]{georg-cantor}
 
@@ -99,13 +96,12 @@
 
 %\backmatter
 
-\glsaddallunused
+\glsaddall
 \printglossaries
 
 \clearpage
 \photocredits
 
-\nocite{Frege1953}
 \bibliographystyle{\olpath/bib/natbib-oup}
 \bibliography{\olpath/bib/open-logic.bib}
 

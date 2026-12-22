@@ -24,10 +24,10 @@
   તો તે તેમનું ફલિત પણ છે;
 \item જો !!{formula}sનો ગણ~$\Gamma$ અસુસંગત હોય, તો તે અસંતોષ્ય છે.
 \end{enumerate}
-આ !!a{derivation} તંત્રના મહત્વના ગુણધર્મો છે. તેમાંનો કોઈ ગુણધર્મ
+આ !!a{derivation} તંત્રના મહત્ત્વના ગુણધર્મો છે. તેમાંનો કોઈ ગુણધર્મ
 સાચો ન હોય તો !!{derivation} તંત્રમાં ખામી છે---તે અતિશય બાબતોને
 !!{derive} કરશે. તેથી !!a{derivation} તંત્રની યથાર્થતા સ્થાપવી અત્યંત
-મહત્વની છે.
+મહત્ત્વની છે.
 \end{explain}
 
 \begin{prop}
@@ -56,29 +56,29 @@
 \end{thm}
 
 \begin{proof}
-$\Gamma$માંથી $!A$ની !!{derivation}ની લંબાઈ પર ગણિતીય અનુમાન વડે.
+$\Gamma$માંથી $!A$ની !!{derivation}ની લંબાઈ પર ગાણિતિક આગમન વડે.
 જો અનુમાન વડે પ્રમાણિત કોઈ પગલું ન હોય, તો !!{derivation}નાં બધાં
 !!{formula}s કાં તો સ્વયંસિદ્ધિઓના દૃષ્ટાંતો છે અથવા~$\Gamma$માં છે.
-અગાઉના ઉપપ્રમેય મુજબ બધી સ્વયંસિદ્ધિઓ
+અગાઉના વિધાન મુજબ બધી સ્વયંસિદ્ધિઓ
 \iftag{FOL}{પ્રામાણ્ય}{પુનરુક્તિઓ} છે; તેથી $!A$ સ્વયંસિદ્ધિ હોય તો
 $\Gamma \Entails !A$. જો $!A \in \Gamma$, તો સહજ રીતે
 $\Gamma \Entails !A$.
 
 જો~$!A$ની !!{derivation}નું છેલ્લું પગલું મોડસ પોનેન્સ વડે પ્રમાણિત
 થતું હોય, તો !!{derivation}માં !!{formula}s $!B$ અને $!B \lif !A$ છે.
-એ !!{formula}sમાં પૂરા થતા !!{derivation}ના ભાગોને અનુમાનની પૂર્વધારણા
-લાગુ પડે છે, કારણ કે તેમાં અનુમાન વડે પ્રમાણિત થયેલું ઓછામાં ઓછું એક
-પગલું ઓછું છે. તેથી અનુમાનની પૂર્વધારણા મુજબ
-$\Gamma \Entails !B$ અને $\Gamma \Entails !B \lif !A$. હવે નીચેના
-પરિણામ વડે $\Gamma \Entails !A$:
+એ !!{formula}sમાં પૂરા થતા !!{derivation}ના ભાગોને આગમન-પૂર્વધારણા
+લાગુ પડે છે (કારણ કે તેમાં અનુમાન વડે પ્રમાણિત થયેલું ઓછામાં ઓછું એક
+પગલું ઓછું છે). તેથી આગમન-પૂર્વધારણા મુજબ
+$\Gamma \Entails !B$ અને $\Gamma \Entails !B \lif !A$. ત્યારે
 \iftag{FOL}
       {\olref[syn][sem]{thm:sem-deduction}}
-      {\olref[pl][syn][sem]{thm:sem-deduction}}.
+      {\olref[pl][syn][sem]{thm:sem-deduction}}
+મુજબ $\Gamma \Entails !A$.
 
 \iftag{FOL}{હવે ધારો કે છેલ્લું પગલું \QR{} વડે પ્રમાણિત થાય છે.
 ત્યારે એ પગલાનું સ્વરૂપ $!C \lif \lforall[x][!B(x)]$ છે અને અગાઉનું
 એક પગલું $!C \lif !B(c)$ છે, જ્યાં $c$ એ~$\Gamma$, $!C$ કે
-$\lforall[x][!B(x)]$માં આવતું નથી. અનુમાનની પૂર્વધારણા મુજબ
+$\lforall[x][!B(x)]$માં આવતું નથી. આગમન-પૂર્વધારણા મુજબ
 $\Gamma \Entails !C \lif !B(c)$. હવે
 \olref[syn][sem]{thm:sem-deduction} વડે
 $\Gamma \cup \{!C\} \Entails !B(c)$.
@@ -98,10 +98,7 @@ $\Sat{M'}{\Gamma \cup \{!C\}}$. અને
 $\Gamma \cup \{!C\} \Entails !B(c)$ હોવાથી $\Sat{M'}{!B(c)}$.
 $!B(c)$ !!a{sentence} હોવાથી
 \olref[syn][ass]{prop:sentence-sat-true} વડે
-$\Sat{M'}{!B(c)}[s]$. વળી, $!B(c)$ એટલે
-$\Subst{!B(x)}{c}{x}$ જ છે, તેથી
-\olref[syn][ext]{prop:ext-formulas} વડે $\Sat{M'}{!B(x)}[s]$ જો અને
-માત્ર જો $\Sat{M'}{!B(c)}[s]$. આમ $\Sat{M'}{!B(x)}[s]$. કારણ કે $c$
+$\Sat{M'}{!B(c)}[s]$. વળી, \olref[syn][ext]{prop:ext-formulas} વડે $\Sat{M'}{!B(x)}[s]$ જો અને માત્ર જો $\Sat{M'}{!B(c)}[s]$ (યાદ કરો કે $!B(c)$ એ માત્ર $\Subst{!B(x)}{c}{x}$ છે). આમ $\Sat{M'}{!B(x)}[s]$. કારણ કે $c$
 એ~$!B(x)$માં આવતું નથી, \olref[syn][ext]{prop:extensionality} વડે
 $\Sat{M}{!B(x)}[s]$. પરંતુ $s$ કોઈપણ ચલ-નિયુક્તિ હતી, તેથી
 $\Sat{M}{\lforall[x][!B(x)]}$. આમ
@@ -110,7 +107,7 @@ $\Gamma \cup \{!C\} \Entails \lforall[x][!B(x)]$. હવે
 $\Gamma \Entails !C \lif \lforall[x][!B(x)]$.
 
 $!A$ને \QR{} વડે પ્રમાણિત કરવામાં આવે પરંતુ તેનું સ્વરૂપ
-$\lexists[x][!B(x)] \lif !C$ હોય તે કિસ્સો પ્રશ્ન તરીકે રાખ્યો છે.}{}
+$\lexists[x][!B(x)] \lif !C$ હોય તે કિસ્સો સ્વાધ્યાય તરીકે રાખ્યો છે.}{}
 \end{proof}
 
 \tagprob{FOL}

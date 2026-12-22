@@ -18,11 +18,11 @@
 સુસંગત\iftag{FOL}{, સંતૃપ્ત}{} અને !!{complete} ગણ~$\Gamma^*$ સુધી
 વિસ્તાર્યો હતો. પછી~$\Gamma^*$માંથી રચેલા
 \iftag{FOL}{પદ-નિદર્શ~$\Struct{M(\Gamma^*)}$}{!!{valuation}
-~$\pAssign{v(\Gamma^*)}$}માં~$\Gamma$નાં બધાં !!{sentence}s સાચાં છે
+$\pAssign{v(\Gamma^*)}$}માં~$\Gamma$નાં બધાં !!{sentence}s સાચાં છે
 તેમ બતાવ્યું હતું; એટલે~$\Gamma$ સંતોષ્ય હતો.
 
 વાક્યોનો સાન્ત રીતે સંતોષ્ય ગણ સંતોષ્ય છે તેમ બતાવવા આ જ રીત વાપરી
-શકાય છે. સત્યતા સહાયક પ્રમેય સુધી લઈ જતાં પરિણામોનાં એવાં અનુરૂપ
+શકાય છે. સત્યતા લેમા સુધી લઈ જતાં પરિણામોનાં એવાં અનુરૂપ
 સ્વરૂપો જ સાબિત કરવાં પડશે જેમાં ``સુસંગત''ને બદલે ``સાન્ત રીતે
 સંતોષ્ય'' મૂકીએ.
 
@@ -43,14 +43,14 @@
 
 \tagprob{FOL}
 \begin{prob}
-~$\Proves$ વાપર્યા વિના \olref[fol][com][cpd]{prop:fsat-ccs}
+$\Proves$ વાપર્યા વિના \olref[fol][com][cpd]{prop:fsat-ccs}
 સાબિત કરો.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-~$\Proves$ વાપર્યા વિના \olref[pl][com][cpd]{prop:fsat-ccs}
+$\Proves$ વાપર્યા વિના \olref[pl][com][cpd]{prop:fsat-ccs}
 સાબિત કરો.
 \end{prob}
 \tagendprob
@@ -129,20 +129,19 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. અલબત્ત, આ
 હવે ધારો કે~$\Gamma$ સાન્ત રીતે સંતોષ્ય છે.\iftag{FOL}{
   \olref{lem:fsat-henkin} મુજબ એવો સાન્ત રીતે સંતોષ્ય, સંતૃપ્ત ગણ
   $\Gamma'\supseteq\Gamma$ છે.}{} \olref{lem:fsat-lindenbaum} મુજબ
-~$\iftag{FOL}{\Gamma'}{\Gamma}$ને !!a{complete} અને સાન્ત રીતે સંતોષ્ય
+$\iftag{FOL}{\Gamma'}{\Gamma}$ને !!a{complete} અને સાન્ત રીતે સંતોષ્ય
 ગણ~$\Gamma^*$ સુધી વિસ્તારી શકાય છે\iftag{FOL}{, અને~$\Gamma^*$ હજી
-સંતૃપ્ત છે}{}. \olref[mod]{defn:termmodel}માંની કલમો પ્રમાણે
+સંતૃપ્ત છે}{}. \olref[mod]{defn:termmodel}ની જેમ
 \iftag{FOL}{પદ-નિદર્શ~$\Struct{M(\Gamma^*)}$}{!!{valuation}
-~$\pAssign{v(\Gamma^*)}$} રચો.\iftag{FOL}{ નોંધો કે
+$\pAssign{v(\Gamma^*)}$} રચો.\iftag{FOL}{ નોંધો કે
 \olref[mod]{prop:quant-termmodel} એ~$\Gamma^*$ સુસંગત છે (કે તે
 !!{complete} અથવા સંતૃપ્ત છે) એ વાત પર આધાર રાખતો નહોતો; તે ફક્ત
 $\Struct{M(\Gamma^*)}$ આવૃત છે એ હકીકત પર આધાર રાખતો હતો.}{}
-સત્યતા સહાયક પ્રમેય (\olref[mod]{lem:truth})ની સાબિતી ત્યારે પણ ચાલે
-છે જ્યારે \olref[ccs]{prop:ccs}ના સંદર્ભોને \olref{prop:fsat-ccs}ના
-સંદર્ભોથી બદલીએ\iftag{FOL}{, અને \olref[hen]{prop:saturated-instances}ના
-સંદર્ભોને \olref{prop:fsat-instances}ના સંદર્ભોથી બદલીએ}{}.
-
-
+સત્યતા લેમા (\olref[mod]{lem:truth})ની સાબિતી ત્યારે પણ ચાલે
+છે જ્યારે \olref[ccs]{prop:ccs}\iftag{FOL}{ અને
+\olref[hen]{prop:saturated-instances}}{}ના સંદર્ભોને
+\olref{prop:fsat-ccs}\iftag{FOL}{ અને \olref{prop:fsat-instances}ના, અનુક્રમે,}{ના}
+સંદર્ભોથી બદલીએ.
 \end{proof}
 
 
@@ -152,7 +151,7 @@ $\Struct{M(\Gamma^*)}$ આવૃત છે એ હકીકત પર આધા�
 \tagprob{FOL}
 \begin{prob}
 \olref[fol][com][cpd]{thm:compactness-direct}ની સાબિતી માટે જરૂરી
-સ્વરૂપમાં સત્યતા સહાયક પ્રમેય
+સ્વરૂપમાં સત્યતા લેમા
 (\olref[fol][com][mod]{lem:truth})ની સંપૂર્ણ સાબિતી લખો.
 \end{prob}
 \tagendprob
@@ -160,7 +159,7 @@ $\Struct{M(\Gamma^*)}$ આવૃત છે એ હકીકત પર આધા�
 \tagprob{notFOL}
 \begin{prob}
 \olref[pl][com][cpd]{thm:compactness-direct}ની સાબિતી માટે જરૂરી
-સ્વરૂપમાં સત્યતા સહાયક પ્રમેય
+સ્વરૂપમાં સત્યતા લેમા
 (\olref[pl][com][mod]{lem:truth})ની સંપૂર્ણ સાબિતી લખો.
 \end{prob}
 \tagendprob

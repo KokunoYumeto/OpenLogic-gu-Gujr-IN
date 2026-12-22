@@ -29,11 +29,10 @@ $\funfromto{X}{Y}$ અસ્તિત્વમાં છે તે બતાવ�
 \begin{prob}
 કોઈ પણ ગણો $X$ અને~$Y$ માટે
 $\funfromto{X}{Y}$ અસ્તિત્વમાં છે તે $\Zminus$માં
-સાબિત કરો. $\ZF$માં કામ કરતાં, $\setrank{X}$ અને $\setrank{Y}$ના
-આધારે $\setrank{\funfromto{X}{Y}}$ માટે સીમાઓ શોધો; ખાલી પ્રદેશ
-અને ખાલી સહપ્રદેશના કિસ્સા જુદા લો. ઉદાહરણથી બતાવો કે આ બે
-આપેલા સ્તરાંકો ચોક્કસ સ્તરાંક નક્કી કરતા જ હોય એવું નથી.
-\olref[sth][ord-arithmetic][using-addition]{rankcomputation} સાથે સરખાવો.
+સાબિત કરો. $\ZF$માં કામ કરતાં, $\setrank{X}$ અને
+$\setrank{Y}$ પરથી $\setrank{\funfromto{X}{Y}}$
+ગણો; \olref[sth][ord-arithmetic][using-addition]{rankcomputation}
+જેવી રીતે.
 \end{prob}
 
 આ વ્યાખ્યા થોડી સમજાવીએ. સરવાળા માટે તે
@@ -52,7 +51,7 @@ $A \times B$માં $n \cdot m$ ઘટકો હોય. તેથી
 અંકગણિત જેવું વધુ લાગે છે:
 
 \begin{prop}\ollabel{cardplustimescommute}
-$\cardplus$ અને $\cardtimes$ અદલબદલીય અને સહયોગી છે.
+$\cardplus$ અને $\cardtimes$ સમક્રમી અને સંગઠિત છે.
 \end{prop}
 
 \begin{proof}
@@ -62,12 +61,12 @@ $\cardplus$ અને $\cardtimes$ અદલબદલીય અને સહય�
 \cardfont{b})}{(\cardfont{b} \disjointsum \cardfont{a})}$
 અને $\cardeq{(\cardfont{a} \times
 \cardfont{b})}{(\cardfont{b} \times \cardfont{a})}$
-નોંધવું પૂરતું છે. સહયોગિતાનો પુરાવો સ્વાધ્યાય
+નોંધવું પૂરતું છે. સંગઠિતતાની સાબિતી સ્વાધ્યાય
 માટે છોડીએ છીએ.
 \end{proof}
 
 \begin{prob}
-$\cardplus$ અને $\cardtimes$ સહયોગી છે તે સાબિત કરો.
+$\cardplus$ અને $\cardtimes$ સંગઠિત છે તે સાબિત કરો.
 \end{prob}
 
 \begin{prop}\ollabel{cardopsmonotone}
@@ -146,13 +145,13 @@ $\chi_B \in \funfromto{A}{2}$ આ રીતે લો:
 \card{\funfromto{\card{A}}{2}} = 2^{\card{A}}$.
 \end{proof}
 
-આ ટૂંકો પુરાવો એક રીતે
+આ ટૂંકી સાબિતી એક રીતે
 \olref[sfr][siz][red-alt]{sec}ની ચર્ચાને પણ સમાવે છે.
 ત્યાં આપણે $\Pow{\omega}$ની અગણનીયતાને અનંત દ્વિઆધારી
-અનુક્રમોના ગણ $\Bin^\omega$ની અગણનીયતામાં કેવી રીતે
-``ઘટાડી'' શકાય તે બતાવ્યું હતું. હકીકતમાં
+પ્રતીકશ્રેણીઓના ગણ $\Bin^\omega$ની અગણનીયતામાં કેવી રીતે
+``ન્યૂનીકૃત કરી'' શકાય તે બતાવ્યું હતું. હકીકતમાં
 $\Bin^{\omega}$ એટલે $\funfromto{\omega}{2}$ જ;
-અને ઉપરનો પુરાવો બતાવે છે કે
+અને ઉપરની સાબિતી બતાવે છે કે
 \olref[sfr][siz][red-alt]{sec}ની દલીલમાં~$\omega$
 ને બદલે કોઈ પણ ગણ~$A$ લઈ શકીએ. પરિણામમાંથી
 ગણાંક ઘાતક્રિયા અંગે એક ટૂંકું તથ્ય પણ મળે છે:
@@ -163,7 +162,7 @@ $\cardfont{a} < \cardexpo{2}{\cardfont{a}}$.
 \end{cor}
 
 \begin{proof}
-કૅન્ટરના પ્રમેય
+કૅન્ટૉરના પ્રમેય
 (\olref[sfr][siz][car]{thm:cantor}) અને
 \olref{lem:SizePowerset2Exp} પરથી.
 \end{proof}
@@ -183,7 +182,7 @@ $\Real$ કઈ ``રીતે'' !!{nonenumerable} છે તે
 $\card{\Real} = \cardexpo{2}{\omega}$
 \end{thm}
 
-\begin{proof}[પુરાવાની રૂપરેખા]
+\begin{proof}[સાબિતીની રૂપરેખા]
 આ સાબિત કરવાની ઘણી રીતો છે. સૌથી સીધી રીત એ
 છે કે $\cardle{\Pow{\omega}}{\Real}$ અને
 $\cardle{\Real}{\Pow{\omega}}$ બતાવીએ; પછી
@@ -198,8 +197,8 @@ $\cardle{\Real}{\Pow{\omega}}$ બતાવીએ; પછી
 \begin{prob}
 $\cardle{\Pow{\omega}}{\Real}$ અને
 $\cardle{\Real}{\Pow{\omega}}$ બતાવીને
-\olref[sth][card-arithmetic][opps]{continuumis2aleph0}નો
-પુરાવો પૂર્ણ કરો.
+\olref[sth][card-arithmetic][opps]{continuumis2aleph0}ની
+સાબિતી પૂર્ણ કરો.
 \end{prob}
 
 \end{document}

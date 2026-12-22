@@ -1,0 +1,145 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: g1-halting-problem
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[gu]{inc}{cpi}{hal}
+\olsection{અટકવાની સમસ્યા દ્વારા અપૂર્ણતા}
+
+\begin{thm}\ollabel{thm:undecidable}
+જો $\Th{T}$ એ $\omega$-સુસંગત સિદ્ધાંત હોય જે બધા આદિમ
+પુનરાવર્તી સંબંધોનું નિરૂપણ કરે છે, તો $\Th{T}$ અનિર્ણેય છે.
+\end{thm}
+
+\begin{proof}
+  $\Th{T}$ બધાં આદિમ પુનરાવર્તી ફલનોનું નિરૂપણ કરતો હોવાથી, તે
+  ખાસ કરીને ક્લીનીના $T$ વિધેયનું નિરૂપણ કરે છે. એટલે કે, એવું
+  !!{formula}~$!T(e, x, s)$ અસ્તિત્વમાં છે કે જેના માટે:
+  \begin{enumerate}
+    \item\ollabel{case:def} જો $\cfind{e}(n) \fdefined$ હોય તો એવો $k \in \Nat$ છે
+    કે $\Th{T} \Proves !T(\num{e}, \num{n}, \num{k})$, અને
+    \item\ollabel{case:undef} જો $\cfind{e}(n) \fundefined$ હોય, તો બધા $k \in \Nat$ માટે,
+    $\Th{T} \Proves \lnot !T(\num{e}, \num{n}, \num{k})$.
+  \end{enumerate}
+  આપણે બતાવીશું કે જો $\Th{T}$ એ $\omega$-સુસંગત હોય અને બધા આદિમ
+  પુનરાવર્તી સંબંધોનું નિરૂપણ કરે, તો આપણે
+  ગણ $K = \Setabs{e}{\cfind{e}(e) \fdefined}$, એટલે કે ``સ્વ-અટકવાની
+  સમસ્યા''નો નિર્ણય કરી શકીએ.
+
+  $\Th{T}$ એક સિદ્ધાંત હોવાથી, તે ફલિતતા હેઠળ બંધ છે. ખાસ
+  કરીને જો $\Th{T} \Proves !T(\num{e}, \num{e}, \num{k})$ હોય, તો
+  $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$ પણ થાય.
+  \olref{case:def} સાથે મળીને આનો અર્થ એ થાય છે કે જો $\cfind{e}(e) \fdefined$,
+  તો $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$. બીજી
+  તરફ, $\Th{T}$ એ $\omega$-સુસંગત હોવાથી, આપણી પાસે બંને એકસાથે ન હોઈ શકે:
+  $\Th{T} \Proves \lnot !T(\num{e}, \num{e}, \num{k})$ બધા $k
+  \in \Nat$ માટે અને સાથોસાથ $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e},
+  z)]$. તેથી, \olref{case:undef} મુજબ, જો $\cfind{e}(e) \fundefined$, તો $\Th{T} \Proves/
+  \lexists[z][!T(\num{e}, \num{n}, z)]$. એકસાથે જોતાં, આપણને મળે છે કે
+  $\cfind{e}(e) \fdefined$ ત્યારે અને માત્ર ત્યારે જ, જ્યારે $\Th{T} \Proves \lexists[z][!T(\num{e},
+  \num{n}, z)]$.
+
+  જો $\Th{T}$ નિર્ણેય હોત, તો આ આપણને એ ઉત્તર આપવા દેત કે
+  $\cfind{e}(e)$ વ્યાખ્યાયિત છે કે નહીં, એટલે કે $e \in K$ છે કે નહીં, એ નિર્ણય કરીને કે
+  $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$ છે કે નહીં.
+  પરંતુ $K$ અનિર્ણેય છે (\olref[cmp][thy][ncp]{thm:K}).
+\end{proof}
+
+\begin{thm}
+  \ollabel{thm:complete-decidable}
+  જો\/ $\Th{T}$ એ !!a{complete}, સુસંગત, !!{c.e.} સિદ્ધાંત હોય, તો
+  $\Th{T}$ નિર્ણેય છે.
+\end{thm}
+
+\begin{proof}
+  અનૌપચારિક રીતે, આપણે !!a{c.e.} સિદ્ધાંતનાં બધાં પ્રમેયોની સંગણકીય
+  પરિગણના કરી શકીએ છીએ. $\Th{T} \Proves !A$ છે કે નહીં તે આપેલા $!A$ માટે નક્કી કરવા,
+  બસ બધાં પ્રમેયોની આ પરિગણનામાં ત્યાં સુધી શોધ કરો જ્યાં સુધી આપણને
+  $!A$ અથવા~$\lnot !A$ ન મળે. $\Th{T}$ એ !!{complete} હોવાથી, આખરે આ
+  બનવું જ જોઈએ. જ્યારે પરિગણનામાં $!A$ દેખાય ત્યારે આપણે
+  જાણીએ છીએ કે $\Th{T} \Proves !A$. સુસંગતતા ખાતરી આપે છે કે $!A$ અને
+  $\lnot !A$માંથી ફક્ત એક જ પ્રમેય છે. આમ, જ્યારે પરિગણનામાં $\lnot !A$ દેખાય ત્યારે આપણે
+  જાણીએ છીએ કે $\Th{T} \Proves/ !A$.
+
+  વધુ ઔપચારિક રીતે, $\Th{T}$ પૂર્ણ, સુસંગત અને
+  કોઈ સંગણનીય ફલન~$f$ વડે પરિગણિત હોવાથી,
+  $\Th{T}$નાં પ્રમેયોની ગડેલ-સંખ્યાઓના ગણનો પૂરક ગણ આ છે:
+  \[\Complement{\Gn{\Th{T}}} = \Setabs{n}{\lexists[k][(\lnot
+  \fn{Sent}(n) \lor (\Gn{\lnot} \concat f(k)) = n)]},\] ($\Gn{!A} \in
+  \Nat \setminus \Gn{\Th{T}}$ ત્યારે અને માત્ર ત્યારે જ, જ્યારે $!A$ વાક્ય જ ન હોય અથવા તેનો
+  નિષેધ~$\Th{T}$નું પ્રમેય હોય.
+  \olref[cmp][thy][eqc]{thm:exists-char} મુજબ, $\Complement{\Gn{\Th{T}}}$
+  એ !!{c.e.} છે, અને તેથી \olref[cmp][thy][cmp]{thm:ce-comp} મુજબ, $\Th{T}$
+  નિર્ણેય છે.
+\end{proof}
+
+\begin{cor}
+  જો\/ $\Th{T}$ એ $\omega$-સુસંગત, !!{c.e.} હોય અને બધા આદિમ
+  પુનરાવર્તી સંબંધોનું નિરૂપણ કરે, તો તે અપૂર્ણ છે.
+\end{cor}
+
+\begin{proof}
+  ધારો કે $\Th{T}$ પૂર્ણ છે. $\omega$-સુસંગત સિદ્ધાંતો
+  સુસંગત હોવાથી, $\Th{T}$ એ \olref{thm:complete-decidable} મુજબ
+  સુસંગત અને નિર્ણેય છે. આ
+  \olref{thm:undecidable} સાથે વિરોધાભાસ ઊભો કરે છે.
+\end{proof}
+
+ગડેલના પ્રથમ અપૂર્ણતા પ્રમેયની આ સાબિતી, વિકર્ણ લેમા દ્વારા
+થતી સાબિતીથી વિપરીત, અનિર્ણેય વાક્યનું ઉદાહરણ પૂરું પાડતી નથી
+(જુઓ \olref[inc][inp][1in]{sec}).
+
+\begin{thm}\ollabel{thm:g1} ધારો કે $\Th{T}$ એ $\omega$-સુસંગત
+  !!{c.e.} સિદ્ધાંત છે જે બધા આદિમ પુનરાવર્તી સંબંધોનું નિરૂપણ કરે છે.
+  તો એવું !!a{sentence}~$G$ અસ્તિત્વમાં છે કે $\Th{T} \Proves/ G$ અને
+  $\Th{T} \Proves/ \lnot G$. $G$ને\/
+  $\Th{T}$ની સંગણનીય પરિગણના પરથી સ્પષ્ટપણે નિર્દિષ્ટ કરી શકાય છે.
+\end{thm}
+
+\begin{proof}
+  ધારો કે $f$ એ $\Th{T}$ની સંગણનીય પરિગણના છે.
+  ફલન~$g(e)$ પર વિચાર કરો જે $0$ પરત કરે છે, જો
+  $\lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ની સાબિતી માટે $f$નો ઉપયોગ કરીને કરેલી શોધ સફળ થાય,
+  અને જો ન થાય તો અવ્યાખ્યાયિત રહે છે. ધારો કે $k$ એ $g$નો સૂચક છે, એટલે કે $g
+  = \cfind{k}$. તો $g(e) \fdefined$ ત્યારે અને માત્ર ત્યારે જ, જ્યારે $\Th{T} \Proves
+  \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$, $g$ની વ્યાખ્યા મુજબ.
+  પરિણામે એવો $m$ અસ્તિત્વમાં છે કે $T(k, e, m)$ ત્યારે અને માત્ર ત્યારે જ, જ્યારે $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$. $e = k$ લેતાં,
+  આપણને મળે છે કે એવો $m$ અસ્તિત્વમાં છે કે $T(k, k, m)$ ત્યારે અને માત્ર ત્યારે જ, જ્યારે $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$.
+
+  ધારો કે $g(k) \fdefined$, એટલે કે $\cfind{k}(k) \fdefined$, એટલે કે
+  કોઈ $m$ માટે $T(k, k, m)$ સાચું છે. અગાઉની સમકક્ષતા મુજબ, આપણને
+  મળે છે કે $\Th{T} \Proves \lnot\lexists[z][!T(\num{k}, \num{k},
+  z)]$. બીજી તરફ, $\Th{T}$ એ $T$નું નિરૂપણ કરતો હોવાથી, આપણને મળે છે કે
+  $\Th{T} \Proves !T(\num{k}, \num{k}, \num{m})$, અને તેથી $\Th{T}
+  \Proves \lexists[z][!T(\num{k}, \num{k}, z)]$ પણ મળે છે. આ
+  $\Th{T}$ની સુસંગતતા સાથે વિરોધાભાસ ઊભો કરે છે. આપણે તારણ કાઢી શકીએ છીએ કે $g(k) \fundefined$,
+  એટલે કે, $\Th{T} \Proves/ \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$.
+
+  $g(k) \fundefined$ હોવાથી, $T(k, k, m)$ એ કોઈ પણ $m$ માટે સાચું નથી.
+  $\Th{T}$ એ $T$નું નિરૂપણ કરતો હોવાથી, આપણને મળે છે કે $\Th{T} \Proves \lnot
+  !T(\num{k}, \num{k}, \num{m})$ બધા~$m$ માટે. $\Th{T}$ એ
+  $\omega$-સુસંગત હોવાથી, $\Th{T} \Proves/ \lexists[z][!T(\num{k},
+  \num{k}, z)]$.
+
+  આપણે બતાવ્યું છે કે આપણે વાક્ય $G$ને
+  $\lnot\lexists[z][!T(\num{k}, \num{k}, z)]$ લઈ શકીએ છીએ. જો આપણી પાસે
+  $g$નું સ્પષ્ટ વર્ણન હોય, તો આપણે એવો~$k$ નક્કી કરી શકીએ છીએ જે $g$નો સૂચક છે.
+  $T$ના સ્પષ્ટ વર્ણન અને
+  $T$ની $\Th{T}$માં !!a{formula}~$!T$ તરીકે નિરૂપ્યતાની અસરકારક સાબિતી સાથે મળીને, આપણને મળે છે
+  કે $G$ને
+  $\Th{T}$ની સંગણનીય પરિગણના પરથી અસરકારક રીતે શોધી શકાય છે.
+\end{proof}
+
+યાદ રાખો કે $\lexists[z][!T(\num{e}, \num{k}, z)]$ ``કહે છે કે''
+$\cfind{e}(k)\fdefined$. પરિણામે, $\lexists[z][!T(\num{k},
+\num{k}, z)]$ ``કહે છે કે'' $g(k) = \cfind{k}(k)\fdefined$, અથવા કે
+$g$ સ્વ-અટકે છે. બીજા શબ્દોમાં, $g$ એ
+$\Th{T}$માં એવા સૂત્રની સાબિતી શોધે છે જે કહે છે ``$g$ સ્વ-અટકતું નથી'' અને જો એવી સાબિતી
+અસ્તિત્વમાં હોય તો અટકે છે, પરંતુ જો ન હોય તો અટકતું નથી.
+
+\end{document}

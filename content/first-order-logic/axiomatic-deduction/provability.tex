@@ -74,16 +74,16 @@ $\Gamma \Proves !B$.}{}
 કારણ કે $\Gamma_0 \subseteq \Gamma$ અને $\Gamma_1 \subseteq \Gamma$,
 તેથી $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; આથી $\Gamma \Proves \lfalse$.
 
-\item માનો કે $\Gamma_0 \cup\{!A\} \Proves \lfalse$.
+\item માનો કે $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & ધારણા \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & નિગમન પ્રમેય\\
-3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\
-4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & ધારણા \\
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & નિગમન પ્રમેય\\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\
+4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
 
-\item માનો કે $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ અને
+\item માનો કે $\Gamma \cup \{ !A \} \Proves \lfalse$ અને
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
 
 \begin{derivation} 
@@ -101,10 +101,10 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
 
 % prop:provability-lor-left 
 \tagitem{defOr}{}{
-\iftag{probOr}{કસરત.}{કસરત.}}
+\iftag{probOr}{સ્વાધ્યાય.}{સ્વાધ્યાય.}}
 
 % prop:provability-lor-right 
-\tagitem{defOr}{}{ \iftag{probOr}{કસરત.}{
+\tagitem{defOr}{}{ \iftag{probOr}{સ્વાધ્યાય.}{
 માનો કે $\Gamma_0 \Proves !A$.
 
 \begin{derivation} 
@@ -118,13 +118,13 @@ $\Gamma \Proves !B$ હોય ત્યારે
 સાબિતી સમાન છે.}}
 
 % prop:provability-land-left 
-\tagitem{defAnd}{}{ \iftag{probAnd}{કસરત}{
+\tagitem{defAnd}{}{ \iftag{probAnd}{સ્વાધ્યાય}{
 માનો કે $\Gamma_0 \Proves !A \land !B$
 
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A \land !B$ & ધારણા \\
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
-3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
+3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
 આથી $\Gamma \Proves !A$.
@@ -133,12 +133,11 @@ $\Gamma \Proves !B$
 પણ બતાવે છે.}}
 
 % prop:provability-land-right
-\tagitem{defAnd}{}{\iftag{probAnd}{કસરત.}{કસરત.}}
+\tagitem{defAnd}{}{\iftag{probAnd}{સ્વાધ્યાય.}{સ્વાધ્યાય.}}
 
 % prop:provability-mp 
-\tagitem{defIf}{}{ \iftag{probIf}{કસરત.}{ એવો સામાન્ય સાન્ત
-$\Gamma_0 \subseteq \Gamma$ પસંદ કરો કે $\Gamma_0 \Proves !A$ અને
-$\Gamma_0 \Proves !A \lif !B $ બંને હોય.
+\tagitem{defIf}{}{ \iftag{probIf}{સ્વાધ્યાય.}{ માનો કે
+$\Gamma_0 \Proves !A$ અને $\Gamma_0 \Proves !A \lif !B $ બંને છે.
 
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A$ & ધારણા \\
@@ -146,12 +145,12 @@ $\Gamma_0 \Proves !A \lif !B $ બંને હોય.
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
-કારણ કે $\Gamma_0 \subseteq \Gamma$,
+કારણ કે $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$,
 આથી $\Gamma \Proves !B$.
 }}
 
 % prop:provability-lif 
-\tagitem{defIf}{}{\iftag{probIf}{કસરત.}{પહેલાં
+\tagitem{defIf}{}{\iftag{probIf}{સ્વાધ્યાય.}{પહેલાં
 માનો કે $\Gamma \Proves \lnot !A$.
     
 \begin{derivation} 
@@ -189,7 +188,7 @@ $\lforall[x][!A]$ પણ હોય.
 $\Gamma \Proves \lforall[x][!A]$ મળે.
 હવે માનો કે $\Gamma \Proves !B$ અને
 $\Gamma \Proves !B \lif !A$ હોવાથી
-MPથી $!A$ મળે છે. આગમન-પરિકલ્પનાથી
+MPથી $!A$ મળે છે. આગમન-પૂર્વધારણાથી
 $\Gamma \Proves \lforall[x][!B]$ અને
 $\Gamma \Proves \lforall[x][( !B \lif !A)]$.
 પરંતુ \textbf{Ax2}થી આ પણ મળે:
@@ -210,13 +209,13 @@ $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$;
 $!A$ની સાબિતી માનો, જેથી $!A=!A_n$.
 $!A_1,\ldots,!A_n$માં ન આવતું
 ચલ $x$ પસંદ કરો અને
-નવો અનુક્રમ લો:
+નવી શ્રેણી લો:
 $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$
-આવો અનુક્રમ $\Gamma$માંથી
+આવી શ્રેણી $\Gamma$માંથી
 $\Subst{!A}{x}{c}$ની સાબિતી છે.
 ખરેખર, દરેક $i=1,\ldots,n$ માટે:
 \begin{itemize}
-\item જો $!A_i$ સ્વયંસિદ્ધિ હોય, તો
+\item જો $!A$ સ્વયંસિદ્ધિ હોય, તો
 $\Subst{!A_i}{x}{c}$ પણ સ્વયંસિદ્ધિ છે;
 \item જો $!A_i \in \Gamma$, તો
 $c$ એ $\Gamma$માં નથી,
@@ -228,7 +227,7 @@ $\Subst{(!A_j \lif !A_i)}{x}{c}
 = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$
 પર MP લગાવી $\Subst{!A_i}{x}{c}$ મળે.
 \end{itemize}
-નવા અનુક્રમમાં !!{constant} $c$
+નવી શ્રેણીમાં !!{constant} $c$
 હવે આવતું નથી તે સ્પષ્ટ છે.
 હવે $\Gamma$નાં જે !!{formula}s
 $\Subst{!A}{x}{c}$ની !!{derivation}માં
@@ -250,9 +249,9 @@ $x$ એ $!A$માં બિલકુલ ન આવતું
 બદલવાનો છે: $x$ એ $!A$માં
 મુક્ત ન હોય અને $!A$માં
 $c$ની જગ્યાએ મૂકવા !!{free for}
-હોય. બંધ !!{variable} બદલીને
-આ કરી શકાય છે; તેથી પહેલાં
-એ જ સાબિત કરીશું.
+હોય. સ્પષ્ટ છે કે બદ્ધ !!{variable} બદલીને
+આ કરી શકાય છે---તેથી પહેલાં
+એ જ સાબિત કરવા જઈએ છીએ.
 \end{explain}
 
 \begin{lem}
@@ -265,27 +264,26 @@ $\Subst{!A}{y}{c}$માં $y$ની
 \end{lem}
 
 \begin{proof} જો $x$ એ
-$\Subst{!A}{y}{c}$માં
+$\Subst{!A}{y}{x}$માં
 $y$ની જગ્યાએ મૂકવા
 !!{free for} ન હોય,
 તો $\Subst{!A}{y}{c}$માં
-$y$નું કોઈ મુક્ત આગમન
+$y$ની કોઈ મુક્ત ઘટના
 $\lforall[x]$ પરિમાણકના
 વ્યાપમાં પડે. પરંતુ
-પરિકલ્પના મુજબ $y$
+પૂર્વધારણા મુજબ $y$
 એ $!A$માં મુક્ત નથી;
-તેથી આવા બધા આગમનો
-$\Subst{}{y}{c}$ અવેજીથી
-આવે છે. એટલે $c$નું
-કોઈ આગમન $\lforall[x]$ના
+તેથી આવી બધી ઘટનાઓ
+$\Subst{}{y}{c}$ પ્રતિસ્થાપનથી
+આવે છે. એટલે $c$ની
+કોઈ ઘટના $\lforall[x]$ના
 વ્યાપમાં પડે અને $x$
 એ $!A$માં $c$ની
 જગ્યાએ મૂકવા
 !!{free for} ન રહે.
-
 \end{proof}
 
-\begin{lem}[બંધ ચલનું પરિવર્તન]
+\begin{lem}[બદ્ધ ચલનું પરિવર્તન]
 \ollabel{lem:ChangeBdVar} 
 જો $x$ અને $y$ એ $!A$માં મુક્ત
 ન હોય અને બંને $!A$માં $c$ની
@@ -296,7 +294,7 @@ $\Subst{}{y}{c}$ અવેજીથી
 \end{lem}
 
 \begin{proof}
-પરિકલ્પનાથી $y$ એ $!A$માં
+પૂર્વધારણાથી $y$ એ $!A$માં
 $c$ની જગ્યાએ મૂકવા !!{free for}
 છે અને $x$ એ $!A$માં મુક્ત
 નથી; તેથી અગાઉના
@@ -328,7 +326,7 @@ $\lforall[x][\Subst{!A}{x}{c}] \Proves \lforall[y][\Subst{!A}{y}{c}]$,
 $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
 [\Subst{!A}{x}{c}]$ની
 સાબિતી સંપૂર્ણ
-સમમિત છે; તેથી
+સંમિત છે; તેથી
 ટોટોલોજી વડે
 નિષ્કર્ષ મળે છે.
 \end{proof}
@@ -356,12 +354,12 @@ $y$ એ $!A$માં બિલકુલ
 $!A$માં મુક્ત નથી
 અને $!A$માં $c$ની જગ્યાએ
 મૂકવા !!{free for} પણ છે.
-વળી, પરિકલ્પના મુજબ
+વળી, પૂર્વધારણા મુજબ
 $x$ એ $!A$માં
 મુક્ત નથી અને
 $!A$માં $c$ની જગ્યાએ
 મૂકવા !!{free for} છે.
-એટલે બંધ !!{variable}
+એટલે બદ્ધ !!{variable}
 બદલવાની શરતો પૂરી થાય છે:
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[y][\Subst{!A}{y}{c}]$;
@@ -382,7 +380,7 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \begin{proof} 
 \begin{tagenumerate}{prvEx,prvAll} 
 %%Need axioms for exists
-\tagitem{prvEx}{કસરત.}{}
+\tagitem{prvEx}{સ્વાધ્યાય.}{}
 \tagitem{prvAll} {માનો કે $\Gamma_0 \Proves \lforall[x][!A(x)]$.
 
 \begin{derivation} 

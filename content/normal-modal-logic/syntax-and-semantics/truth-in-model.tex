@@ -8,13 +8,13 @@
 
 \olfileid[gu]{nml}{syn}{tru}
 
-\olsection{નિદર્શનમાં સત્યતા}
+\olsection{નિદર્શમાં સત્યતા}
 
-ક્યારેક કોઈ નિદર્શનના દરેક જગતમાં કયાં !!{formula}s સત્ય છે
+ક્યારેક આપેલા નિદર્શના દરેક જગતમાં કયાં !!{formula}s સત્ય છે
 તે જાણવામાં આપણને રસ હોય છે. તે માટે સંકેત રજૂ કરીએ.
 
 \begin{defn}
-  !!^a{formula}~$!A$ એ નિદર્શન $M = \tuple{W, R,
+  !!^a{formula}~$!A$ એ નિદર્શ $M = \tuple{W, R,
     V}$માં \emph{સત્ય} છે, જે $\mSat{M}{!A}$થી દર્શાવાય છે,
   ત્યારે અને માત્ર ત્યારે જ જ્યારે દરેક $w \in W$ માટે
   $\mSat{M}{!A}[w]$ હોય.
@@ -34,13 +34,13 @@
   \begin{enumerate}
   \item જો $\mSat{M}{!A}$ હોય તો $!A$ એ $W$ના બધા જગતોમાં
     સત્ય છે. $W \neq \emptyset$ હોવાથી $\mSat{M}{\lnot!A}$
-    શક્ય નથી; નહીંતર કોઈ એક જગતમાં $!A$ સત્ય પણ અને અસત્ય પણ
+    શક્ય નથી; નહિતર કોઈ એક જગતમાં $!A$ સત્ય પણ અને અસત્ય પણ
     હોવું પડે.
 
     બીજી બાજુ, જો $\mSat/{M}{\lnot !A}$ હોય તો $!A$ એ કોઈ
     $w \in W$માં સત્ય છે. તે પરથી \emph{દરેક}~$w \in W$ માટે
     $\mSat{M}{!A}[w]$ ફલિત થતું નથી. ઉદાહરણ તરીકે,
-    \olref[rel]{fig:simple}ના નિદર્શનમાં $\mSat/{M}{\lnot p}$
+    \olref[rel]{fig:simple}ના નિદર્શમાં $\mSat/{M}{\lnot p}$
     અને $\mSat/{M}{p}$ બંને છે.
   \item $\mSat{M}{!A \lif !B}$ અને $\mSat{M}{!A}$ માનો.
     $\mSat{M}{!B}$ બતાવવા માટે $w \in W$ કોઈપણ જગત લો.
@@ -48,11 +48,11 @@
     હોવાથી $\mSat{M}{!B}[w]$ છે. $w$ ગમે તે હતું, તેથી
     $\mSat{M}{!B}$.
 
-    વિપરીત વિધાન ખોટું છે તે બતાવવા એવું નિદર્શન
+    વિપરીત વિધાન ખોટું છે તે બતાવવા એવું નિદર્શ
     $\mModel{M}$ જોઈએ જેમાં $\mSat{M}{!A}$ હોય તો
     $\mSat{M}{!B}$ હોય, છતાં $\mSat/{M}{!A \lif !B}$ હોય.
-    ફરી \olref[rel]{fig:simple}નું નિદર્શન લો:
-    $\mSat/{M}{p}$ હોવાથી (પૂર્વપક્ષ ખોટો હોવાથી)
+    ફરી \olref[rel]{fig:simple}નું નિદર્શ લો:
+    $\mSat/{M}{p}$ હોવાથી (તુચ્છ રીતે)
     $\mSat{M}{p}$ હોય તો $\mSat{M}{q}$ હોય એવું વિધાન સાચું છે.
     તેમ છતાં $\mSat/{M}{p \lif
       q}$ છે, કેમ કે~$w_1$માં $p$ સત્ય છે અને $q$ અસત્ય છે.
@@ -61,7 +61,7 @@
 
 \begin{prob}
   માત્ર $p_1$, $p_2$, $p_3$ને !!{propositional variable}s તરીકે
-  ધરાવતી ભાષા માટે નીચેનું નિદર્શન $\mModel{M}$ વિચારો:
+  ધરાવતી ભાષા માટે નીચેનું નિદર્શ $\mModel{M}$ વિચારો:
   \begin{center}
     \begin{tikzpicture}[modal]
       \node[world] (w1) [label={[align=right]left:\mTrue{p_1}\\\mFalse{p_2}\\\mFalse{p_3}}]
@@ -76,16 +76,16 @@
       \draw[->] (w1) to (w3); 
     \end{tikzpicture}
   \end{center}
-  નીચેના !!{formula}s અને સૂત્ર-ઢાંચા નિદર્શન
+  નીચેના !!{formula}s અને સૂત્ર-પ્રરૂપો નિદર્શ
   $\mModel{M}$માં, એટલે કે $\mModel{M}$ના દરેક જગતમાં, સત્ય છે?
   સમજાવો.
   \begin{enumerate}
-  \item $p\lif \Diamond p$ ($p$ પરમાણુ હોય ત્યારે);
+  \item $p\lif \Diamond p$ ($p$ આણ્વિક હોય ત્યારે);
   \item $!A\lif \Diamond !A$ ($!A$ કોઈપણ સૂત્ર હોય ત્યારે);
-  \item $\Box p \lif p$ ($p$ પરમાણુ હોય ત્યારે);
-  \item $\lnot p \lif \Diamond \Box p$ ($p$ પરમાણુ હોય ત્યારે);
+  \item $\Box p \lif p$ ($p$ આણ્વિક હોય ત્યારે);
+  \item $\lnot p \lif \Diamond \Box p$ ($p$ આણ્વિક હોય ત્યારે);
   \item $\Diamond \Box !A$ ($!A$ કોઈપણ સૂત્ર હોય ત્યારે);
-  \item $\Box \Diamond p$ ($p$ પરમાણુ હોય ત્યારે).
+  \item $\Box \Diamond p$ ($p$ આણ્વિક હોય ત્યારે).
   \end{enumerate}
 \end{prob}
 

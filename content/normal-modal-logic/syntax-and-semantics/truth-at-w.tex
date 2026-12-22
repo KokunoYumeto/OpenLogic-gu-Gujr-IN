@@ -10,10 +10,10 @@
 
 \olsection{જગતમાં સત્યતા}
 
-દરેક મોડલ નિદર્શન તેમાં કયા જગતમાં કયાં મોડલ !!{formula}s
-સત્ય ગણાય છે તે નક્કી કરે છે. ``નિદર્શન $\mModel{M}$
+દરેક મોડલ નિદર્શ તેમાં કયા જગતમાં કયાં મોડલ !!{formula}s
+સત્ય ગણાય છે તે નક્કી કરે છે. ``નિદર્શ $\mModel{M}$
 !!{formula}~$!A$ને જગત~$w$માં સત્ય બનાવે છે'' એ સંબંધ
-સંબંધાત્મક અર્થવિજ્ઞાનનો મૂળભૂત ખ્યાલ છે. આ સંબંધ
+સંબંધાત્મક અર્થવિચારનો મૂળભૂત ખ્યાલ છે. આ સંબંધ
 આગમનાત્મક રીતે વ્યાખ્યાયિત થાય છે અને બિનમોડલ
 કારકો માટે સત્યતાસારણીઓથી મળતી સામાન્ય વ્યાખ્યા
 સાથે મેળ ખાય છે.
@@ -24,7 +24,7 @@
   વ્યાખ્યાયિત થાય છે:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[w]$ ક્યારેય નહીં.}}{}
-  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M}{\ltrue}[w]$ હંમેશા.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M}{\ltrue}[w]$ હંમેશાં.}}{}
   \item $\mSat{M}{p}[w]$ ત્યારે અને માત્ર ત્યારે જ જ્યારે $w \in V(p)$.
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ ત્યારે અને માત્ર ત્યારે જ જ્યારે
     $\mSat/{M}{!B}[w]$}.}{}
@@ -58,7 +58,7 @@ $R$ સ્વવાચક હોય, ત્યારે એ ફલિત થા�
 $\mSat/{M}{\Diamond !A}[w]$ હોય છે.
 
 \begin{prob}
-  \olref[nml][syn][rel]{fig:simple}ના નિદર્શનને વિચારો.
+  \olref[nml][syn][rel]{fig:simple}ના નિદર્શને વિચારો.
   નીચેનામાંથી કયાં સાચાં છે?
     \begin{enumerate}
     \item $\mSat{M}{q}[w_1]$;
@@ -95,7 +95,7 @@ $\mSat/{M}{\Diamond !A}[w]$ હોય છે.
       ત્યારે જ જ્યારે $Rww'$ ધરાવતા બધા $w'$ માટે $\mSat{M}{!A}[w']$ હોય.
       ફરી $\mSat{M}{}[w]$ની વ્યાખ્યા મુજબ, આ ત્યારે અને માત્ર ત્યારે જ
       જ્યારે $\mSat{M}{\Box !A}[w]$ હોય.
-    \item \iftag{probDiamond}{અભ્યાસપ્રશ્ન.}{$\mSat{M}{\lnot\Box\lnot !A}[w]$
+    \item \iftag{probDiamond}{સ્વાધ્યાય.}{$\mSat{M}{\lnot\Box\lnot !A}[w]$
       ત્યારે અને માત્ર ત્યારે જ જ્યારે $\mSat/{M}{\Box\lnot !A}$.
       $\mSat{M}{\Box\lnot !A}[w]$ ત્યારે અને માત્ર ત્યારે જ જ્યારે
       $Rww'$ ધરાવતા બધા $w'$ માટે $\mSat{M}{\lnot !A}[w']$ હોય. તેથી
@@ -111,19 +111,19 @@ $\mSat/{M}{\Diamond !A}[w]$ હોય છે.
 \end{proof}
 
 \begin{probtag}{probDiamond}
-  \olref[nml][syn][trw]{prop:dual}નું પ્રમાણ પૂર્ણ કરો.
+  \olref[nml][syn][trw]{prop:dual}ની સાબિતી પૂર્ણ કરો.
 \end{probtag}
 \end{tagblock}
 
 \begin{prob}
-  માનો કે $\mModel{M} = \tuple{W, R, V}$ નિદર્શન છે
+  માનો કે $\mModel{M} = \tuple{W, R, V}$ નિદર્શ છે
   અને $w_1, w_2 \in W$ માટે નીચેની શરતો છે:
   \begin{enumerate}
   \item $w_1 \in V(p)$ જો અને માત્ર જો $w_2 \in V(p)$
     (દરેક !!{propositional variable} $p$ માટે); અને
   \item બધા $w \in W$ માટે: $Rw_1w$ જો અને માત્ર જો $Rw_2w$.
   \end{enumerate}
-  !!{formula}s પર અનુમાન વડે બતાવો કે બધા !!{formula}s $!A$ માટે:
+  !!{formula}s પર આગમન વડે બતાવો કે બધા !!{formula}s $!A$ માટે:
   $\mSat{M}{!A}[w_1]$ જો અને માત્ર જો $\mSat{M}{!A}[w_2]$.
 \end{prob}
 
