@@ -54,11 +54,9 @@ $\lexists[x][!A(x)]$માં, નિષ્કર્ષ~$!C$માં, અથવ
 (ધારણાઓ $!A(a)$ સિવાય) આવતો નથી. અનુમાન \Elim{\lexists}ના $a$ને
 આપણે \emph{આઇગનચલ} કહીએ છીએ.
 
-\Intro{\lforall} અથવા \Elim{\lexists} અનુમાનનાં આધારવિધાનોમાં
-કે એ આધારવિધાનો સુધી લઈ જતી !!{derivation}sમાં !!{undischarged}
-રહેતી કોઈ ધારણામાં આઇગનચલ ન આવે એવી શરતને
-\emph{આઇગનચલ-શરત} કહે છે.
 
+\Intro{\lforall} અને \Elim{\lexists} અનુમાનોમાં $a$ પરનાં આ નિયંત્રણોને
+\emph{આઇગનચલ-શરત} કહે છે.
 \begin{explain}
 આ પ્રથા યાદ કરો: $!A$ એવું !!a{formula} હોય જેમાં !!{variable}~$x$ મુક્ત હોય,
 તો આપણે તેને~$!A(x)$ લખીને દર્શાવીએ છીએ. એ જ સંદર્ભમાં $!A(t)$ એ
@@ -93,7 +91,7 @@ $\lforall[x][\Atom{\Obj P}{a,x}]$નું યોગ્ય અનુમાન �
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 પરંતુ $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.

@@ -76,7 +76,7 @@ $\lif$ની જ ચિંતા કરીએ છીએ, કારણ કે ત
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$ \lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -94,7 +94,7 @@ $\lif$ની જ ચિંતા કરીએ છીએ, કારણ કે ત
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -115,7 +115,7 @@ $\lif$ની જ ચિંતા કરીએ છીએ, કારણ કે ત
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -137,7 +137,7 @@ $\lif$ની જ ચિંતા કરીએ છીએ, કારણ કે ત
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -165,8 +165,10 @@ $\lnot$ છે. અહીં \LeftR{\lor} અથવા \RightR{\lnot}, બંન
 \end{prooftree}
 હવે \LeftR{\land} કે \LeftR{\lor}, કયો નિયમ જોવો તેની પસંદગી છે.
 \LeftR{\land} નિયમ લગાડીએ તો શું થાય તે જોઈએ: આપણે કાં તો સિક્વન્ટ
-$!A, \lnot !A \lor !B \Sequent \quad$થી અથવા સિક્વન્ટ
-$!B, \lnot !A \lor !B \Sequent \quad$થી શરૂ કરી શકીએ છીએ.
+$!A,
+\lnot !A \lor \lnot !B \Sequent \quad$થી અથવા સિક્વન્ટ
+$!B, \lnot !A
+\lor \lnot !B \Sequent \quad$થી શરૂ કરી શકીએ છીએ.
 !!{derivation} એ $!A$ અને $!B$ની દૃષ્ટિએ સંમિત છે, તેથી પહેલું લઈએ:
 \begin{prooftree}
 \AxiomC{}
@@ -325,6 +327,6 @@ $!A \lor \lnot !A$ની એક નકલ રાખી શકીએ છીએ; �
 \item $(!A \lif !B) \lif !A \Sequent !A$.
 \item $\Sequent (!A \lif !B) \lor (!B \lif !C)$.
 \end{enumerate}
-(આ બધા માટે $\RightR{\Contraction}$ નિયમ જરૂરી છે.)
+(પહેલા, બીજા અને ચોથા સિવાય બાકીના બધા માટે સંકોચનનો નિયમ જરૂરી છે.)
 \end{prob}
 \end{document}

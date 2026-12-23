@@ -30,17 +30,20 @@
   formula}s બંને શાખાના છેડા બને છે.
 
 સંકુલ !!{signed formula} પર લગાડેલો નિયમ એવાં
-!!{signed formula}s ઉમેરે છે જે સીધાં ઉપ-!!{formula}s હોય છે.
+!!{signed formula}s ઉમેરે છે જે સીધાં ઉપ-!!{formula}s હોય છે\iftag{FOL}{ (અથવા, પરિમાણકોના કિસ્સામાં,
+તેમનાં દૃષ્ટાંતો)}{}.
 નિયમો જોડમાં આવે છે---બે
 ચિહ્નોમાંથી દરેક માટે એક નિયમ. દાખલા તરીકે, નિયમ
 $\TRule{\True}{\land}$ એ $\sFmla{\True}{!A \land !B}$ને લાગુ પડે છે,
 અને $\sFmla{\True}{!A \land !B}$ ધરાવતી કોઈપણ શાખાના છેડે બંને
 !!{signed formula}s $\sFmla{\True}{!A}$ અને~$\sFmla{\True}{!B}$
-ઉમેરવાની છૂટ આપે છે. નિયમ $\TRule{\False}{!A \land !B}$ શાખાને બે
+ઉમેરવાની છૂટ આપે છે. નિયમ $\TRule{\False}{\land}$ શાખાને બે
 ભાગમાં વહેંચીને બાજુબાજુ $\sFmla{\False}{!A}$ અને
 $\sFmla{\False}{!B}$ ઉમેરવાની છૂટ આપે છે. જો !!^a{tableau}ની દરેક
 શાખામાં !!{signed formula}sની મેળ ખાતી જોડ
-$\sFmla{\True}{!A}$ અને $\sFmla{\False}{!A}$ હોય, તો તે ટેબ્લો બંધ છે.
+$\sFmla{\True}{!A}$ અને $\sFmla{\False}{!A}$\iftag{prvTrue}{, અથવા
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, અથવા
+$\sFmla{\True}{\lfalse}$}{} હોય, તો તે ટેબ્લો બંધ છે.
 
 !!{tableau}s પર આધારિત $\Proves$ સંબંધ આ પ્રમાણે વ્યાખ્યાયિત થાય છે:
 $\Gamma \Proves !A$ જો અને માત્ર જો એવો કોઈ સાન્ત ગણ
@@ -54,8 +57,8 @@ $\Gamma_0 = \{!B_1, \dots, !B_n\} \subseteq \Gamma$ હોય કે ધાર�
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
       [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
-        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
-          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]
         ]
       ]
     ]
@@ -76,11 +79,10 @@ $\Gamma_0 = \{!B_1, \dots, !B_n\} \subseteq \Gamma$ હોય કે ધાર�
 સહેલાઈથી થઈ શકે છે. પરંતુ !!a{tableau} વાંચવો ઘણી વાર અઘરો હોય છે અને
 સાબિતીઓ સાથેનો તેનો સંબંધ ક્યારેક સરળતાથી દેખાતો નથી. આ અભિગમ ઘણો
 વ્યાપક પણ છે, અને ઘણાં જુદાં તર્કશાસ્ત્રોને !!{tableau} તંત્રો છે.
-!!^{tableau}s એવી !!{structure}s શોધવામાં પણ મદદ કરે છે જે આપેલાં
+!!^{tableau}s એવી \iftag{FOL}{!!{structure}s}{!!{valuation}s} શોધવામાં પણ મદદ કરે છે જે આપેલાં
 !!{sentence}sને (કે તેમના ગણોને) સંતોષે છે: ગણ સંતોષ્ય હોય તો તેને બંધ !!{tableau} નહીં
 હોય, એટલે કે દરેક !!{tableau}માં કોઈ ખુલ્લી શાખા હશે. તે શાખા પર
-લગાડી શકાય એવો દરેક નિયમ લગાડ્યો હોય, તો ખુલ્લી શાખામાંથી સંતોષતી
-!!{structure} ``વાંચી કાઢી'' શકાય છે. સિક્વન્ટ કલન સાથે પણ બહુ નજીકનો
+લગાડી શકાય એવો દરેક નિયમ લગાડ્યો હોય, તો ખુલ્લી શાખામાંથી સંતોષતી \iftag{FOL}{!!{structure}}{!!{valuation}} ``વાંચી કાઢી'' શકાય છે. સિક્વન્ટ કલન સાથે પણ બહુ નજીકનો
 સંબંધ છે: મૂળભૂત રીતે, બંધ !!{tableau} એ ઊંધું લખેલું, સંક્ષિપ્ત કરેલું
 સિક્વન્ટ-કલનની !!{derivation} છે.
 
