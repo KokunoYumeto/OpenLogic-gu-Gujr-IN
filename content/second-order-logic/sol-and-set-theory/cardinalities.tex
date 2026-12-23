@@ -20,9 +20,9 @@
 \begin{prop}
 સૂત્ર $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif 
+\lexists[u][(\lforall[x][(X(x) \lif X(u(x)))] \land {} \\\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
       \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
-      \lif \eq/[y][u(x)])]])]
+      \lif \eq/[y][u(x)])])])]
 \end{multline*}
 ચલ-નિયુક્તિ~$s$ને અનુલક્ષીને ત્યારે અને માત્ર ત્યારે જ સંતોષાય છે
 જ્યારે~$s(X)$ અનંત હોય.
@@ -31,9 +31,10 @@
 \begin{prop}
 સૂત્ર $\fn{Count}(X) \ident $
 \begin{multline*}
-\lexists[z][\lexists[u][(X(z) \land 
+\lforall[x][\lnot X(x)] \lor {} \\
+\lexists[z][\lexists[u][(X(z) \land
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
 \end{multline*}
 ચલ-નિયુક્તિ~$s$ને અનુલક્ષીને ત્યારે અને માત્ર ત્યારે જ સંતોષાય છે
 જ્યારે~$s(X)$ !!{enumerable} હોય.
@@ -49,11 +50,11 @@
 તેનું શક્ય તેટલું નાનું કદ આ છે. ``$X$નું કદ~$\aleph_0$ છે'' એ વાતને
 $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land \fn{Count}(X)$
 વડે વ્યાખ્યાયિત કરી શકીએ છીએ. $X$નું કદ~$\aleph_1$ ત્યારે અને માત્ર
-ત્યારે જ હોય જ્યારે તેના બધા ઉપગણો સાન્ત હોય અથવા તેમનું કદ~$\aleph_0$
-હોય, પણ તે પોતે~$\aleph_0$ કદનો ન હોય. આથી આપણે આ વાત સૂત્ર
-$\fn{Aleph_1}(X) \ident \lforall[Y][(Y \subseteq X \lif
-(\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
-\fn{Aleph}_0(X)$ વડે વ્યક્ત કરી શકીએ છીએ. $\aleph_2$ કદના હોવાની
+ત્યારે જ હોય જ્યારે તે અનંત હોય, તેનું કદ~$\aleph_0$ ન હોય, અને તેની સાથે
+સામ્ય ન ધરાવતો તેનો દરેક ઉપગણ સાન્ત હોય અથવા~$\aleph_0$ કદનો હોય. આથી આપણે આ વાત સૂત્ર
+$\fn{Aleph_1}(X) \ident \fn{Inf}(X) \land \lnot\fn{Aleph}_0(X) \land
+\lforall[Y][((Y \subseteq X \land \lnot\cardeq{X}{Y}) \lif
+  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))]$ વડે વ્યક્ત કરી શકીએ છીએ. $\aleph_2$ કદના હોવાની
 વ્યાખ્યા પણ એ જ રીતે થાય છે, વગેરે.
 
 એક કદ ખાસ રસનું છે, જેને સાતત્યકની ગણાંકતા કહે છે. તે~$\Pow{\Nat}$નું

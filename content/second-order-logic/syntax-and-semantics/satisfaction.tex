@@ -68,23 +68,23 @@ $\varAssign{s'}{s}{x}$ લખીએ છીએ. (દ્વિતીય-ક્ર�
   જો~$s$ એ !!a{structure}~$\Struct M$ માટેની !!a{variable} નિયુક્તિ
   હોય અને~$m \in \Domain{M}$ હોય, તો~$\Subst{s}{m}{x}$ નીચે મુજબ
   વ્યાખ્યાયિત !!{variable} નિયુક્તિ છે:
-  \[\Subst{s}{m}{y} = \begin{cases}
+  \[\Subst{s}{m}{x}(y) = \begin{cases}
     m & \text{જો } y \ident x\\
     s(y) & \text{અન્યથા},
   \end{cases}\]
 જો~$X$ એ $n$-સ્થાની સંબંધ-!!{variable} હોય અને $M \subseteq
 \Domain{M}^n$ હોય, તો~$\Subst{s}{M}{X}$ નીચે મુજબ વ્યાખ્યાયિત
 !!{variable} નિયુક્તિ છે:
-\[\Subst{s}{M}{y} = \begin{cases}
-    M & \text{જો } y \ident X\\
-    s(y) & \text{અન્યથા}.
+\[\Subst{s}{M}{X}(Y) = \begin{cases}
+    M & \text{જો } Y \ident X\\
+    s(Y) & \text{અન્યથા}.
   \end{cases}\]
   જો~$u$ એ $n$-સ્થાની ફલન-!!{variable} હોય અને $f\colon \Domain{M}^n
   \to \Domain{M}$ હોય, તો~$\Subst{s}{f}{u}$ નીચે મુજબ વ્યાખ્યાયિત
   !!{variable} નિયુક્તિ છે:
-  \[\Subst{s}{f}{y} = \begin{cases}
-    f & \text{જો } y \ident u\\
-    s(y) & \text{અન્યથા}.
+  \[\Subst{s}{f}{u}(v) = \begin{cases}
+    f & \text{જો } v \ident u\\
+    s(v) & \text{અન્યથા}.
   \end{cases}\]
   દરેક કિસ્સામાં~$y$ કોઈપણ પ્રથમ-ક્રમ અથવા દ્વિતીય-ક્રમ !!{variable}
   હોઈ શકે છે.
@@ -129,8 +129,8 @@ $\varAssign{s'}{s}{x}$ લખીએ છીએ. (દ્વિતીય-ક્ર�
   દ્વિતીય-ક્રમ !!{variable}s~$X$ અને~$Y$ છે (અહીં બંને એકસ્થાની
   સમજવાના છે). તેને અનુરૂપ પ્રથમ-ક્રમ !!{sentence}
   $\lforall[z][(\Atom{P}{z} \liff \lnot \Atom{R}{z})]$ કહે છે કે
-જે~$P$ના અર્થઘટનમાં આવે છે તે~$R$ના અર્થઘટનમાં આવતું નથી અને
-ઊલટું પણ એમ જ છે. કોઈ !!a{structure}માં !!a{predicate}~$P$નું અર્થઘટન
+દરેક વસ્તુ~$P$ના અર્થઘટનમાં ત્યારે અને માત્ર ત્યારે જ આવે છે જ્યારે તે~$R$ના
+અર્થઘટનમાં આવતી નથી. કોઈ !!a{structure}માં !!a{predicate}~$P$નું અર્થઘટન
   $\Assign{P}{M}$ વડે મળે છે. પરંતુ~$X$ અને~$Y$ જેવા દ્વિતીય-ક્રમ
   !!{variable}sનું અર્થઘટન !!{structure} પોતે નહીં, પરંતુ
   !!a{variable} નિયુક્તિ આપે છે. આ દ્વિતીય-ક્રમ !!{formula},
@@ -139,8 +139,8 @@ $\varAssign{s'}{s}{x}$ લખીએ છીએ. (દ્વિતીય-ક્ર�
   !!a{variable} નિયુક્તિ~$s$ને સાપેક્ષ જ નક્કી થાય છે.
 
 $\Sat{M}{\lforall[z][(\Atom{X}{z} \liff \lnot
-\Atom{Y}{z})]}[s]$ ત્યારે સાચું છે જ્યારે $s(X)$ના !!{element}s
-$s(Y)$ના !!{element}s ન હોય અને ઊલટું પણ એમ જ હોય, એટલે કે
+\Atom{Y}{z})]}[s]$ ત્યારે અને માત્ર ત્યારે જ સાચું છે જ્યારે દરેક વસ્તુ $s(X)$ અને~$s(Y)$માંથી
+બરાબર એકમાં હોય, એટલે કે
 ત્યારે અને માત્ર ત્યારે જ જ્યારે $s(Y) = \Domain{M} \setminus s(X)$.
   દાખલા તરીકે,
   $\Domain{M} = \{1, 2, 3\}$ લો. અહીં કોઈ !!{predicate}s,
@@ -212,8 +212,9 @@ $s(Y)$ના !!{element}s ન હોય અને ઊલટું પણ એમ 
   બીજા સંયોજકો વ્યાખ્યાયિત કરી શકાય છે:
   \begin{enumerate}
     \item સાબિત કરો કે દ્વિતીય-ક્રમ તર્કશાસ્ત્રમાં $!A \land !B$ એ
-    $\lforall[X][(!A \lif (!B \lif \lforall[x][X(x)])\lif
-    \lforall[x][X(x)])]$ને સમકક્ષ છે.
+    $\lforall[X][((!A \lif (!B \lif \lforall[x][X(x)])) \lif
+    \lforall[x][X(x)])]$ને સમકક્ષ છે, જ્યાં એકસ્થાની સંબંધ-ચલ~$X$
+    એ~$!A$ કે~$!B$માં મુક્ત રીતે આવતો નથી.
     \item માત્ર $\lforall$ અને $\lif$ વાપરીને $!A \lor !B$ને
     સમકક્ષ દ્વિતીય-ક્રમ સૂત્ર શોધો.
   \end{enumerate}
