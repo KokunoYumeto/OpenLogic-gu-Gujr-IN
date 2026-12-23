@@ -13,6 +13,7 @@ _ગણો, તર્ક, સંગણન_ એ અધિતર્કના પ�
 
 - [સ્ક્રીન આવૃત્તિ (PDF)](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/latest/download/slc-screen-gu.pdf)
 - [મુદ્રણ આવૃત્તિ (PDF)](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/latest/download/slc-print-gu.pdf)
+- [EPUB](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/latest/download/slc-gu.epub)
 - [આવરણ (PDF)](https://github.com/KokunoYumeto/OpenLogic-gu-Gujr-IN/releases/latest/download/slc-print-cover-gu.pdf)
 
 આ અનુવાદ કૃત્રિમ બુદ્ધિમત્તાએ કર્યો છે અને કોઈ માણસે તેની સમીક્ષા કરી નથી. આ
