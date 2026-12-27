@@ -34,8 +34,10 @@ $\{\True,\False\}$ પર મર્યાદિત કરીએ તો તે �
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y) = \tf{\lif}[\LogCL](x,y)$,
     જો $x, y \in \{\True, \False\}$ હોય.
   \end{enumerate}
-  ત્યારે~$V$માંની કોઈ પણ સત્યમૂલ્ય-નિયુક્તિ $\pAssign v$, જેના માટે
-  $\pAssign v(p) \in \{\True,\False\}$ હોય, તે હેઠળ
+  ત્યારે, દરેક !!{propositional variable}~$p$ માટે
+  $\pAssign v(p) \in \{\True,\False\}$ હોય એવી~$V$માંની કોઈ પણ
+  સત્યમૂલ્ય-નિયુક્તિ $\pAssign v$ હેઠળ, !!{propositional variable}sમાંથી માત્ર આ
+  સંયોજકો વાપરીને રચાયેલા દરેક !!{formula}~$!A$ માટે
   $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$.
 \end{prop}
 
@@ -88,8 +90,8 @@ $!A \ident (!B \lor !C)$ અને $!A \ident (!B \lif !C)$ના
   $!A \in \Gamma$ માટે $\pValue v[\Log L](!A) =
   \True$ અને $\pValue v[\Log L](!B) = \False$.
   $\True \in V^+$ અને $\False \notin V^+$ હોવાથી
-  $\pAssign v \Entails[\Log L] \Gamma$ અને
-  $\pAssign v \Entails/[\Log L] !B$; એટલે કે,
+  $\pSat{v}{\Gamma}[\Log L]$ અને
+  $\pSat/{v}{!B}[\Log L]$; એટલે કે,
   $\Gamma \Entails/[\Log L] !B$.
 \end{proof}
 \end{document}

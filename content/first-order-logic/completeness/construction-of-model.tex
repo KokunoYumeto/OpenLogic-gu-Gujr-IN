@@ -128,7 +128,7 @@ $\Value{t}{M(\Gamma^*)}=t$.
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ જો અને માત્ર જો ઓછામાં ઓછી
     એક ચલ-નિયુક્તિ~$s$ માટે $\Sat{M(\Gamma^*)}{!A(x)}[s]$.
     $\Domain{M(\Gamma^*)}$ એ~$\Lang{L}$નાં બંધ પદોનો ગણ હોવાથી આ સાચું
-    હોય જો અને માત્ર જો ઓછામાં ઓછું એક એવું બંધ પદ~$t$ હોય કે
+    હોય જો અને માત્ર જો એવી ચલ-નિયુક્તિ~$s$ અને એવું બંધ પદ~$t$ હોય કે
     $s(x)=t$ અને $\Sat{M(\Gamma^*)}{!A(x)}[s]$. હવે
     \olref[fol][syn][ext]{prop:ext-formulas} મુજબ, $s(x)=t$ હોય ત્યારે
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ જો અને માત્ર જો
@@ -140,7 +140,7 @@ $\Value{t}{M(\Gamma^*)}=t$.
   \iftag{probAll}{સ્વાધ્યાય.}{\olref[syn][ass]{prop:sat-quant} મુજબ
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ જો અને માત્ર જો દરેક
     ચલ-નિયુક્તિ~$s$ માટે $\Sat{M(\Gamma^*)}{!A(x)}[s]$. યાદ કરો કે $\Domain{M(\Gamma^*)}$ એ~$\Lang{L}$નાં બંધ પદોનો ગણ છે; તેથી દરેક
-    બંધ પદ~$t$ માટે $s(x)=t$ એ એવી ચલ-નિયુક્તિ છે અને કોઈ પણ
+    બંધ પદ~$t$ માટે $s(x)=t$ હોય એવી ચલ-નિયુક્તિ~$s$ છે, અને કોઈ પણ
     ચલ-નિયુક્તિ માટે~$s(x)$ કોઈ બંધ પદ~$t$ છે. હવે
     \olref[fol][syn][ext]{prop:ext-formulas} મુજબ, $s(x)=t$ હોય ત્યારે
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ જો અને માત્ર જો
@@ -242,21 +242,21 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ જો અને મા
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}
-      {$\Sat{M(\Gamma^*)}{\indfrm}$ જો અને માત્ર જો દરેક પદ~$t$
+      {$\Sat{M(\Gamma^*)}{\indfrm}$ જો અને માત્ર જો દરેક બંધ પદ~$t$
       માટે $\Sat{M(\Gamma^*)}{!B(t)}$
       (\olref{prop:quant-termmodel}). આગમન-પૂર્વધારણા મુજબ આ સાચું
-      હોય જો અને માત્ર જો દરેક પદ~$t$ માટે $!B(t)\in\Gamma^*$;
+      હોય જો અને માત્ર જો દરેક બંધ પદ~$t$ માટે $!B(t)\in\Gamma^*$;
       અને \olref[hen]{prop:saturated-instances} મુજબ આ સાચું હોય જો અને
-      માત્ર જો $\lforall[x][!A(x)]\in\Gamma^*$.}}}{}
+      માત્ર જો $\lforall[x][!B(x)] \in \Gamma^*$.}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}
       {$\Sat{M(\Gamma^*)}{\indfrm}$ જો અને માત્ર જો ઓછામાં ઓછા એક
-      પદ~$t$ માટે $\Sat{M(\Gamma^*)}{!B(t)}$
+      બંધ પદ~$t$ માટે $\Sat{M(\Gamma^*)}{!B(t)}$
       (\olref{prop:quant-termmodel}). આગમન-પૂર્વધારણા મુજબ આ સાચું
-      હોય જો અને માત્ર જો ઓછામાં ઓછા એક પદ~$t$ માટે
+      હોય જો અને માત્ર જો ઓછામાં ઓછા એક બંધ પદ~$t$ માટે
       $!B(t)\in\Gamma^*$. હવે \olref[hen]{prop:saturated-instances}
       મુજબ આ સાચું હોય જો અને માત્ર જો
       $\lexists[x][!B(x)]\in\Gamma^*$.}}}{}

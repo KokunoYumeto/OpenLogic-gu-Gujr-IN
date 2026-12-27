@@ -44,29 +44,30 @@
 \end{defn}
 
 \begin{explain}
-દાખલા તરીકે, પૂર્ણ શાખામાં $\sFmla{\True}{!B \land !C}$
+દાખલા તરીકે, પૂર્ણ શાખામાં $\sFmla{\True}{!B
+  \land !C}[\sigma]$
 હોય ત્યારે તેમાં $\sFmla{\True}{!B}[\sigma]$ અને
 $\sFmla{\True}{!C}[\sigma]$ બંને હોય. તેમાં
 $\sFmla{\True}{!B \lor !C}[\sigma]$ હોય તો
-$\sFmla{\False}{!B}[\sigma]$ અને
+$\sFmla{\True}{!B}[\sigma]$ અને
 $\sFmla{\True}{!C}[\sigma]$માંથી ઓછામાં ઓછું એક હોય.
 તેમાં \iftag{prvBox}
-  {$\sFmla{\False}{\Box}[\sigma]$}
-  {$\sFmla{\True}{\Diamond}[\sigma]$} હોય તો ઓછામાં ઓછા એક~$n$
+  {$\sFmla{\False}{\Box !B}[\sigma]$}
+  {$\sFmla{\True}{\Diamond !B}[\sigma]$} હોય તો ઓછામાં ઓછા એક~$n$
   માટે તેમાં \iftag{prvBox}
-  {$\sFmla{\False}{\Box}[\sigma.n]$}
-  {$\sFmla{\True}{\Diamond}[\sigma.n]$} પણ હોય. અને તેમાં
-  \iftag{prvBox} {$\sFmla{\True}{\Box}[\sigma]$}
-  {$\sFmla{\False}{\Diamond}[\sigma]$} હોય ત્યારે,
+  {$\sFmla{\False}{!B}[\sigma.n]$}
+  {$\sFmla{\True}{!B}[\sigma.n]$} પણ હોય. અને તેમાં
+  \iftag{prvBox} {$\sFmla{\True}{\Box !B}[\sigma]$}
+  {$\sFmla{\False}{\Diamond !B}[\sigma]$} હોય ત્યારે,
   $\sigma.n$ શાખા પર વપરાયેલો હોય એવા દરેક~$n$ માટે તેમાં
   \iftag{prvBox}
-  {$\sFmla{\True}{\Box}[\sigma.n]$}
-  {$\sFmla{\False}{\Diamond}[\sigma.n]$} પણ હોય.
+  {$\sFmla{\True}{!B}[\sigma.n]$}
+  {$\sFmla{\False}{!B}[\sigma.n]$} પણ હોય.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
   દરેક સાન્ત $\Gamma$ માટે એવો !!a{tableau} છે કે તેની દરેક
-  શાખા પૂર્ણ છે.
+  શાખા બંધ અથવા પૂર્ણ છે.
 \end{prop}
 
 \begin{proof}
@@ -80,18 +81,17 @@ $\sFmla{\True}{!C}[\sigma]$માંથી ઓછામાં ઓછું એ�
   નિયમો ચલાવો. ઉપસર્ગવાળાં !!{formula}sની સંખ્યા અને શાખા પર
   વપરાયેલા ઉપસર્ગોની સંખ્યા બંને સાન્ત હોવાથી આ પ્રક્રિયાના અંતે
   મૂળ શાખાને વિસ્તરતી (કદાચ ઘણી) શાખાઓ મળે છે. દરેક પર આ
-  પ્રક્રિયા લાગુ કરો અને પુનરાવર્તન કરો. પરંતુ રચના પ્રમાણે દરેક શાખા બંધ છે.
+  પ્રક્રિયા લાગુ કરો અને પુનરાવર્તન કરો. રચના પ્રમાણે, ખુલ્લી રહેતી દરેક શાખા પૂર્ણ છે.
 \end{proof}
 
 \begin{thm}[પૂર્ણતા]
   \ollabel{thm:tableau-completeness}
-  $\Gamma$ માટે કોઈ બંધ !!{tableau} ન હોય, તો $\Gamma$ સંતોષ્ય છે.
+  $\Gamma$ સાન્ત હોય અને તેના માટે કોઈ બંધ !!{tableau} ન હોય, તો $\Gamma$ સંતોષ્ય છે.
 \end{thm}
 
 \begin{proof}
   વિધાન મુજબ $\Gamma$ માટે એવો !!a{tableau} છે જેમાં દરેક
-  શાખા પૂર્ણ છે. તેના માટે કોઈ બંધ !!{tableau} નથી, તેથી તેના
-  માટે એવો !!a{tableau} છે જેમાં
+  શાખા બંધ અથવા પૂર્ણ છે. $\Gamma$ માટે કોઈ બંધ !!{tableau} નથી, તેથી
 ઓછામાં ઓછી એક શાખા ખુલ્લી અને પૂર્ણ છે. તે શાખા પરનાં
 ઉપસર્ગવાળાં !!{formula}sનો ગણ $\Delta$ લો, અને તેમાં
 આવતા ઉપસર્ગોનો ગણ $P(\Delta)$ લો.
@@ -114,6 +114,12 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$ હોય તો
 $\mSat/{M(\Delta)}{!A}[\sigma]$.
 
 \begin{enumerate}
+  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\sFmla{\True}{\indfrm}[\sigma] \notin \Delta$,
+    કારણ કે નહીં તો શાખા બંધ હોત. અને વ્યાખ્યા મુજબ
+    $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\sFmla{\False}{\indfrm}[\sigma] \notin \Delta$,
+    કારણ કે નહીં તો શાખા બંધ હોત. અને વ્યાખ્યા મુજબ
+    $\mSat{M(\Delta)}{\indfrm}[\sigma]$.}}{}
   \item \indcase{!A}{p}{$\sFmla{\True}{\indfrm}[\sigma] \in \Delta$
     હોય તો~$V$ની વ્યાખ્યા મુજબ $\sigma \in V(p)$, તેથી
     $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -147,7 +153,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       અથવા $\sFmla{\False}{!C}[\sigma] \in \Delta$ હોય.
       આગમન-પૂર્વધારણા મુજબ
       $\mSat/{M(\Delta)}{!B}[\sigma]$ અથવા
-      $\mSat/{M(\Delta)}{!B}[\sigma]$; તેથી
+      $\mSat/{M(\Delta)}{!C}[\sigma]$; તેથી
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{સ્વાધ્યાય.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ હોય તો
@@ -163,7 +169,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       અને $\sFmla{\False}{!C}[\sigma] \in \Delta$ બંને હોય.
       આગમન-પૂર્વધારણા મુજબ
       $\mSat/{M(\Delta)}{!B}[\sigma]$ અને
-      $\mSat/{M(\Delta)}{!B}[\sigma]$; તેથી
+      $\mSat/{M(\Delta)}{!C}[\sigma]$; તેથી
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{સ્વાધ્યાય.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ હોય તો
@@ -179,7 +185,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       અને $\sFmla{\False}{!C}[\sigma] \in \Delta$ બંને હોય.
       આગમન-પૂર્વધારણા મુજબ
       $\mSat{M(\Delta)}{!B}[\sigma]$ અને
-      $\mSat/{M(\Delta)}{!B}[\sigma]$; તેથી
+      $\mSat/{M(\Delta)}{!C}[\sigma]$; તેથી
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{સ્વાધ્યાય.}{
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$ હોય તો
@@ -225,7 +231,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
 
 \begin{cor}
 \ollabel{cor:entailment-completeness}
-$\Gamma \Entails !A$ હોય તો $\Gamma \Proves !A$.
+$\Gamma$ સાન્ત હોય અને $\Gamma \Entails !A$ હોય, તો $\Gamma \Proves !A$.
 \end{cor}
 
 \begin{cor}

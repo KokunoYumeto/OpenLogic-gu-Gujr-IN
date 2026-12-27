@@ -20,8 +20,8 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
 \begin{defn}
 \emph{વિરોધાભાસનું તર્કશાસ્ત્ર}~$\LogLP$ નીચેની શ્રેણિક વડે વ્યાખ્યાયિત થાય છે:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ ધરાવતી
-    પ્રમાણભૂત વિધાનાત્મક ભાષા~$\Lang L_0$.
+  \item માત્ર $\lnot$, $\land$, $\lor$, $\lif$ ધરાવતી
+    $\Lang L_0$ની ઉપભાષા.
   \item સત્યમૂલ્યોનો ગણ $V = \{\True, \Undef, \False\}$.
   \item $\True$ અને $\Undef$ નિર્દિષ્ટ છે; એટલે $V^+ = \{\True, \Undef\}$.
   \item સત્યતાફલનો પ્રબળ ક્લીની તર્કશાસ્ત્ર જેવાં જ છે.
@@ -32,9 +32,8 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
 હાલ્ડેનનું \emph{નિરર્થકતાનું તર્કશાસ્ત્ર}~$\LogHal$ નીચેની શ્રેણિક વડે
 વ્યાખ્યાયિત થાય છે:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ અને $1$-સ્થાની
-    સંયોજક~$+$ ધરાવતી પ્રમાણભૂત
-    વિધાનાત્મક ભાષા~$\Lang L_0$.
+  \item માત્ર $\lnot$, $\land$, $\lor$, $\lif$ ધરાવતી
+    $\Lang L_0$ની ઉપભાષા, જેમાં $1$-સ્થાની સંયોજક~$+$ ઉમેર્યો છે.
   \item સત્યમૂલ્યોનો ગણ $V = \{\True, \Undef, \False\}$.
   \item $\True$ અને $\Undef$ નિર્દિષ્ટ છે; એટલે $V^+ = \{\True, \Undef\}$.
   \item સત્યતાફલનો દુર્બળ ક્લીની તર્કશાસ્ત્ર જેવાં જ છે, અને ઉપરાંત
@@ -90,8 +89,11 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
   \begin{enumerate}
     \item આગમનનો આધાર: $!A \ident p$. 
     \olref[syn][val]{defn:pValue} અનુસાર,
-    $\pValue v(!A)[\LogKs] = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$,
-    જેમાંથી (a) અને~(b) બંને મળે છે.
+    $\pValue v(!A)[\LogKs] = \pAssign v(p)$ અને
+    $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$ છે, અને જો
+    $\pAssign v(p) \in \{\True, \False\}$ હોય, તો
+    $\pAssign {v'}(p) = \pAssign v(p)$ છે;
+    આમાંથી (a) અને~(b) બંને મળે છે.
 
     આગમનના પગલા માટે નીચેના કિસ્સા લો:
     \item $!A \ident \lnot !B$.
@@ -113,14 +115,14 @@ $V^+ = \{\True\}$ હતો; એટલે કોઈ વસ્તુનું સ
       \item ધારો કે $\pValue v(!B \land !C)[\LogKs] = \False$.
       $\tf{\land}[\LogKs]$ની વ્યાખ્યા મુજબ
       $\pValue v(!B)[\LogKs] = \False$ અથવા
-      $\pValue v(!B)[\LogKs] = \False$. આગમન-પૂર્વધારણાના
+      $\pValue v(!C)[\LogKs]  = \False$. આગમન-પૂર્વધારણાના
       કિસ્સા~(a)થી $\pValue {v'}(!B)[\LogCL] = \False$
       અથવા $\pValue {v'}(!C)[\LogCL] = \False$ મળે છે; તેથી
       $\pValue {v'}(!B \land !C)[\LogCL] = \False$.
       \item ધારો કે $\pValue v(!B \land !C)[\LogKs] = \True$.
       $\tf{\land}[\LogKs]$ની વ્યાખ્યા મુજબ
       $\pValue v(!B)[\LogKs] = \True$ અને
-      $\pValue v(!B)[\LogKs] = \True$. આગમન-પૂર્વધારણાના
+      $\pValue v(!C)[\LogKs]  = \True$. આગમન-પૂર્વધારણાના
       કિસ્સા~(b)થી $\pValue {v'}(!B)[\LogCL] = \True$
       અને $\pValue {v'}(!C)[\LogCL] = \True$ મળે છે; તેથી
       $\pValue {v'}(!B \land !C)[\LogCL] = \True$.
@@ -168,7 +170,7 @@ $\LogLP$ \emph{વિરોધાભાસ-સહનશીલ} છે: $\lnot p,
   \end{enumerate}
 \end{prob}
 
-$\LogLuk[3]$માં $\Undef$ને નિર્દિષ્ટ ગણીએ તો શું થાય?
+$\Undef$ નિર્દિષ્ટ હોય એવાં બીજાં રસપ્રદ તર્કશાસ્ત્રો પણ છે, જેમ કે~$\LogRM[3]$.
 
 \begin{defn}
 \emph{ત્રિમૂલ્ય આર-મિંગલ}~$\LogRM[3]$ તર્કશાસ્ત્ર
@@ -178,7 +180,18 @@ $\LogLuk[3]$માં $\Undef$ને નિર્દિષ્ટ ગણીએ �
     ધરાવતી પ્રમાણભૂત વિધાનાત્મક ભાષા~$\Lang L_0$.
     \item સત્યમૂલ્યોનો ગણ $V = \{\True, \Undef, \False\}$.
     \item $\True$ અને $\Undef$ નિર્દિષ્ટ છે; એટલે $V^+ = \{\True, \Undef\}$.
-    \item સત્યતાફલનો લુકાશેવિચ તર્કશાસ્ત્ર~$\LogLuk[3]$ જેવાં જ છે.
+    \item $\lif$ માટેનું સત્યતાફલન
+    \[
+    \begin{array}{c|ccc}
+      \tf{\lif} & \True & \Undef & \False\\
+      \hline
+      \True & \True & \False & \False\\
+      \Undef & \True & \Undef & \False\\
+      \False & \True & \True & \True
+    \end{array}
+    \]
+    વડે અપાય છે, અને બાકીનાં સત્યતાફલનો લુકાશેવિચ તર્કશાસ્ત્ર~$\LogLuk[3]$
+    જેવાં જ છે ($\tf{\lfalse} = \False$ સાથે).
   \end{enumerate}
 \end{defn}
 

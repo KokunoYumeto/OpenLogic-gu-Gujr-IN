@@ -54,7 +54,7 @@ $\Nat$ હશે; બધાં $\Obj Q_q$ અને $\Obj S_\sigma$નું
  અર્થઘટન ઇનપુટ~$w$ પર ચાલતા~$M$નાં
 સંરૂપણો પરથી નક્કી થશે. દાખલા તરીકે,
 $\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ ત્યારે અને માત્ર
-ત્યારે જ્યારે~$T$ ઇનપુટ~$w$ પર~$n$ પગલાં ચાલ્યા
+ત્યારે જ્યારે~$M$ ઇનપુટ~$w$ પર~$n$ પગલાં ચાલ્યા
 પછી અવસ્થા~$q$માં હોય અને ખાનું~$m$ વાંચતું હોય.
 હવે ધારણા મુજબ $!T(M, w) \Entails !E(M, w)$,
 અને રચના મુજબ $\Sat{M}{!T(M, w)}$;
@@ -76,8 +76,8 @@ $!C(M, w, n)$ એ નીચેનું !!{sentence} માનો:
 સમય~$n$ પર~$M$ ખાનું~$m$ વાંચે છે;
 $0 \le i \le k$ માટે ખાનું~$i$ સમય~$n$ પર
 પ્રતીક~$\sigma_i$ ધરાવે છે;
-અને~$k$ એ સમય~$0$ પર ટેપનું સૌથી જમણું બિનખાલી ખાનું
-અથવા~$n$ પગલાં પછી હેડે મુલાકાત લીધેલું સૌથી જમણું ખાનું,
+અને~$k$ એ આખા ઇનપુટ શબ્દ~$w$ની લંબાઈ
+અને સમય~$n$ સુધીમાં (પ્રારંભિક સ્થાન~$1$ સહિત) હેડે મુલાકાત લીધેલું સૌથી જમણું ખાનું,
 એ બેમાંથી જે મોટું હોય તે છે.
 \end{defn}
 
@@ -104,10 +104,10 @@ $\Obj S_{\sigma}(\num{m}, \num{n})$ ખંડો હશે.
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-કારણ કે $\Obj Q_{q'}(\num{m}, \num{n}) \land S_{\sigma'}(\num{m},
-\num{n}) \Entails \bigvee_{\tuple{q, \sigma} \in X} (\Obj Q_q(\num{m},
-\num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$,
-કેમ કે $\tuple{q',\sigma'} \in X$.
+કારણ કે $\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
+\num{n}) \Entails \bigvee_{\tuple{q', \sigma'} \in X} (\Obj Q_{q'}(\num{m},
+\num{n}) \land \Obj S_{\sigma'}(\num{m}, \num{n}))$,
+કેમ કે $\tuple{q,\sigma} \in X$.
 \end{proof}
 
 \begin{explain}
@@ -119,14 +119,20 @@ $!T(M, w) \Entails !C(M, w, n)$.
 
 \begin{lem}
 \ollabel{lem:config}
-દરેક~$n$ માટે, $M$ જો~$n$ પગલાં પછી અટક્યું ન હોય, તો
+દરેક~$n$ માટે, $M$ જો~$n$મા પગલા પહેલાં અટક્યું ન હોય, તો
 $!T(M, w) \Entails !C(M, w, n)$.
 \end{lem}
 
 \begin{proof}
-આગમનનો આધાર: $n = 0$ હોય, તો
+આગમનનો આધાર: $n = 0$ હોય અને $w$ ખાલી ન હોય, તો
 $!C(M, w, 0)$નાં સંયોજ્યો $!T(M, w)$નાં પણ સંયોજ્યો છે,
-તેથી તેમાંથી ફલિત થાય છે.
+તેથી તેમાંથી ફલિત થાય છે. જો $w$ ખાલી હોય, તો $!C(M, w, 0)$માં
+$\Obj S_\TMblank(\num{1}, \num{0})$ અને
+$\lforall[x][(\num{1} < x \lif \Obj S_\TMblank(x, \num{0}))]$ આવે છે,
+જ્યારે $!T(M, w)$માં
+$\lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{0}))]$ આવે છે.
+આ છેલ્લામાંથી પહેલાં બંને ફલિત થાય છે, કારણ કે~$<$ માટેની સ્વયંસિદ્ધિઓ મુજબ
+$\num{0} < \num{1}$ છે, અને $\num{1} < x$ હોય ત્યારે હંમેશાં $\num{0} < x$ હોય છે.
 
 આગમન-પૂર્વધારણા: $M$ જો~$n$મા પગલા પહેલાં
 અટક્યું ન હોય, તો $!T(M,w) \Entails !C(M, w, n)$.
@@ -134,7 +140,7 @@ $!C(M, w, 0)$નાં સંયોજ્યો $!T(M, w)$નાં પણ સ�
 વર્ણવતું ન હોય તો,
 $!T(M, w) \Entails !C(M, w, n+1)$.
 
-માનો કે $n > 0$ અને ઇનપુટ~$w$ પર શરૂ થયેલું
+માનો કે ઇનપુટ~$w$ પર શરૂ થયેલું
 $M$,~$n$ પગલાં પછી અવસ્થા~$q$માં ખાનું~$m$
 વાંચે છે. $M$,~$n$ પગલાં પછી અટકતું ન હોવાથી
 $M$ના પ્રોગ્રામમાં નીચેના ત્રણ સ્વરૂપોમાંની કોઈ એક
@@ -234,10 +240,10 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
-& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
+& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{એ $!T(M,w)$નું એક સંયોજ્ય છે. $m>0$
   હોય, તો $l = m - 1$ લો (એટલે $m = l+1$).
@@ -246,19 +252,19 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}, \num{n}))
+\num{n}') \land !A(\num{l}', \num{n}))
 \intertext{અન્યથા $l = m = 0$ લો અને બીજા
   સંયોજ્યમાંથી ફલિત થતું નીચેનું !!{sentence}
   જુઓ:}
-& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n})))
 \intertext{આ બેમાંથી કોઈ પણ !!{sentence}માંથી નીચેનું ફલિત થાય છે:}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
 &\qquad  \Obj S_{\sigma_0}(\num{0}, \num{n}')\land \dots \land
   \Obj S_{\sigma_k}(\num{k}, \num{n}')  \land {} \\
-&\qquad  \lforall[x][(\num{k} < x
+& \qquad  \lforall[x][(\num{k} < x
   \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
 અગાઉની જેમ. (પહેલા કિસ્સામાં
@@ -279,7 +285,7 @@ $!T(M, w) \Entails !C(M, w, n)$.
 
 \begin{prob}
 $\Obj S_{\sigma_i}(\num{i}, \num{n})$ અને
-$!A(m, n)$માંથી
+$!A(\num{m}, \num{n})$માંથી, $!T(M, w)$માંની~$<$ માટેની સ્વયંસિદ્ધિઓ સાથે લઈને,
 $\Obj S_{\sigma_i}(\num{i}, \num{n}')$ની
 !!a{derivation} આપો (ધારો કે $i \neq m$,
 એટલે $i < m$ અથવા $m < i$).

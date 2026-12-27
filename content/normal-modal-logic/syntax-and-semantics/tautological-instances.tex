@@ -73,7 +73,7 @@ $\Box p \lor \lnot \Box p$---વર્જિત મધ્યના સિદ્�
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{$\pSat{v}{}$ની વ્યાખ્યા મુજબ}.
+        &\qquad \text{$\mSat{M}{}[w]$ની વ્યાખ્યા મુજબ}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -124,7 +124,7 @@ $\Box p \lor \lnot \Box p$---વર્જિત મધ્યના સિદ્�
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
+        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
         \text{ક્યાં તો } \pSat{v}{!B} \text{ અને } \pSat{v}{!C}\\
         & \text{અથવા } \pSat/{v}{!B} \text{ અને } \pSat/{v}{!C}\\
         &\qquad \text{$\pSat{v}{}$ની વ્યાખ્યા મુજબ}\\
@@ -132,7 +132,7 @@ $\Box p \lor \lnot \Box p$---વર્જિત મધ્યના સિદ્�
         \text{ક્યાં તો } \mSat{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
             \subst{!D_n}{p_n}}}[w] \text{ અને }\\
         & \qquad \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
-          \subst{!D_n}{p_n}}}[w]\\ 
+          \subst{!D_n}{p_n}}}[w]\\
         &  \text{ અથવા } \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
             \subst{!D_n}{p_n}}}[w] \text{ અને }\\
         & \qquad \mSat/{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,

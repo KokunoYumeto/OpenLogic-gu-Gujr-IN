@@ -16,8 +16,9 @@
 $\sFmla{S}{!A}[\sigma]$ પર લાગુ થયેલો નિયમ નવાં !!{formula}s
 આપે છે, જેમને પણ~$\sigma$ ઉપસર્ગ હોય છે. આ સહજ રીતે સ્પષ્ટ હોવું જોઈએ: દાખલા તરીકે,
 જો $!A \land !B$ એ~$\sigma$ નામના જગત પર સત્ય હોય, તો
-$!A$ અને $!B$ પણ~$\sigma$ પર સત્ય છે (અને બીજા કોઈ જગત પર નહીં).
-વિધાનાત્મક નિયમો \olref{tab:prop-rules}માં એકત્ર કર્યા છે.
+$!A$ અને $!B$ પણ~$\sigma$ પર સત્ય છે (બીજાં જગતો વિશે નિયમ કોઈ દાવો કરતો નથી).
+વિધાનાત્મક નિયમો \olref{tab:prop-rules}માં એકત્ર કર્યા છે.\iftag{prvIff}{
+($!A \liff !B$ને આપણે $(!A \lif !B) \land (!B \lif !A)$નો સંક્ષેપ ગણીએ છીએ.)}{}
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -87,6 +88,7 @@ $!A$ અને $!B$ પણ~$\sigma$ પર સત્ય છે (અને બી
 \[
 \sFmla{\True}{!A}[\sigma] \quad\text{અને}\quad \sFmla{\False}{!A}[\sigma].
 \]
+\iftag{prvFalse}{કોઈ ઉપસર્ગ~$\sigma$ માટે શાખામાં $\sFmla{\True}{\lfalse}[\sigma]$ હોય, તોપણ તે બંધ છે. }{}\iftag{prvTrue}{કોઈ ઉપસર્ગ~$\sigma$ માટે શાખામાં $\sFmla{\False}{\ltrue}[\sigma]$ હોય, તોપણ તે બંધ છે.}{}
 
 ધારણાઓ ગોઠવવાના નિયમો પણ સામાન્ય !!{tableau}sના જેવા જ છે;
 ફક્ત ધારણાઓ માટે આપણે હંમેશાં ઉપસર્ગ~$1$ લઈએ છીએ.
@@ -198,7 +200,7 @@ $!A$ અને $!B$ પણ~$\sigma$ પર સત્ય છે (અને બી
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -228,7 +230,7 @@ $\Diamond \formula{A} \Entails/
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

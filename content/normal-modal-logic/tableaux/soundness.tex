@@ -75,13 +75,17 @@
 \begin{prop}
   જો $\Gamma$માં $\sFmla{\True}{!A}[\sigma]$ અને
   $\sFmla{\False}{!A}[\sigma]$ બંને હોય, કોઈ !!{formula}~$!A$
-  અને ઉપસર્ગ~$\sigma$ માટે, તો $\Gamma$ અસંતોષ્ય છે.
+  અને ઉપસર્ગ~$\sigma$ માટે\iftag{prvFalse}{, અથવા તેમાં $\sFmla{\True}{\lfalse}[\sigma]$ હોય}{}\iftag{prvTrue}{, અથવા તેમાં $\sFmla{\False}{\ltrue}[\sigma]$ હોય}{}, તો $\Gamma$ અસંતોષ્ય છે.
 \end{prop}
 
 \begin{proof}
   એવું નિદર્શ~$\mModel{M}$ અને $P(\Gamma)$નું અર્થઘટન~$f$
   હોઈ શકે નહીં કે $\mSat{M}{!A}[f(\sigma)]$ અને
-  $\mSat/{M}{!A}[f(\sigma)]$ બંને હોય.
+  $\mSat/{M}{!A}[f(\sigma)]$ બંને હોય.\iftag{prvFalse}{
+  હંમેશાં $\mSat/{M}{\lfalse}[f(\sigma)]$ હોય છે, તેથી $\mModel{M}$ એ
+  $\sFmla{\True}{\lfalse}[\sigma]$ને પણ સંતોષી શકે નહીં.}{}\iftag{prvTrue}{
+  હંમેશાં $\mSat{M}{\ltrue}[f(\sigma)]$ હોય છે, તેથી $\mModel{M}$ એ
+  $\sFmla{\False}{\ltrue}[\sigma]$ને પણ સંતોષી શકે નહીં.}{}
 \end{proof}
 
 \begin{thm}[યથાર્થતા]
@@ -117,8 +121,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ લો. જો નિયમથી શાખ�
 $\Gamma$, હજી સંતોષ્ય છે તે બતાવવું પડે. જો શાખા વહેંચાતી
 હોય, તો મળતી બે શાખામાંથી ઓછામાં ઓછી એક સંતોષ્ય છે તે બતાવવું
 પડે.
-\tagfalse{prvDiamond}
-પહેલાં માત્ર એક આધારવિધાનવાળાં સંભવિત અનુમાનો ધ્યાનમાં લઈએ.
+પહેલાં શાખાને ન વહેંચતા નિયમો ધ્યાનમાં લઈએ.
 \begin{enumerate}
 \item $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$ને
   $\TRule{\True}{\lnot}$ લાગુ કરીને શાખા વિસ્તારીએ. ત્યારે
@@ -140,7 +143,7 @@ $\Gamma$, હજી સંતોષ્ય છે તે બતાવવું �
   $\mSat{M}{!B}[f(\sigma)]$ અને $\mSat{M}{!C}[f(\sigma)]$.
   એટલે $\mModel{M}$ એ $\sFmla{\True}{!B}[\sigma]$ અને
   $\sFmla{\True}{!C}[\sigma]$ બંનેને~$f$ને અનુલક્ષીને સંતોષે છે.
-\item $\sFmla{\False}{!B \lor !C} \in \Gamma$ને
+\item $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$ને
   $\TRule{\False}{\lor}$ લાગુ કરીને શાખા વિસ્તારીએ:
   સ્વાધ્યાય.
 \item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$ને
@@ -172,7 +175,7 @@ $\Gamma$, હજી સંતોષ્ય છે તે બતાવવું �
 \item $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$ને
   $\TRule{\False}{\Box}$ લાગુ કરીને શાખા વિસ્તારીએ:
   \iftag{probBox}{સ્વાધ્યાય.}{તેનાથી નવું !!{signed
-      formula}~$\sFmla{\False}{!A}[\sigma.n]$ મળે છે, જ્યાં
+      formula}~$\sFmla{\False}{!B}[\sigma.n]$ મળે છે, જ્યાં
     $\sigma.n$ શાખા પર નવો ઉપસર્ગ છે, એટલે
     $\sigma.n \notin P(\Gamma)$.
 $\Gamma$ સંતોષ્ય હોવાથી એવું $\mModel{M}$ અને
@@ -199,7 +202,7 @@ $\Gamma$ સંતોષ્ય હોવાથી એવું $\mModel{M}$ અ�
 \item $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$ને
   $\TRule{\True}{\Diamond}$ લાગુ કરીને શાખા વિસ્તારીએ:
   \iftag{probDiamond}{સ્વાધ્યાય.}{તેનાથી નવું !!{signed
-      formula}~$\sFmla{\True}{!A}[\sigma.n]$ મળે છે, જ્યાં
+      formula}~$\sFmla{\True}{!B}[\sigma.n]$ મળે છે, જ્યાં
     $\sigma.n$ શાખા પર નવો ઉપસર્ગ છે, એટલે
     $\sigma.n \notin P(\Gamma)$.
 $\Gamma$ સંતોષ્ય હોવાથી એવું $\mModel{M}$ અને
@@ -234,7 +237,7 @@ $\Gamma$ સંતોષ્ય હોવાથી એવું $\mModel{M}$ અ�
     $\sFmla{\False}{!B}[\sigma.n]$ને સંતોષે છે.}
   }{}
 \end{enumerate}
-હવે બે આધારવિધાનવાળાં સંભવિત અનુમાનો ધ્યાનમાં લઈએ.
+હવે શાખાને વહેંચતા નિયમો ધ્યાનમાં લઈએ.
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$ને
   $\TRule{\False}{\land}$ લાગુ કરીને શાખા વિસ્તારીએ. તેનાથી
@@ -279,7 +282,7 @@ $\Gamma$ સંતોષ્ય હોવાથી એવું $\mModel{M}$ અ�
   $\mModel{M}$ એ~$f$ને અનુલક્ષીને~$\Delta$ને સંતોષે છે.
   પરંતુ \olref{thm:tableau-soundness} મુજબ બંધ !!{tableau}
   હોવાથી $\Delta$ અસંતોષ્ય છે---વિરોધાભાસ. તેથી આખરે
-  $\Gamma \Proves !A$ હોવું જ જોઈએ.
+  $\Gamma \Entails !A$ હોવું જ જોઈએ.
 \end{proof}
 
 \begin{cor}

@@ -28,10 +28,11 @@
 
 \begin{defn}
   \emph{પ્રમાણભૂત અનુવાદ}~$\ST_x(!A)$ નીચે પ્રમાણે
-  આગમનાત્મક રીતે વ્યાખ્યાયિત થાય છે:
+  આગમનાત્મક રીતે વ્યાખ્યાયિત થાય છે. મોડલ કલમોમાં $y$ તરીકે નવો ચલ લો અને
+  જરૂર પડે તેમ બદ્ધ ચલોનાં નામ બદલો:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
-  \tagitem{prvTrue}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \ltrue$.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\ST_x(\indfrm) = \ltrue$.}}{}
   \item \indcase{!A}{\Obj p_i}{$\ST_x(\indfrm) = \Atom{P_i}{x}$.}
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\ST_x(\indfrm) = \lnot \ST_x(!B)$.}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
@@ -100,8 +101,9 @@ $\ST_x(!A)$ની ભાષાની કોઈપણ !!{structure}
 \begin{proof}
   $\Sat{F'}{!A'}$ ત્યારે અને માત્ર ત્યારે જ જ્યારે
   $i = 1$, \dots,~$n$ માટે
-  $\Assign{P_i}{M'} \subseteq W$ હોય એવી
-  દરેક !!{structure}~$\mModel{M'}$ માટે અને
+  $\Assign{P_i}{M'} \subseteq W$ હોય એવા,
+  $\Domain{M'}=W$ અને $\Assign{Q}{M'}=R$ ધરાવતા,
+  $\Struct{F'}$ના દરેક વિસ્તાર~$\Struct{M'}$ માટે અને
   $s(x) \in W$ ધરાવતી દરેક $s$ માટે
   $\Sat{M'}{\ST_x(!A)}[s]$ હોય. \olref{prop:st}
   મુજબ આ ત્યારે અને માત્ર ત્યારે જ છે જ્યારે
@@ -113,7 +115,7 @@ $\ST_x(!A)$ની ભાષાની કોઈપણ !!{structure}
 \begin{defn}
   ફ્રેમોનો વર્ગ~$\mClass{F}$ \emph{દ્વિતીય-ક્રમમાં
   વ્યાખ્યાયિત} છે જો એક દ્વિસ્થાની !!{predicate}~$P$
-  અને માત્ર એકસ્થાની ગણ-ચલો પરના પરિમાણકો
+  અને માત્ર એકસ્થાની ગણ-ચલો પરના દ્વિતીય-ક્રમ પરિમાણકો
   ધરાવતી દ્વિતીય-ક્રમ ભાષામાં એવું !!a{sentence}~$!A$
   હોય કે $\mModel{F} = \tuple{W, R} \in \mClass{F}$
   ત્યારે અને માત્ર ત્યારે જ જ્યારે $\Domain{M} = W$
@@ -152,9 +154,9 @@ $\ST_x(!A)$ની ભાષાની કોઈપણ !!{structure}
 \Assign{Q}{M}$ હોય ત્યારે ગણ
 $\Setabs{z}{Rxz}$ લો. તો $s(x) \in W$ અને
 $s(X) =
-\Setabs{z}{Rxz}$ ધરાવતી કોઈપણ~$s$ માટે
+\Setabs{z}{R s(x) z}$ ધરાવતી કોઈપણ~$s$ માટે
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
-    \Atom{X}{y})] \lif \Atom{X}{x}}$ હોય.
+    \Atom{X}{y})] \lif \Atom{X}{x}}[s]$ હોય.
 પરંતુ $s(X)$ની પસંદગીથી આનો અર્થ
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{Q}{x,y})] \lif \Atom{Q}{x,x}}[s]$ થાય,

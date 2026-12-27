@@ -30,7 +30,7 @@
 
 \begin{thm}[સઘનતા પ્રમેય]
 \ollabel{thm:compactness}
-કોઈ પણ વાક્યો $\Gamma$ અને $!A$ માટે નીચેના દાવા સાચા છે:
+વાક્યોના કોઈ પણ ગણ $\Gamma$ અને કોઈ પણ વાક્ય $!A$ માટે નીચેના દાવા સાચા છે:
 \begin{enumerate}
   \item $\Gamma\Entails !A$ જો અને માત્ર જો એવો સાન્ત
     $\Gamma_0\subseteq\Gamma$ છે કે $\Gamma_0\Entails !A$.
@@ -86,17 +86,17 @@ $\Gamma_0\subseteq\Gamma$ સંતોષ્ય છે. યથાર્થતા
 
 \iftag{FOL}{%
 \begin{ex}
-સિદ્ધાંત~$\Gamma$ના દરેક નિદર્શ~$\Struct{M}$માં દરેક પદ~$t$ અલબત્ત
+સિદ્ધાંત~$\Gamma$ના દરેક નિદર્શ~$\Struct{M}$માં દરેક બંધ પદ~$t$ અલબત્ત
 $\Domain{M}$નો કોઈ !!a{element} નિર્દિષ્ટ કરે છે. શું આપણે એ પણ
-ખાતરી આપી શકીએ કે~$\Domain{M}$નો દરેક !!{element} કોઈ ને કોઈ પદથી
+ખાતરી આપી શકીએ કે~$\Domain{M}$નો દરેક !!{element} કોઈ ને કોઈ બંધ પદથી
 નિર્દિષ્ટ થાય? બીજા શબ્દોમાં, શું એવા સિદ્ધાંતો~$\Gamma$ છે કે જેમનાં
 બધાં નિદર્શો આવૃત હોય? સઘનતા પ્રમેય બતાવે છે કે જો~$\Gamma$નાં અનંત
 નિદર્શો હોય, તો એવું નથી. આ જોવા માટે: ધારો કે~$\Struct{M}$ એ
 $\Gamma$નું અનંત નિદર્શ છે અને~$c$ એવો !!a{constant} છે જે
-$\Gamma$ની ભાષામાં નથી. $\Gamma$ની ભાષા~$\Lang{L}$ના દરેક પદ~$t$
+$\Gamma$ની ભાષામાં નથી. $\Gamma$ની ભાષા~$\Lang{L}$ના દરેક બંધ પદ~$t$
 માટે વાક્યો~$\eq/[c][t]$નો ગણ~$\Delta$ લો, એટલે કે
   \[
-  \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]}.
+  \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]\text{ બંધ છે}}.
   \]
 $\Gamma\cup\Delta$નો કોઈ સાન્ત ઉપગણ $\Gamma'\cup\Delta'$ સ્વરૂપે
 લખી શકાય, જ્યાં $\Gamma'\subseteq\Gamma$ અને
@@ -113,8 +113,9 @@ $\Gamma\cup\Delta$ના દરેક સાન્ત ઉપગણ $\Gamma'\cup\
 $\Sat{M'}{\Gamma'\cup\Delta'}$. આમ~$\Gamma\cup\Delta$નો દરેક સાન્ત
 ઉપગણ સંતોષ્ય છે. સઘનતા મુજબ~$\Gamma\cup\Delta$ પોતે સંતોષ્ય છે.
 તેથી નિદર્શો~$\Sat{M}{\Gamma\cup\Delta}$ છે. આવી દરેક~$\Struct{M}$
-એ~$\Gamma$નું નિદર્શ છે, પરંતુ આવૃત નથી, કારણ કે~$\Lang{L}$ના દરેક
-પદ~$t$ માટે $\Value{c}{M}\neq\Value{t}{M}$.
+એ~$\Gamma$નું નિદર્શ છે, પરંતુ~$\Lang{L}$ માટેની !!a{structure} તરીકે જોતાં
+તે આવૃત નથી, કારણ કે~$\Lang{L}$ના દરેક
+બંધ પદ~$t$ માટે $\Value{c}{M}\neq\Value{t}{M}$.
 \end{ex}
 
 
@@ -140,7 +141,7 @@ $c$ કોઈ નવો !!{constant} અને~$\Delta$ નીચેનો ગ�
 \]
 (જ્યાં $\num{k}=(\Obj{1}+(\Obj{1}+\dots+(\Obj{1}+\Obj{1})\dots))$માં
 $k$ વાર~$\Obj{1}$ આવે છે). $\Delta$ના કોઈ પણ સાન્ત ઉપગણ
-$\Delta_0$ માટે એવો~$K$ હોય છે કે~$\Delta_0$માં આવતાં બધાં
+$\Delta_0$ માટે એવો ધન પૂર્ણાંક~$K$ હોય છે કે~$\Delta_0$માં આવતાં બધાં
 !!{sentence}s $c\times\num{k}<\Obj{1}$ માટે $k<K$. જો~$\Struct{Q}$ને
 $\Assign{c}{Q'}=1/K$ સાથે~$\Struct{Q'}$ સુધી વિસ્તારીએ, તો કોઈ પણ
 સાન્ત $\Gamma_0\subseteq\Gamma$ માટે
@@ -184,6 +185,7 @@ $\Gamma\cup\Delta$નાં નિદર્શો બરાબર~$\Gamma$ના
 સંતોષાતો હોય. તો~$\Delta\cup\Lambda$ સાન્ત રીતે સંતોષ્ય છે. શા માટે?
 ધારો કે $\Delta'\cup\Lambda'\subseteq\Delta\cup\Lambda$ સાન્ત છે,
 જ્યાં $\Delta'\subseteq\Delta$ અને $\Lambda'\subseteq\Lambda$.
+$\Delta'$ ખાલી હોય, તો $n=1$ લો; અન્યથા
 $!A_{\ge n}\in\Delta'$ હોય એવી સૌથી મોટી સંખ્યા
 $n$ લો. $\Lambda$ બધી સાન્ત સંરચનાઓમાં સંતોષાતો હોવાથી તેને સાન્ત સંખ્યાના,
 પરંતુ~$\ge n$ !!{element}sવાળું નિદર્શ~$\Struct{M}$ છે. પરંતુ

@@ -114,11 +114,14 @@ $p$ જાહેર થયા પછી તે \emph{સામાન્ય જ�
 જાહેર કરી શકાય, પરંતુ જાહેરાત પછી તે સત્ય રહેતાં નથી. દાખલા
 તરીકે, \olref{fig:announcement-example}માં~$w_1$ ખાતે
 $p \land \lnot \Knows_b p$ની જાહેરાતની અસર વિચારો.
-હકીકતમાં, $\mModel M \mid p$ અને
-$\mModel M \mid (p \land \lnot \Knows_b p)$ એક જ નિદર્શ છે.
-પરંતુ આપણે પહેલેથી નોંધ્યું છે તેમ, $\mSat{M \mid p}{\Knows_b
-p}[w'_1]$. તેથી $\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1]$. આમ આ !!a{formula}
-જાહેર થયા પછી અસત્ય બને છે.
+$\mSat{M}{\Knows_b p}[w_3]$ હોવાથી
+$\mModel M \mid (p \land \lnot \Knows_b p)$ એ $\mModel M \mid p$માંથી~$w'_3$
+કાઢી નાખતાં મળતું નિદર્શ છે. બંને નિદર્શોમાં~$w'_1$માંથી $b$-સુલભ એકમાત્ર
+જગત $w'_1$ છે; તેથી જેમ $\mSat{M \mid p}{\Knows_b p}[w'_1]$ છે, તેમ
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w'_1]$ પણ છે. તેથી
+\[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot (p \land \lnot \Knows_b p)}[w'_1],
+\]
+અને આમ આ !!a{formula} જાહેર થયા પછી અસત્ય બને છે.
 
 \end{document}

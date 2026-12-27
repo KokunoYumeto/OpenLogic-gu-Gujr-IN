@@ -122,6 +122,8 @@ $\lforall[x][!A(x)]$ની સાબિતી એટલે~$x$ના કોઈ �
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -196,6 +198,8 @@ $!A$ સત્ય છે'' એમ વાંચો. સંબંધ નીચે 
 \item $\mSat{M}{(!A \lif !B)}[w]$ ત્યારે અને માત્ર ત્યારે જ્યારે, દરેક
   $w' \geq w$ માટે $\mSat{M}{!A}[w']$ હોય ત્યારે $\mSat{M}{!B}[w']$.
 \end{enumerate}
+($\lnot !A$, $\ltrue$ અને $!A \liff !B$ને અનુક્રમે $!A \lif \lfalse$,
+$\lfalse \lif \lfalse$ અને $(!A \lif !B) \land (!B \lif !A)$ તરીકે વાંચો.)
 $\lnot (p \land q) \lif (\lnot p \lor \lnot q)$ સ્ફુરણાવાદી રીતે
 માન્ય નથી તે બતાવવાનો પ્રયત્ન કરવો એ સારો સ્વાધ્યાય છે; તે માટે વિરોધી દૃષ્ટાંત આપતી કોઈ ક્રિપ્કે !!{structure} ઉપજાવી કાઢો.
 

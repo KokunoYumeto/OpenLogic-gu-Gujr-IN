@@ -25,8 +25,9 @@
   નવા ઉપસર્ગો માત્ર
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     અને }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
-  \iftag{notprvBox,notprvDiamond}{નિયમ}{નિયમો}થી બને છે; તેમને
-  પણ એક જ વાર લાગુ કરવાના હોય છે (અને એક જ નવો ઉપસર્ગ મળે છે).
+  \iftag{notprvBox,notprvDiamond}{નિયમ}{નિયમો}થી બને છે;
+  \iftag{notprvBox,notprvDiamond}{તેને}{તેમાંના દરેકને}
+  પણ એક જ વાર લાગુ કરવાનો હોય છે (અને તેનાથી એક જ નવો ઉપસર્ગ મળે છે).
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     અને }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{નિયમ}{નિયમો} કદાચ અનેક વાર
@@ -40,8 +41,8 @@
 આપે છે.
   આમ $\Gamma \Entails !A$ હોય તો બંધ !!{tableau}
   મળે છે અને $\Gamma \Proves !A$ થાય છે એટલું જ નહીં;
-  બંધ !!{tableau}ને યોગ્ય રીતે શોધતાં જો ``પૂર્ણ''
-  !!{tableau} મળે, તો $\Gamma \Entails/ !A$ છે એ તો જાણીશું જ,
+  સાન્ત~$\Gamma$ માટે બંધ !!{tableau}ને યોગ્ય રીતે શોધતાં જો ખુલ્લી પૂર્ણ
+  શાખા મળે, તો $\Gamma \Entails/ !A$ છે એ તો જાણીશું જ,
   પણ ખરેખર પ્રતિનિદર્શ બનાવી પણ શકીશું.
 \end{explain}
 
@@ -54,16 +55,16 @@
     [\pFmla{\False}{\Box(p \lor q) \lif (\Box p \lor \Box q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Box(p \lor q)}{1},
-        just = {\TRule{\False}{\lif}[1]}, 
+        just = {\TRule{\False}{\lif}[1]},
         [\pFmla{\False}{\Box p \lor \Box q}{1},
           just = {\TRule{\False}{\lif}[1]}, checked
           [\pFmla{\False}{\Box p}{1},
             just = {\TRule{\False}{\lor}[3]}, checked
             [\pFmla{\False}{\Box q}{1},
               just = {\TRule{\False}{\lor}[3]}, checked
-              [\pFmla{\False}{p}{1.1}, 
+              [\pFmla{\False}{p}{1.1},
                 just = {\TRule{\False}{\Box}[4]}, checked
-                [\pFmla{\False}{q}{1.2}, 
+                [\pFmla{\False}{q}{1.2},
                   just = {\TRule{\False}{\Box}[5]}, checked
                 ]
               ]
@@ -76,27 +77,27 @@
   અલબત્ત, આ !!{tableau} હજી પૂરો થયો નથી. આગળ ટીકચિહ્ન વિનાની
   એકમાત્ર પંક્તિ જોઈએ: પંક્તિ~$2$ પરનું ઉપસર્ગવાળું
   !!{formula} $\sFmla{\True}{\Box(p \lor q)}[1]$.
-  બંધ ટેબ્લોની રચનામાં $\TRule{\True}{\Box}$ નિયમ શાખા પર
+  પૂર્ણ ટેબ્લોની રચનામાં $\TRule{\True}{\Box}$ નિયમ શાખા પર
   વપરાયેલા દરેક ઉપસર્ગ, એટલે $1.1$ અને $1.2$ બંને માટે
   લાગુ કરવો પડે છે:
   \begin{oltableau}
     [\pFmla{\False}{\Box(p \lor q) \lif (\Box p \lor \Box q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Box(p \lor q)}{1},
-        just = {\TRule{\False}{\lif}[1]}, 
+        just = {\TRule{\False}{\lif}[1]},
         [\pFmla{\False}{\Box p \lor \Box q}{1},
           just = {\TRule{\False}{\lif}[1]}, checked
           [\pFmla{\False}{\Box p}{1},
             just = {\TRule{\False}{\lor}[3]}, checked
             [\pFmla{\False}{\Box q}{1},
               just = {\TRule{\False}{\lor}[3]}, checked
-              [\pFmla{\False}{p}{1.1}, 
+              [\pFmla{\False}{p}{1.1},
                 just = {\TRule{\False}{\Box}[4]}, checked
-                [\pFmla{\False}{q}{1.2}, 
+                [\pFmla{\False}{q}{1.2},
                   just = {\TRule{\False}{\Box}[5]}, checked
-                  [\pFmla{\True}{p \lor q}{1.1}, 
+                  [\pFmla{\True}{p \lor q}{1.1},
                     just = {\TRule{\True}{\Box}[2]}
-                    [\pFmla{\True}{p \lor q}{1.2}, 
+                    [\pFmla{\True}{p \lor q}{1.2},
                       just = {\TRule{\True}{\Box}[2]}
                     ]
                   ]
@@ -123,13 +124,13 @@
             just = {\TRule{\False}{\lor}[3]}, checked
             [\pFmla{\False}{\Box q}{1},
               just = {\TRule{\False}{\lor}[3]}, checked
-              [\pFmla{\False}{p}{1.1}, 
+              [\pFmla{\False}{p}{1.1},
                 just = {\TRule{\False}{\Box}[4]}, checked
-                [\pFmla{\False}{q}{1.2}, 
+                [\pFmla{\False}{q}{1.2},
                   just = {\TRule{\False}{\Box}[5]}, checked
-                  [\pFmla{\True}{p \lor q}{1.1}, 
+                  [\pFmla{\True}{p \lor q}{1.1},
                     just = {\TRule{\True}{\Box}[2]}, checked
-                    [\pFmla{\True}{p \lor q}{1.2}, 
+                    [\pFmla{\True}{p \lor q}{1.2},
                       just = {\TRule{\True}{\Box}[2]}, checked
                       [\pFmla{\True}{p}{1.1},
                         just = {\TRule{\True}{\lor}[8]}, checked, close
@@ -164,9 +165,9 @@
   \begin{figure}
   \begin{center}
     \begin{tikzpicture}[modal]
-      \node[world] (w1) [label={[align=right]right:\mFalse{p}\\ \mFalse{q}}]{$1$}; 
+      \node[world] (w1) [label={[align=right]right:\mFalse{p}\\ \mFalse{q}}]{$1$};
       \node[world] (w2) [label={[align=right]right:\mFalse{p}\\ \mTrue{q}},
-        above left=of w1]{$1.1$}; 
+        above left=of w1]{$1.1$};
       \node[world] (w3) [label={[align=right]right:\mTrue{p}\\ \mFalse{q}},
         above right=of w1] {$1.2$};
       \draw[->] (w1) to (w2);
@@ -176,7 +177,7 @@
   \caption{$\Box(p \lor q) \lif (\Box p \lor \Box q)$નું પ્રતિનિદર્શ.}
   \ollabel{fig:counter-Box}
 \end{figure}
-\end{ex}          
+\end{ex}
 }
 {
 \begin{ex}
@@ -194,9 +195,9 @@
             just = {\TRule{\True}{\land}[2]}, checked
             [\pFmla{\True}{\Diamond q}{1},
               just = {\TRule{\True}{\land}[2]}, checked
-              [\pFmla{\True}{p}{1.1}, 
+              [\pFmla{\True}{p}{1.1},
                 just = {\TRule{\True}{\Diamond}[4]}, checked
-                [\pFmla{\True}{q}{1.2}, 
+                [\pFmla{\True}{q}{1.2},
                   just = {\TRule{\True}{\Diamond}[5]}, checked
                 ]
               ]
@@ -208,12 +209,12 @@
   \end{oltableau}
   અલબત્ત, આ !!{tableau} હજી પૂરો થયો નથી. આગળ ટીકચિહ્ન વિનાની
   એકમાત્ર પંક્તિ જોઈએ: પંક્તિ~$3$ પરનું ઉપસર્ગવાળું
-  !!{formula} $\sFmla{\True}{\Diamond(p \land q)}[1]$.
-  બંધ ટેબ્લોની રચનામાં $\TRule{\True}{\Diamond}$ નિયમ
+  !!{formula} $\sFmla{\False}{\Diamond(p \land q)}[1]$.
+  પૂર્ણ ટેબ્લોની રચનામાં $\TRule{\False}{\Diamond}$ નિયમ
   શાખા પર વપરાયેલા દરેક ઉપસર્ગ, એટલે $1.1$ અને $1.2$
   બંને માટે લાગુ કરવો પડે છે:
   \begin{oltableau}
-    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
+    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -223,13 +224,13 @@
             just = {\TRule{\True}{\land}[2]}, checked
             [\pFmla{\True}{\Diamond q}{1},
               just = {\TRule{\True}{\land}[2]}, checked
-              [\pFmla{\True}{p}{1.1}, 
+              [\pFmla{\True}{p}{1.1},
                 just = {\TRule{\True}{\Diamond}[4]}, checked
-                [\pFmla{\True}{q}{1.2}, 
+                [\pFmla{\True}{q}{1.2},
                   just = {\TRule{\True}{\Diamond}[5]}, checked
-                  [\pFmla{\False}{p \land q}{1.1}, 
+                  [\pFmla{\False}{p \land q}{1.1},
                     just = {\TRule{\False}{\Diamond}[3]}
-                    [\pFmla{\False}{p \land q}{1.2}, 
+                    [\pFmla{\False}{p \land q}{1.2},
                       just = {\TRule{\False}{\Diamond}[3]}
                     ]
                   ]
@@ -256,13 +257,13 @@
             just = {\TRule{\True}{\land}[2]}, checked
             [\pFmla{\True}{\Diamond q}{1},
               just = {\TRule{\True}{\land}[2]}, checked
-              [\pFmla{\True}{p}{1.1}, 
+              [\pFmla{\True}{p}{1.1},
                 just = {\TRule{\True}{\Diamond}[4]}, checked
-                [\pFmla{\True}{q}{1.2}, 
+                [\pFmla{\True}{q}{1.2},
                   just = {\TRule{\True}{\Diamond}[5]}, checked
-                  [\pFmla{\False}{p \land q}{1.1}, 
+                  [\pFmla{\False}{p \land q}{1.1},
                     just = {\TRule{\False}{\Diamond}[3]}, checked
-                    [\pFmla{\False}{p \land q}{1.2}, 
+                    [\pFmla{\False}{p \land q}{1.2},
                       just = {\TRule{\False}{\Diamond}[3]}, checked
                       [\pFmla{\False}{p}{1.1},
                         just = {\TRule{\False}{\land}[8]}, checked, close
@@ -289,7 +290,7 @@
   સુલભતા-સંબંધ $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$,
   અને સત્યમૂલ્ય-નિયુક્તિ $V(p) = \{1.1\}$ (કારણ કે પંક્તિ~6 પર
   $\sFmla{\True}{p}[1.1]$ છે) તથા $V(q) = \{1.2\}$
-  (કારણ કે પંક્તિ~7 પર $\sFmla{\True}{q}[1.1]$ છે)
+  (કારણ કે પંક્તિ~7 પર $\sFmla{\True}{q}[1.2]$ છે)
   ધરાવતું નિદર્શ વ્યાખ્યાયિત કરીએ છીએ.
   તે \olref{fig:counter-Diamond}માં દર્શાવ્યું છે; તે
   $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$નું
@@ -297,9 +298,9 @@
   \begin{figure}
   \begin{center}
     \begin{tikzpicture}[modal]
-      \node[world] (w1) [label={[align=right]right:\mFalse{p}\\ \mFalse{q}}]{$1$}; 
+      \node[world] (w1) [label={[align=right]right:\mFalse{p}\\ \mFalse{q}}]{$1$};
       \node[world] (w2) [label={[align=right]right:\mTrue{p}\\ \mFalse{q}},
-        above left=of w1]{$1.1$}; 
+        above left=of w1]{$1.1$};
       \node[world] (w3) [label={[align=right]right:\mFalse{p}\\ \mTrue{q}},
         above right=of w1] {$1.2$};
       \draw[->] (w1) to (w2);
@@ -310,7 +311,7 @@
     \Diamond (p \land q)$નું પ્રતિનિદર્શ.}
   \ollabel{fig:counter-Diamond}
 \end{figure}
-\end{ex}          
+\end{ex}
 }
 
 \end{document}

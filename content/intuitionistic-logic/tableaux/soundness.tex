@@ -31,8 +31,8 @@
   ઉપસર્ગવાળાં !!{formula}sના સંતોષ્ય ગણનો કોઈ પણ
   !!{tableau} ઓછામાં ઓછી એક ખુલ્લી શાખા ધરાવે છે.
 
-  મોડલ કિસ્સામાં આ રીત લાગુ કરવા
-  ``સંતોષ્ય''ની વ્યાખ્યાને સંબંધાત્મક અને
+  સ્ફુરણાવાદી કિસ્સામાં આ રીત લાગુ કરવા
+  ``સંતોષ્ય''ની વ્યાખ્યાને સંબંધાત્મક નિદર્શો અને
   ઉપસર્ગો સુધી વિસ્તૃત કરવી પડે છે. જોકે તે થઈ જાય પછી સાબિતી
   સીધી છે.
 \end{explain}
@@ -43,8 +43,8 @@
   અને $\mModel{M}$ નિદર્શ છે.
   ફલન~$f\colon P \to W$ એ~$\mModel{M}$માં
   $P$નું \emph{અર્થઘટન} ત્યારે કહેવાય જ્યારે
-  $\sigma$ અને $\sigma.n$ બંને~$P$માં હોય ત્યારે
-  હંમેશાં $Rf(\sigma)f(\sigma.n)$ હોય.
+  $\sigma$ અને $\sigma'$ બંને~$P$માં હોય અને $\sigma'$ એ~$\sigma$નું વિસ્તરણ હોય ત્યારે
+  હંમેશાં $Rf(\sigma)f(\sigma')$ હોય.
 
   ઉપસર્ગો~$P$ના અર્થઘટનની દૃષ્ટિએ નીચેની
   વ્યાખ્યાઓ આપી શકીએ:
@@ -58,10 +58,9 @@
   \end{enumerate}
 \end{defn}
 
-નોંધો કે $R$ સ્વવાચક અને પરંપરિત હોવાથી, અને $\sigma.{*}$
-એ $\sigma$, $\sigma.n_1$, $\sigma.n_1.n_2$,
-\dots, દર્શાવતું હોવાથી, $Rf(\sigma)f(\sigma.{*})$
-પણ છે.
+આમ, $\sigma$ અને $\sigma.{*}$ બંને~$P$માં હોય ત્યારે હંમેશાં
+$Rf(\sigma)f(\sigma.{*})$ હોય છે; ખાલી વિસ્તરણનો કિસ્સો~$R$ની સ્વવાચકતા પરથી
+પણ મળે છે.
 
 \begin{defn}
   ધારો કે $\Gamma$ ઉપસર્ગવાળાં !!{formula}sનો ગણ છે,
@@ -88,12 +87,12 @@
 
 \begin{proof}
   હંમેશાં $\mSat/{M}{\lfalse}[f(\sigma)]$ હોવાથી,
-  $\sFmla{\True}{\lfalse}$ ધરાવતો
+  $\sFmla{\True}{\lfalse}[\sigma]$ ધરાવતો
   $\Gamma$ અસંતોષ્ય છે.
 
-  વળી, એવું નિદર્શ~$\mModel{M}$ અને $P(\Gamma)$નું અર્થઘટન~$f$ હોઈ શકે નહીં જે એ બંનેને સંતોષે. જો $\mSat{M}{!A}[f(\sigma)]$ હોય, તો $Rf(\sigma)(\sigma.{*})$ હોવાથી
+  વળી, એવું નિદર્શ~$\mModel{M}$ અને $P(\Gamma)$નું અર્થઘટન~$f$ હોઈ શકે નહીં જેમના માટે $\mSat{M}{!A}[f(\sigma)]$ અને $\mSat/{M}{!A}[f(\sigma.{*})]$ બંને હોય. જો $\mSat{M}{!A}[f(\sigma)]$ હોય, તો $Rf(\sigma)f(\sigma.{*})$ હોવાથી
   \olref[sem][rel]{prop:true-monotonic} મુજબ
-  $\mSat{M}{!A}[f(\sigma)]$.
+  $\mSat{M}{!A}[f(\sigma.{*})]$.
   તેથી $\mSat{M}{!A}[f(\sigma)]$ અને
   $\mSat/{M}{!A}[f(\sigma.{*})]$ બંને સાથે
   હોઈ શકે નહીં.
@@ -163,7 +162,7 @@
   $\mModel{M}$ એ~$f$ની દૃષ્ટિએ
   $\sFmla{\True}{!B}[\sigma]$ અને
   $\sFmla{\True}{!C}[\sigma]$ બંને સંતોષે છે.
-\item $\sFmla{\False}{!B \lor !C} \in \Gamma$
+\item $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$
   પર $\TRule{\False}{\lor}$ લગાવવાથી શાખા
   વિસ્તરે છે: સ્વાધ્યાય.
 \item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$
@@ -179,7 +178,8 @@
   $\mModel{M}$ અને $P(\Gamma)$નું અર્થઘટન~$f$
   છે કે $\mSat{M}{\Gamma}[f]$; ખાસ કરીને
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$.
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ સંતોષ્ય છે
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
+  \sFmla{\False}{!C}[\sigma.n]\}$ સંતોષ્ય છે
   તે બતાવવાનું છે. તે માટે $P(\Gamma)
   \cup \{\sigma.n\}$નું અર્થઘટન નીચે મુજબ
   વ્યાખ્યાયિત કરીએ છીએ:
@@ -189,7 +189,12 @@
   અને $\mSat{M}{!B}[w]$ તથા
   $\mSat/{M}{!C}[w]$. ધારો કે $f'$ એ $f$ જેવું જ છે, ફક્ત $f'(\sigma.n) = w$ છે.
   $f'(\sigma) = f(\sigma)$ અને $Rf(\sigma)w$
-  હોવાથી $Rf'(\sigma)f'(\sigma.n)$; તેથી
+  હોવાથી $Rf'(\sigma)f'(\sigma.n)$. જો $\sigma$ એ કોઈ
+  $\sigma' \in P(\Gamma)$નું વિસ્તરણ હોય, તો $Rf(\sigma')f(\sigma)$; અને તેથી,
+  $R$ પરંપરિત હોવાથી, $Rf'(\sigma')f'(\sigma.n)$ પણ છે. $P(\Gamma)$માંનો કોઈ
+  ઉપસર્ગ~$\sigma.n$નું વિસ્તરણ નથી: બધી ધારણાઓનો ઉપસર્ગ એક જ હોવાથી,
+  $\sigma.n.k$ ઉપસર્ગ માત્ર એવી શાખા પર દાખલ થઈ શકે જેના પર $\sigma.n$ પહેલેથી
+  આવતો હોય, પરંતુ $\sigma.n$ નવો છે. તેથી
   $f'$ એ $P(\Gamma) \cup \{\sigma.n\}$નું
   અર્થઘટન છે. સ્પષ્ટ છે કે
   $\mSat{M}{!B}[f'(\sigma.n)]$ અને
@@ -197,9 +202,9 @@
   $\sigma' \in P(\Gamma)$ એવા દરેક ઉપસર્ગ માટે
   $f(\sigma') = f'(\sigma')$ હોવાથી
   $\mSat{M}{\Gamma}[f']$. તેથી $\mModel{M}, f'$
-  એ $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ સંતોષે છે.
+  એ $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$ સંતોષે છે.
 \end{enumerate}
-હવે બે આધારવિધાનવાળાં શક્ય અનુમાનો જોઈએ.
+હવે શાખાને બે ભાગમાં વહેંચતાં શક્ય અનુમાનો જોઈએ.
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$
   પર $\TRule{\False}{\land}$ લગાવવાથી
@@ -252,7 +257,7 @@ $\Gamma \Entails !A$.
   $\Delta$ને સંતોષે છે. પરંતુ
   \olref{thm:tableau-soundness} મુજબ બંધ
   !!{tableau} ધરાવતો $\Delta$ અસંતોષ્ય છે;
-  આ વિરોધાભાસ છે. તેથી આખરે તો $\Gamma \Proves !A$ હોવું જ જોઈએ.
+  આ વિરોધાભાસ છે. તેથી આખરે તો $\Gamma \Entails !A$ હોવું જ જોઈએ.
 \end{proof}
 
 \begin{cor}

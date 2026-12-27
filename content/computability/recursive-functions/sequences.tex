@@ -146,7 +146,10 @@ $\fn{concat}(s,t)$ને બદલે આપણે $s \concat t$ લખીશુ
 જે દરેક વધુમાં વધુ~$p_{k-1}$ છે; અને $s$ના અવિભાજ્ય અવયવીકરણમાં
 દરેકનો ઘાત વધુમાં વધુ $x+1$ છે. બીજા શબ્દોમાં, જો આપણે
 \[
-\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
+\fn{sequenceBound}(x,k) = \begin{cases}
+1 & \text{જો $k=0$ હોય},\\
+p_{k-1}^{k \cdot (x+1)} & \text{જો $k>0$ હોય},
+\end{cases}
 \]
 વ્યાખ્યાયિત કરીએ, તો ઉપર વર્ણવેલી શ્રેણી~$s$નો સંખ્યાત્મક કોડ
 વધુમાં વધુ~$\fn{sequenceBound}(x,k)$ છે.
@@ -160,8 +163,9 @@ $\fn{concat}(s,t)$ને બદલે આપણે $s \concat t$ લખીશુ
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
+    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
 \end{align*}
 
 \begin{prob}
@@ -181,8 +185,8 @@ $\fn{concat}(s,t)$ને બદલે આપણે $s \concat t$ લખીશુ
 
 \begin{prop}
   \ollabel{prop:subseq}
-$s$ના $i$મા ઘટકથી શરૂ થતી લંબાઈ~$n$ની ઉપશ્રેણી આપતું
-ફલન $\fn{subseq}(s, i, n)$ આદિમ પુનરાવર્તી છે.
+$s$ના $i$મા ઘટકથી શરૂ થતી લંબાઈ~$n$ની ઉપશ્રેણી, અથવા એવી કોઈ ઉપશ્રેણી
+ન હોય તો $0$, આપતું ફલન $\fn{subseq}(s, i, n)$ આદિમ પુનરાવર્તી છે.
 \end{prop}
 
 \begin{proof}
