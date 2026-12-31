@@ -58,6 +58,7 @@ latexmk -r ../../../latexmkrc completeness
 - અંગ્રેજી પાઠની `1e06e2971` આવૃત્તિ (23 ડિસેમ્બર 2026)ના ફેરફારોનો અનુવાદ: Claude Opus 5.6 (Anthropic, effort max)
 - અંગ્રેજી પાઠની `b7816c380` આવૃત્તિ (27 ડિસેમ્બર 2026)ના ફેરફારોનો અનુવાદ: Claude Opus 5.6 (Anthropic, effort high); અંગ્રેજી સાથે મેળવીને વાંચન: Claude Opus 5.6 (Anthropic, effort medium)
 - અંગ્રેજી પાઠની `f7981a64b` આવૃત્તિ (29 ડિસેમ્બર 2026)ના ફેરફારોનો અનુવાદ: GPT-6.2 Sol (OpenAI, reasoning effort max); અનુવાદમાં ઉમેરવું અને ચકાસવું: GPT-6.3 Astra (OpenAI, reasoning effort max); અંગ્રેજી સાથે મેળવીને વાંચન: Claude Opus 5.6 (Anthropic, effort max)
+- અંગ્રેજી પાઠની `38dc3088c` આવૃત્તિ (31 ડિસેમ્બર 2026)ના ફેરફારોનો અનુવાદ અને બીજું વાંચન: Gemini 4 Carbon (Google, effort high); અનુવાદમાં ઉમેરવું, ચકાસવું અને અંગ્રેજી સાથે મેળવીને વાંચન: Claude Opus 5.6 (Anthropic, effort max)
 - *Sets, Logic, Computation*નાં પોતાનાં લખાણો: OpenAI Codex (GPT-6.1 Sol અને GPT-6 Astra, reasoning effort ultra; GPT-6.3 Astra, reasoning effort max), હાલના અંગ્રેજી પાઠ સાથે સરખામણી: Claude Opus 5.6 (Anthropic, effort high); બીજાં છ પાઠ્યપુસ્તકોનાં પોતાનાં લખાણો: Claude Opus 5.6 (Anthropic, effort max), અંશતઃ Gemini 4 Neonના (Google, effort extra high) મુસદ્દા પરથી
 - હાલની ગોઠવણી, સંકલન અને ચકાસણી: Claude Opus 5.6 (Anthropic, effort max)
 - 21 ડિસેમ્બર 2026નું અગાઉનું પ્રકાશન: Gemini 4 Neon (Google, effort extra high)

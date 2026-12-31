@@ -66,8 +66,8 @@ $\Gamma \Proves !B$.}{}
 \item માનો કે $\Gamma_0 \cup \{!A\} \Proves \lfalse$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & ધારણા \\
-2. & $\Gamma_1 \Proves !A$ & ધારણા\\
+1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & ધારણા \\*
+2. & $\Gamma_1 \Proves !A$ & ધારણા\\*
 3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & કટ \\
 \end{derivation}
 
@@ -77,9 +77,9 @@ $\Gamma \Proves !B$.}{}
 \item માનો કે $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & ધારણા \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & ધારણા \\*
 2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & નિગમન પ્રમેય\\
-3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\*
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
 
@@ -87,11 +87,11 @@ $\Gamma \Proves !B$.}{}
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & ધારણા \\
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & ધારણા \\*
 2. & $\Gamma_0 \Proves !A \lif \lfalse$ & નિગમન પ્રમેય \\
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & ધારણા\\
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\
-5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\
+5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\*
 6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & કટ 3, 5 \\
 \end{derivation}
 
@@ -108,8 +108,8 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
 માનો કે $\Gamma_0 \Proves !A$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !A$ & ધારણા \\
-2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\ 
+1. & $\Gamma_0 \Proves !A$ & ધારણા \\*
+2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -122,8 +122,8 @@ $\Gamma \Proves !B$ હોય ત્યારે
 માનો કે $\Gamma_0 \Proves !A \land !B$
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !A \land !B$ & ધારણા \\
-2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
+1. & $\Gamma_0 \Proves !A \land !B$ & ધારણા \\*
+2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -140,8 +140,8 @@ $\Gamma \Proves !B$
 $\Gamma_0 \Proves !A$ અને $\Gamma_0 \Proves !A \lif !B $ બંને છે.
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !A$ & ધારણા \\
-2. & $\Gamma_0 \Proves !A \lif !B $ & ધારણા\\
+1. & $\Gamma_0 \Proves !A$ & ધારણા \\*
+2. & $\Gamma_0 \Proves !A \lif !B $ & ધારણા\\*
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
@@ -154,16 +154,16 @@ $\Gamma_0 \Proves !A$ અને $\Gamma_0 \Proves !A \lif !B $ બંને છ�
 માનો કે $\Gamma \Proves \lnot !A$.
     
 \begin{derivation} 
-1. & $\Gamma_0 \Proves \lnot !A$ & ધારણા \\
-2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\ 
+1. & $\Gamma_0 \Proves \lnot !A$ & ધારણા \\*
+2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1,
 2\\ \end{derivation}
 
 $\Gamma \Proves !B$ માટેની સાબિતી સમાન છે:
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !B$ & ધારણા \\
-2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\ 
+1. & $\Gamma_0 \Proves !B$ & ધારણા \\*
+2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2\\
 \end{derivation}}}
 
@@ -384,8 +384,8 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \tagitem{prvAll} {માનો કે $\Gamma_0 \Proves \lforall[x][!A(x)]$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & ધારણા \\
-2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\ 
+1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & ધારણા \\*
+2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\*
 3. & $\Gamma_0 \Proves \Subst{!A}{t}{x}$ & MP 1, 2 \\ 
 \end{derivation}}{}
 

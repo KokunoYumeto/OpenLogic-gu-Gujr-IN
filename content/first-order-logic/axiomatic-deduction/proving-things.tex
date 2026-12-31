@@ -12,6 +12,9 @@
 
 \olsection{\usetoken{P}{derivation}નાં ઉદાહરણો}
 
+સ્વયંસિદ્ધિમૂલક !!{derivation}s શોધવી કેટલી મુશ્કેલ છે તે જાણીતું જ છે. તેના
+માટે કોઈ અચૂક નુસખા નથી, પરંતુ આપણે કેટલાંક ઉદાહરણો જોઈશું.
+
 
 \begin{ex}
 ધારો કે આપણે $(\lnot !D \lor !E) \lif (!D \lif !E)$ સાબિત કરવા
@@ -30,11 +33,11 @@ $\lnot !D$, $!B$ તરીકે $!E$ અને $!C$ તરીકે $!D \lif !E
 $!E \lif (!D \lif !E)$ એ \olref[prp]{ax:lif1}નો દૃષ્ટાંત છે, તે
 સરળતાથી દેખાય છે. તેથી આપણી !!{derivation} આ છે:
 \begin{derivation}
-  1. &  $\lnot !D \lif (!D \lif !E)$ & \olref[prp]{ax:lnot2} \\
-  2. & $(\lnot !D \lif (!D \lif !E)) \lif {}$\\
+  1. &  $\lnot !D \lif (!D \lif !E)$ & \olref[prp]{ax:lnot2} \\*
+  2. & $(\lnot !D \lif (!D \lif !E)) \lif {}$\\*
   &\qquad $((!E \lif (!D \lif !E)) \lif ((\lnot !D \lor !E) \lif (!D \lif !E)))$ & \olref[prp]{ax:lor3}\\
   3. & $(!E \lif (!D \lif !E)) \lif ((\lnot !D \lor !E) \lif (!D \lif !E))$ & 1, 2, \MP\\
-  4. & $!E \lif (!D \lif !E)$ & \olref[prp]{ax:lif1}\\
+  4. & $!E \lif (!D \lif !E)$ & \olref[prp]{ax:lif1}\\*
   5. & $(\lnot !D \lor !E) \lif (!D \lif !E)$ & 3, 4, \MP
 \end{derivation}
 \end{ex}
@@ -69,11 +72,11 @@ $!D \lif !D$ની !!a{derivation} શોધવાનો પ્રયત્ન �
 તો $!D \lif !B$ પણ \olref[prp]{ax:lif1}નો દૃષ્ટાંત થાય. તેથી આપણી
 !!{derivation} આ છે:
 \begin{derivation}
-  1. & $!D \lif ((!D \lif !D) \lif !D)$ & \olref[prp]{ax:lif1}\\
-  2. & $(!D \lif ((!D \lif !D) \lif !D)) \lif {}$\\
+  1. & $!D \lif ((!D \lif !D) \lif !D)$ & \olref[prp]{ax:lif1}\\*
+  2. & $(!D \lif ((!D \lif !D) \lif !D)) \lif {}$\\*
   & \qquad $((!D \lif (!D \lif !D)) \lif (!D \lif !D))$ & \olref[prp]{ax:lif2}\\
   3. & $(!D \lif (!D \lif !D)) \lif (!D \lif !D)$ & 1, 2, \MP\\
-  4. & $!D \lif (!D \lif !D)$ & \olref[prp]{ax:lif1}\\
+  4. & $!D \lif (!D \lif !D)$ & \olref[prp]{ax:lif1}\\*
   5. & $!D \lif !D$ & 3, 4, \MP
 \end{derivation}
 \end{ex}
@@ -84,13 +87,13 @@ $!D \lif !D$ની !!a{derivation} શોધવાનો પ્રયત્ન �
 $\Gamma = \{!A \lif !B, !B \lif !C\}$માંથી $!A \lif !C$ને
 !!{derive} કરી શકાય છે.
 \begin{derivation}
-  1. & $!A \lif !B$ & \Hyp\\
+  1. & $!A \lif !B$ & \Hyp\\*
   2. & $!B \lif !C$ & \Hyp\\
   3. & $(!B \lif !C) \lif (!A \lif (!B \lif !C))$ & \olref[prp]{ax:lif1} \\
   4. & $!A \lif (!B \lif !C)$ & 2, 3, \MP\\
-  5. & $(!A \lif (!B \lif !C)) \lif {}$\\
+  5. & $(!A \lif (!B \lif !C)) \lif {}$\\*
   & \qquad $((!A \lif !B) \lif (!A \lif !C))$ & \olref[prp]{ax:lif2}\\
-  6. & $((!A \lif !B) \lif (!A \lif !C))$ & 4, 5, \MP\\
+  6. & $((!A \lif !B) \lif (!A \lif !C))$ & 4, 5, \MP\\*
   7. & $!A \lif !C$ & 1, 6, \MP
 \end{derivation}
 ``\Hyp'' (``પૂર્વધારણા'' માટે) લખેલી પંક્તિઓ દર્શાવે છે કે તે પંક્તિ
