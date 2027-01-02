@@ -41,6 +41,12 @@ latexmk -r ../../../latexmkrc completeness
 
 *In English:* the third column of `TERMS.tsv` names the source of a term, where we have one: the articles of the Gujarati encyclopedia, *Gujarati Vishwakosh*. Books on mathematics use વિધેય for “function”; in logic વિધેય is “predicate”, so “function” is ફલન here.
 
+## પરિભાષાકોશ
+
+આ અનુવાદના પારિભાષિક શબ્દો એક પરિભાષાકોશમાં (*glossary*) ભેગા કર્યા છે; કોઈ પણ વ્યક્તિ તે બીજા અનુવાદો માટે વાપરી શકે છે: [TERMS.tsv](TERMS.tsv).
+
+અમારા બધા પરિભાષાકોશ: [શબ્દ શોધો](https://kokunoyumeto.github.io/mathematical-glossaries/) · [ગુજરાતી શબ્દોની બધી યાદીઓ](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/languages/gujarati.md) · [આખો સંગ્રહ](https://github.com/KokunoYumeto/mathematical-glossaries)
+
 ## શ્રેય અને પરવાનો
 
 મૂળ પાઠ [Open Logic Project](https://openlogicproject.org/) અને તેના યોગદાનકર્તાઓની કૃતિ છે. દરેક ભાગનો સ્રોત `content/`ની ફાઇલોમાં આપેલો છે.
